@@ -112,27 +112,6 @@ characters = {
 			}
 		}
 	}
-	MAN_Naoki_Hoshino = {
-		name = MAN_Naoki_Hoshino
-		portraits = {
-			civilian = {
-				small = GFX_portrait_Naoki_Hoshino_small
-			}
-		}
-		advisor = {
-			slot = political_advisor
-			idea_token = MAN_Naoki_Hoshino
-			allowed = {
-				original_tag = MAN
-			}
-			traits = {
-				financial_expert
-			}
-			ai_will_do = {
-				factor = 1
-			}
-		}
-	}
 	MAN_Yu_JingTao = {
 		name = MAN_Yu_JingTao
 		portraits = {
@@ -214,6 +193,9 @@ characters = {
 			legacy_id = -1
 		}
 	}
+	############################################################
+	###############   RNG              #########################
+	############################################################
 	MAN_Ding_Mo = {
 		name = MAN_Ding_Mo
 		portraits = {
@@ -225,7 +207,7 @@ characters = {
 			slot = political_advisor
 			idea_token = MAN_Ding_Mo
 			allowed = {
-				original_tag = MAN
+				original_tag = RNG
 			}
 			traits = {
 				CHL_minister_of_transport
@@ -259,7 +241,7 @@ characters = {
 			idea_token = MAN_Ren_YuanDao
 			ledger = army
 			allowed = {
-				original_tag = MAN
+				original_tag = RNG
 			}
 			traits = {
 				army_logistics_1
@@ -280,7 +262,7 @@ characters = {
 			slot = political_advisor
 			idea_token = MAN_Fu_XiaoAn
 			allowed = {
-				original_tag = MAN
+				original_tag = RNG
 			}
 			traits = {
 				banking_mogul
@@ -312,7 +294,7 @@ characters = {
 			slot = army_chief
 			idea_token = MAN_Liu_Pei
 			allowed = {
-				original_tag = MAN
+				original_tag = RNG
 			}
 			traits = {
 				army_chief_drill_1
@@ -345,7 +327,7 @@ characters = {
 			slot = army_chief
 			idea_token = MAN_Cui_PeiDe
 			allowed = {
-				original_tag = MAN
+				original_tag = RNG
 			}
 			traits = {
 				army_chief_reform_1
@@ -380,7 +362,7 @@ characters = {
 			idea_token = MAN_Pang_BingXun
 			ledger = army
 			allowed = {
-				original_tag = MAN
+				original_tag = RNG
 			}
 			traits = {
 				army_regrouping_1
@@ -402,7 +384,7 @@ characters = {
 			slot = political_advisor
 			idea_token = MAN_Li_ShiQun
 			allowed = {
-				original_tag = MAN
+				original_tag = RNG
 			}
 			traits = {
 				PER_head_of_military_police
@@ -437,7 +419,7 @@ characters = {
 			idea_token = MAN_Yang_KuiYi
 			ledger = army
 			allowed = {
-				original_tag = MAN
+				original_tag = RNG
 			}
 			traits = {
 				army_artillery_1
@@ -459,7 +441,7 @@ characters = {
 			slot = political_advisor
 			idea_token = MAN_Lin_BaiSheng
 			allowed = {
-				original_tag = MAN
+				original_tag = RNG
 			}
 			traits = {
 				GER_reich_minister_of_propaganda
@@ -480,7 +462,7 @@ characters = {
 			slot = political_advisor
 			idea_token = MAN_Mei_SiPing
 			allowed = {
-				original_tag = MAN
+				original_tag = RNG
 			}
 			traits = {
 				lieutenant_of_industry
@@ -501,7 +483,7 @@ characters = {
 			slot = political_advisor
 			idea_token = MAN_Shen_ZhenGang
 			allowed = {
-				original_tag = MAN
+				original_tag = RNG
 			}
 			traits = {
 				NOR_ruthless_police_captain
@@ -522,7 +504,7 @@ characters = {
 			slot = political_advisor
 			idea_token = MAN_Luo_JunQiang
 			allowed = {
-				original_tag = MAN
+				original_tag = RNG
 			}
 			traits = {
 				CHI_judicial_yuan_president
@@ -543,7 +525,7 @@ characters = {
 			slot = political_advisor
 			idea_token = MAN_Chen_Qun
 			allowed = {
-				original_tag = MAN
+				original_tag = RNG
 			}
 			traits = {
 				IRQ_minister_of_the_interior
@@ -577,7 +559,7 @@ characters = {
 			slot = army_chief
 			idea_token = MAN_Bao_WenYue
 			allowed = {
-				original_tag = MAN
+				original_tag = RNG
 			}
 			traits = {
 				army_chief_defensive_1
@@ -610,7 +592,7 @@ characters = {
 			slot = army_chief
 			idea_token = MAN_Huang_DaWei
 			allowed = {
-				original_tag = MAN
+				original_tag = RNG
 			}
 			traits = {
 				army_chief_offensive_1
@@ -646,7 +628,7 @@ characters = {
 			idea_token = MAN_Qi_XieYuan
 			ledger = army
 			allowed = {
-				original_tag = MAN
+				original_tag = RNG
 			}
 			traits = {
 				army_infantry_1

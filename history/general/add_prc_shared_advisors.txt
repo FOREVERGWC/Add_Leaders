@@ -1,0 +1,122 @@
+1936.1.1 = {
+	PRC = {
+		# 原版适配
+		# 暂时只考虑原版，不处理 56 之路分流
+		# 用当前模组版本替换原版占位人物
+		retire_character = PRC_deng_ye_peng
+		recruit_character = PRC_Deng_XiaoPing
+		# 原版人物修正
+		PRC_mao_zedong = {
+			remove_unit_leader_trait = politically_connected
+			add_unit_leader_trait = brilliant_strategist
+		}
+		PRC_he_yuandang = {
+			set_portraits = {
+				civilian = {
+					small = GFX_portrait_Wu_YunDuo_small
+				}
+			}
+		}
+		PRC_fang_zeyi = {
+			set_portraits = {
+				army = {
+					small = GFX_portrait_Fang_ZiYi_small
+				}
+			}
+		}
+		PRC_lin_bojiu = {
+			set_portraits = {
+				civilian = {
+					small = GFX_portrait_Lin_BoQu_small
+				}
+			}
+		}
+		# 原版徐向前只有内阁身份，重建为“内阁 + 将领”
+		retire_character = PRC_xu_xiangqian
+		if = {
+			limit = {
+				has_dlc = "No Compromise, No Surrender"
+			}
+			generate_character = {
+				token_base = PRC_xu_xiangqian
+				name = PRC_xu_xiangqian
+				portraits = {
+					army = {
+						large = GFX_portrait_Xu_XiangQian
+						small = GFX_portrait_Xu_XiangQian_small
+					}
+				}
+				corps_commander = {
+					skill = 2
+					attack_skill = 3
+					defense_skill = 2
+					planning_skill = 2
+					logistics_skill = 2
+					legacy_id = -1
+				}
+				advisor = {
+					slot = high_command
+					idea_token = high_command
+					ledger = army
+					allowed = {
+						original_tag = PRC
+					}
+					traits = {
+						PRC_base_builder
+					}
+					cost = 100
+					ai_will_do = {
+						base = 1
+					}
+				}
+			}
+		}
+		else = {
+			generate_character = {
+				token_base = PRC_xu_xiangqian
+				name = PRC_xu_xiangqian
+				portraits = {
+					army = {
+						large = GFX_portrait_Xu_XiangQian
+						small = GFX_portrait_Xu_XiangQian_small
+					}
+				}
+				corps_commander = {
+					skill = 2
+					attack_skill = 3
+					defense_skill = 2
+					planning_skill = 2
+					logistics_skill = 2
+					legacy_id = -1
+				}
+				advisor = {
+					slot = high_command
+					idea_token = high_command
+					ledger = army
+					allowed = {
+						original_tag = PRC
+					}
+					traits = {
+						army_infantry_2
+					}
+					cost = 100
+					ai_will_do = {
+						base = 1
+					}
+				}
+			}
+		}
+		# 当前模组中已经落地定义的 PRC 追加人物
+		recruit_character = PRC_Xu_HaiDong_plus
+		recruit_character = PRC_Huang_KeCheng_plus
+		recruit_character = PRC_Tan_Zheng_plus
+		recruit_character = PRC_Wang_ShuSheng_plus
+		recruit_character = PRC_Xu_GuangDa_plus
+		recruit_character = PRC_Zhou_XiHan
+		recruit_character = PRC_Zeng_KeLin
+		recruit_character = PRC_Huang_ZhongCheng
+		recruit_character = PRC_Ma_ZhongQuan
+		recruit_character = PRC_Liu_HuaQing
+		recruit_character = PRC_Liu_ChangYi
+	}
+}

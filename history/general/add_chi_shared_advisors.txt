@@ -1,9 +1,8 @@
 1936.1.1 = {
 	CHI = {
-		# 原版适配测试
-		# 暂时只考虑原版，不处理 56 之路分流
+		# 原版 / 56 双路径：add_leaders_using_r56（game_rule 指纹为主，见 common/scripted_triggers）。
 		# 已确认 add_corps_commander_role 对“原本只有内阁身份”的角色有地形特质成长问题，
-		# 这里统一改用 retire_character + generate_character 的方式测试新版本适配。
+		# 统一改用 retire_character + generate_character 做属性/身份矫正。
 		retire_character = CHI_xiao_yisu
 		retire_character = CHI_he_yingqin
 		retire_character = CHI_hsueh_yueh
@@ -525,15 +524,14 @@
 				}
 			}
 		}
-		# 当前模组中已经落地定义的 CHI 追加人物
-		recruit_character = CHI_Shen_HongLie
+		# 模组追加人物：两侧共用（上游无同 token 的补全）
 		recruit_character = CHI_Deng_ZhaoXiang
 		recruit_character = CHI_Sa_ZhenBing
 		recruit_character = CHI_Chen_JiLiang
 		recruit_character = CHI_Cheng_Qian
 		recruit_character = CHI_Sun_LianZhong
 		recruit_character = CHI_Shang_Zhen
-		recruit_character = CHI_Zhang_ZhiZhong
+		# CHI_Zhang_ZhiZhong 已由上方 retire+generate CHI_zhang_zhizhong 处理，禁止再招驼峰撞 ID
 		recruit_character = CHI_Luo_ZhuoYing
 		recruit_character = CHI_Song_XiLian
 		recruit_character = CHI_Guan_LinZheng
@@ -553,20 +551,142 @@
 		recruit_character = CHI_Tang_EnBo
 		recruit_character = CHI_Huang_Wei
 		recruit_character = CHI_Yang_Jie
-		recruit_character = CHI_Xu_TingYao
-		# 使用当前模组中的人物大/小图
-		CHI_sun_li_jen = {
-			set_portraits = {
+		recruit_character = CHI_Hao_MengLing
+		# 与原版/NCNS 蛇形 token 同 person_id：禁止再招驼峰定义。
+		# 已招募则 retire + generate 补模组肖像/将领身份；未招募则 generate。
+		if = {
+			limit = {
+				has_character = CHI_shen_honglie
+			}
+			retire_character = CHI_shen_honglie
+		}
+		generate_character = {
+			token_base = CHI_shen_honglie
+			name = CHI_shen_honglie
+			portraits = {
 				army = {
-					large = GFX_portrait_Sun_LiRen
-					small = GFX_portrait_Sun_LiRen_small
+					large = GFX_portrait_Shen_HongLie
+					small = GFX_portrait_Shen_HongLie_small
+				}
+			}
+			advisor = {
+				cost = 100
+				slot = theorist
+				idea_token = CHI_shen_honglie
+				ledger = navy
+				allowed = {
+					original_tag = CHI
+				}
+				traits = {
+					naval_theorist
+				}
+			}
+			navy_leader = {
+				traits = {
+					green_water_expert
+				}
+				skill = 1
+				attack_skill = 1
+				defense_skill = 1
+				maneuvering_skill = 1
+				coordination_skill = 1
+				legacy_id = -1
+			}
+		}
+		if = {
+			limit = {
+				has_character = CHI_xu_tingyao
+			}
+			retire_character = CHI_xu_tingyao
+		}
+		generate_character = {
+			token_base = CHI_xu_tingyao
+			name = CHI_xu_tingyao
+			portraits = {
+				army = {
+					large = GFX_portrait_Xu_TingYao
+				}
+			}
+			scientist = {
+				traits = {
+					scientist_trait_armored_specialist
+				}
+				skills = {
+					specialization_land = 2
+				}
+			}
+			corps_commander = {
+				traits = {
+					armor_officer
+					career_officer
+				}
+				skill = 3
+				attack_skill = 3
+				defense_skill = 1
+				planning_skill = 2
+				logistics_skill = 2
+				legacy_id = -1
+			}
+		}
+		# 蒋光鼐：NCNS 已在 CHI；只换模组肖像，不改归属
+		if = {
+			limit = {
+				has_character = CHI_jiang_guangnai
+			}
+			CHI_jiang_guangnai = {
+				set_portraits = {
+					army = {
+						large = GFX_portrait_Jiang_GuangNai
+						small = GFX_portrait_Jiang_GuangNai_small
+					}
 				}
 			}
 		}
-		CHI_zhang_guotao = {
-			set_portraits = {
-				civilian = {
-					large = GFX_portrait_Zhang_GuoTao
+		# 使用当前模组中的人物大/小图
+		if = {
+			limit = {
+				has_character = CHI_sun_li_jen
+			}
+			CHI_sun_li_jen = {
+				set_portraits = {
+					army = {
+						large = GFX_portrait_Sun_LiRen
+						small = GFX_portrait_Sun_LiRen_small
+					}
+				}
+			}
+		}
+		# R56 人物库无 CHI_zhang_guotao，禁止写死 character scope。
+		# NCNS / R56：CHI_zhang_guotao_kmt；无 NCNS 原版：every_character 匹配 CHI_zhang_guotao。
+		if = {
+			limit = {
+				has_character = CHI_zhang_guotao_kmt
+			}
+			CHI_zhang_guotao_kmt = {
+				set_portraits = {
+					civilian = {
+						large = GFX_portrait_Zhang_GuoTao
+					}
+				}
+			}
+		}
+		else_if = {
+			limit = {
+				NOT = {
+					add_leaders_using_r56 = yes
+				}
+				NOT = {
+					has_dlc = "No Compromise, No Surrender"
+				}
+			}
+			every_character = {
+				limit = {
+					is_character = CHI_zhang_guotao
+				}
+				set_portraits = {
+					civilian = {
+						large = GFX_portrait_Zhang_GuoTao
+					}
 				}
 			}
 		}

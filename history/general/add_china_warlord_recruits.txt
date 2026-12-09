@@ -1,0 +1,77 @@
+# 军阀/分系将领招募（非替换 history/countries）
+# 从旧版 add_china_shared_advisors 注释块迁出并启用；分流依赖 add_leaders_using_r56。
+1936.1.1 = {
+	GDC = {
+		recruit_character = CHI_Xiang_HanPing
+		recruit_character = CHI_Deng_LongGuang
+	}
+	XIC = {
+		recruit_character = CHI_Yu_XueZhong
+		recruit_character = CHI_He_ZhuGuo
+		recruit_character = CHI_Yang_HuCheng
+		recruit_character = CHI_Zhao_ShouShan
+		recruit_character = CHI_Wang_YiZhe
+	}
+	HBC = {
+		recruit_character = CHI_Feng_ZhiAn
+		recruit_character = CHI_Zhang_KeXia
+		# 56 已有 CHI_zhang_zizhong（同 person_id）；原版用 _plus 独有 token
+		if = {
+			limit = {
+				NOT = {
+					add_leaders_using_r56 = yes
+				}
+			}
+			recruit_character = CHI_Zhang_ZiZhong_plus
+		}
+	}
+	SND = {
+		recruit_character = CHI_Gu_LiangMin
+		recruit_character = CHI_Cao_FuLin
+	}
+	SIC = {
+		recruit_character = CHI_Wang_LingJi
+		recruit_character = CHI_Deng_XiHou
+	}
+	SHX = {
+		if = {
+			limit = {
+				add_leaders_using_r56 = yes
+			}
+			# 56：上游已有 SHX_sun_chu / SHX_yang_chengyan 等，只补模组独有
+			recruit_character = CHI_Yang_AiYuan
+			recruit_character = CHI_Chu_XiChun
+		}
+		else = {
+			recruit_character = CHI_Sun_Chu
+			recruit_character = CHI_Yang_AiYuan
+			recruit_character = CHI_Zhao_ChengShou
+			recruit_character = CHI_Chu_XiChun
+			recruit_character = CHI_Yang_ChengYuan
+		}
+	}
+	XSM = {
+		recruit_character = CHI_Ma_Biao
+	}
+	GSM = {
+		recruit_character = CHI_Ma_Lu
+	}
+	YUN = {
+		if = {
+			limit = {
+				add_leaders_using_r56 = yes
+			}
+			recruit_character = CHI_Zhang_Chong
+			recruit_character = CHI_An_EnPu
+			recruit_character = CHI_Wang_JiaBen
+		}
+		else = {
+			recruit_character = CHI_Sun_Du
+			recruit_character = CHI_Zhang_Chong
+			recruit_character = CHI_An_EnPu
+			recruit_character = CHI_Wang_JiaBen
+		}
+	}
+	# 蒋光鼐：NCNS/上游已在 CHI 招募，不可再分给 GXC；肖像改在 add_chi_shared_advisors
+}
+

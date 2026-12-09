@@ -1,799 +1,213 @@
-# 1936.1.1 = {
-# 	CHI = {
-# 		# 适配56之路
-# 		if = {
-# 			limit = {
-# 				has_global_flag = VOLGA_DON_NOT_BUILT
-# 			}
-# 			retire_character = CHI_fang_zeyi
-# 			CHI_chen_shaokuan = {
-# 				set_portraits = {
-# 					army = {
-# 						small = GFX_portrait_Chen_ShaoKuan_small
-# 					}
-# 				}
-# 			}
-# 			CHI_wang_shuming = {
-# 				set_portraits = {
-# 					army = {
-# 						small = GFX_idea_CHI_wang_shuming
-# 					}
-# 				}
-# 			}
-# 			CHI_zhang_zizhong = {
-# 				set_portraits = {
-# 					army = {
-# 						small = GFX_portrait_Zhang_ZiZhong_small
-# 					}
-# 				}
-# 			}
-# 			generate_character = {
-# 				token_base = CHI_xiao_yisu
-# 				name = CHI_xiao_yisu
-# 				portraits = {
-# 					army = {
-# 						large = GFX_portrait_Xiao_YiSu
-# 						small = GFX_portrait_Xiao_YiSu_small
-# 					}
-# 				}
-# 				corps_commander = {
-# 					traits = {
-# 						harsh_leader
-# 						career_officer
-# 						skilled_staffer
-# 					}
-# 					skill = 2
-# 					attack_skill = 2
-# 					defense_skill = 3
-# 					planning_skill = 3
-# 					logistics_skill = 2
-# 					legacy_id = -1
-# 				}
-# 			}
-# 			recruit_character = CHI_Shen_HongLie
-# 			recruit_character = CHI_Deng_ZhaoXiang
-# 			recruit_character = CHI_Sa_ZhenBing
-# 			recruit_character = CHI_Chen_JiLiang
-# 		}
-# 		# 适配原版
-# 		else = {
-# 			retire_character = CHI_fang_zeyi
-# 			retire_character = CHI_he_yingqin
-# 			generate_character = {
-# 				token_base = CHI_he_yingqin
-# 				name = CHI_he_yingqin
-# 				portraits = {
-# 					army = {
-# 						large = GFX_portrait_He_YingQin
-# 						small = GFX_idea_CHI_he_yingqin
-# 					}
-# 				}
-# 				advisor = {
-# 					slot = army_chief
-# 					idea_token = CHI_he_yingqin
-# 					allowed = {
-# 						original_tag = CHI
-# 					}
-# 					traits = {
-# 						army_chief_maneuver_1
-# 					}
-# 					cost = 100
-# 					ai_will_do = {
-# 						factor = 1
-# 					}
-# 				}
-# 				advisor = {
-# 					slot = political_advisor
-# 					idea_token = CHI_he_yingqin
-# 					allowed = {
-# 						original_tag = CHI
-# 					}
-# 					traits = {
-# 						JUNO_minister_of_defense
-# 					}
-# 					cost = 100
-# 					ai_will_do = {
-# 						factor = 1
-# 					}
-# 				}
-# 				corps_commander = {
-# 					skill = 2
-# 					attack_skill = 2
-# 					defense_skill = 2
-# 					planning_skill = 2
-# 					logistics_skill = 2
-# 					legacy_id = -1
-# 				}
-# 			}
-# 			retire_character = CHI_hsueh_yueh
-# 			generate_character = {
-# 				token_base = CHI_hsueh_yueh
-# 				name = CHI_hsueh_yueh
-# 				portraits = {
-# 					army = {
-# 						large = GFX_portrait_chi_xue_yue
-# 						small = GFX_portrait_CHI_hsueh_yueh_small
-# 					}
-# 				}
-# 				advisor = {
-# 					slot = theorist
-# 					idea_token = CHI_hsueh_yueh
-# 					allowed = {
-# 						original_tag = CHI
-# 					}
-# 					traits = {
-# 						mass_assault_expert
-# 					}
-# 					cost = 100
-# 					ai_will_do = {
-# 						factor = 1
-# 					}
-# 				}
-# 				advisor = {
-# 					slot = high_command
-# 					idea_token = CHI_hsueh_yueh
-# 					allowed = {
-# 						original_tag = CHI
-# 					}
-# 					traits = {
-# 						army_chief_entrenchment_2
-# 					}
-# 					cost = 100
-# 					ai_will_do = {
-# 						factor = 1
-# 					}
-# 				}
-# 				field_marshal = {
-# 					traits = {
-# 						brilliant_strategist
-# 						trait_reckless
-# 						war_hero
-# 						offensive_doctrine
-# 					}
-# 					skill = 3
-# 					attack_skill = 3
-# 					defense_skill = 3
-# 					planning_skill = 1
-# 					logistics_skill = 3
-# 					legacy_id = -1
-# 				}
-# 			}
-# 			CHI_sun_li_jen = {
-# 				set_portraits = {
-# 					army = {
-# 						large = GFX_portrait_Sun_LiRen
-# 						small = GFX_portrait_Sun_LiRen_small
-# 					}
-# 				}
-# 			}
-# 			CHI_zhang_guotao = {
-# 				set_portraits = {
-# 					civilian = {
-# 						large = GFX_portrait_Zhang_GuoTao
-# 					}
-# 				}
-# 			}
-# 			recruit_character = CHI_Shen_HongLie
-# 			recruit_character = CHI_Deng_ZhaoXiang
-# 			recruit_character = CHI_Sa_ZhenBing
-# 			recruit_character = CHI_Chen_JiLiang
-# 			recruit_character = CHI_Cheng_Qian
-# 			recruit_character = CHI_Sun_LianZhong
-# 			recruit_character = CHI_Shang_Zhen
-# 			recruit_character = CHI_Zhang_ZhiZhong
-# 			recruit_character = CHI_Luo_ZhuoYing
-# 			recruit_character = CHI_Song_XiLian
-# 			recruit_character = CHI_Guan_LinZheng
-# 			recruit_character = CHI_Sun_WeiRu
-# 			recruit_character = CHI_Li_MoAn
-# 			recruit_character = CHI_Huang_Jie
-# 			recruit_character = CHI_He_ChengJun
-# 			recruit_character = CHI_Liu_Zhi
-# 			recruit_character = CHI_Xia_Wei
-# 			recruit_character = CHI_Wang_ZhongLian
-# 			recruit_character = CHI_Wu_QiWei
-# 			recruit_character = CHI_Tang_ShiZun
-# 			recruit_character = CHI_Xia_ChuZhong
-# 			recruit_character = CHI_Xu_YuanQuan
-# 			recruit_character = CHI_Li_YuTang
-# 			recruit_character = CHI_Yu_ChengWan
-# 			recruit_character = CHI_Tang_EnBo
-# 			recruit_character = CHI_Huang_Wei
-# 			recruit_character = CHI_Yang_Jie
-# 			recruit_character = CHI_Xu_TingYao
-# 			recruit_character = CHI_Cai_YuanPei
-# 			recruit_character = CHI_Chen_LiFu
-# 			recruit_character = CHI_Fei_Mu
-# 			recruit_character = CHI_Li_ShiZheng
-# 			recruit_character = CHI_Jiang_MengLin
-# 			recruit_character = CHI_Liu_HongSheng
-# 			recruit_character = CHI_Lu_ZuoFu
-# 			recruit_character = CHI_Mao_RenFeng
-# 			recruit_character = CHI_Qian_XinZhi
-# 			recruit_character = CHI_Sun_Ke
-# 			recruit_character = CHI_Wang_ChongHui
-# 			recruit_character = CHI_Wang_ZhengTing
-# 			recruit_character = CHI_Wu_ZhiHui
-# 			recruit_character = CHI_Xue_DuBi
-# 			recruit_character = CHI_Yu_HongJun
-# 			recruit_character = CHI_Ceng_YangFu
-# 			recruit_character = CHI_Zhang_JingJiang
-# 			recruit_character = CHI_Zuo_ShunSheng
-# 		}
-# 	}
-# 	GDC = {
-# 		recruit_character = CHI_Xiang_HanPing
-# 		recruit_character = CHI_Deng_LongGuang
-# 	}
-# 	XIC = {
-# 		recruit_character = CHI_Yu_XueZhong
-# 		recruit_character = CHI_He_ZhuGuo
-# 		recruit_character = CHI_Yang_HuCheng
-# 		recruit_character = CHI_Zhao_ShouShan
-# 		recruit_character = CHI_Wang_YiZhe
-# 	}
-# 	HBC = {
-# 		recruit_character = CHI_Feng_ZhiAn
-# 		recruit_character = CHI_Zhang_ZiZhong
-# 		recruit_character = CHI_Zhang_KeXia
-# 	}
-# 	SND = {
-# 		recruit_character = CHI_Gu_LiangMin
-# 		recruit_character = CHI_Cao_FuLin
-# 	}
-# 	SIC = {
-# 		recruit_character = CHI_Wang_LingJi
-# 		recruit_character = CHI_Deng_XiHou
-# 	}
-# 	PRC = {
-# 		# 适配56之路
-# 		if = {
-# 			limit = {
-# 				has_global_flag = VOLGA_DON_NOT_BUILT
-# 			}
-# 			retire_character = PRC_deng_ye_peng
-# 			PRC_mao_zedong = {
-# 				remove_unit_leader_trait = politically_connected
-# 				add_unit_leader_trait = brilliant_strategist
-# 			}
-# 			PRC_he_yuandang = {
-# 				set_portraits = {
-# 					civilian = {
-# 						small = GFX_portrait_Wu_YunDuo_small
-# 					}
-# 				}
-# 			}
-# 			PRC_fang_zeyi = {
-# 				set_portraits = {
-# 					army = {
-# 						small = GFX_portrait_Fang_ZiYi_small
-# 					}
-# 				}
-# 			}
-# 			PRC_lin_bojiu = {
-# 				set_portraits = {
-# 					civilian = {
-# 						small = GFX_portrait_Lin_BoQu_small
-# 					}
-# 				}
-# 			}
-# 			recruit_character = PRC_Xu_HaiDong_plus
-# 			recruit_character = PRC_Huang_KeCheng_plus
-# 			recruit_character = PRC_Tan_Zheng_plus
-# 			recruit_character = PRC_Wang_ShuSheng_plus
-# 			recruit_character = PRC_Xu_GuangDa_plus
-# 			recruit_character = PRC_Bo_Gu
-# 			recruit_character = PRC_Zhou_XiHan
-# 			recruit_character = PRC_Zeng_KeLin
-# 			recruit_character = PRC_Huang_ZhongCheng
-# 			recruit_character = PRC_Ma_ZhongQuan
-# 			recruit_character = PRC_Liu_HuaQing
-# 			recruit_character = PRC_Liu_ChangYi
-# 			# todo 罗瑞卿、邓小平单独处理
-# 		}
-# 		# 适配原版
-# 		else = {
-# 			retire_character = PRC_deng_ye_peng
-# 			PRC_mao_zedong = {
-# 				remove_unit_leader_trait = politically_connected
-# 				add_unit_leader_trait = brilliant_strategist
-# 			}
-# 			PRC_he_yuandang = {
-# 				set_portraits = {
-# 					civilian = {
-# 						small = GFX_portrait_Wu_YunDuo_small
-# 					}
-# 				}
-# 			}
-# 			PRC_fang_zeyi = {
-# 				set_portraits = {
-# 					army = {
-# 						small = GFX_portrait_Fang_ZiYi_small
-# 					}
-# 				}
-# 			}
-# 			PRC_lin_bojiu = {
-# 				set_portraits = {
-# 					civilian = {
-# 						small = GFX_portrait_Lin_BoQu_small
-# 					}
-# 				}
-# 			}
-# 			retire_character = PRC_xu_xiangqian
-# 			generate_character = {
-# 				token_base = PRC_xu_xiangqian
-# 				name = PRC_xu_xiangqian
-# 				portraits = {
-# 					army = {
-# 						large = GFX_portrait_Xu_XiangQian
-# 						small = GFX_portrait_PRC_xu_xiangqin_small
-# 					}
-# 				}
-# 				corps_commander = {
-# 					traits = {
-# 					}
-# 					skill = 2
-# 					attack_skill = 3
-# 					defense_skill = 2
-# 					planning_skill = 2
-# 					logistics_skill = 2
-# 					legacy_id = -1
-# 				}
-# 				advisor = {
-# 					slot = high_command
-# 					idea_token = PRC_xu_xiangqian
-# 					ledger = army
-# 					allowed = {
-# 						original_tag = PRC
-# 					}
-# 					traits = {
-# 						PRC_base_builder
-# 					}
-# 					cost = 100
-# 					ai_will_do = {
-# 						base = 1
-# 					}
-# 				}
-# 			}
-# 			recruit_character = PRC_Xu_HaiDong_plus
-# 			recruit_character = PRC_Huang_KeCheng_plus
-# 			recruit_character = PRC_Tan_Zheng_plus
-# 			recruit_character = PRC_Wang_ShuSheng_plus
-# 			recruit_character = PRC_Xu_GuangDa_plus
-# 			recruit_character = PRC_Bo_Gu
-# 			recruit_character = PRC_Zhou_XiHan
-# 			recruit_character = PRC_Zeng_KeLin
-# 			recruit_character = PRC_Huang_ZhongCheng
-# 			recruit_character = PRC_Ma_ZhongQuan
-# 			recruit_character = PRC_Liu_HuaQing
-# 			recruit_character = PRC_Liu_ChangYi
-# 			recruit_character = PRC_Bo_YiBo
-# 			recruit_character = PRC_Xiao_Hua
-# 			recruit_character = PRC_Cao_XiangRen
-# 			recruit_character = PRC_Chen_ZhengRen
-# 			recruit_character = PRC_Cheng_FangWu
-# 			recruit_character = PRC_Deng_Fa
-# 			recruit_character = PRC_Qiao_GuanHua
-# 			recruit_character = PRC_Xi_ZhongXun
-# 			recruit_character = PRC_Ye_JiZhuang
-# 			recruit_character = PRC_Wu_YaoZong
-# 			recruit_character = PRC_Kang_KeQing
-# 			recruit_character = PRC_Zhang_WenTian
-# 			recruit_character = PRC_Zhang_DingCheng
-# 			recruit_character = PRC_Li_ShuCheng
-# 			recruit_character = PRC_Li_YunHe
-# 			recruit_character = PRC_Li_KeNong
-# 			recruit_character = PRC_Li_FuChun
-# 			recruit_character = PRC_Li_DeQuan
-# 			recruit_character = PRC_Li_Da
-# 			recruit_character = PRC_Liang_Bin
-# 			recruit_character = PRC_Qu_DuYi
-# 			recruit_character = PRC_Zhang_BoJun
-# 			recruit_character = PRC_Mao_Dun
-# 			recruit_character = PRC_Rong_YiRen
-# 			recruit_character = PRC_Guo_MoRuo
-# 			recruit_character = PRC_Han_ZhenJi
-# 			recruit_character = PRC_Ma_XuLun
-# 			recruit_character = PRC_Deng_XiaoPing
-# 		}
-# 	}
-# 	SHX = {
-# 		# 适配56之路
-# 		if = {
-# 			limit = {
-# 				has_global_flag = VOLGA_DON_NOT_BUILT
-# 			}
-# 			SHX_fu_zuoyi = {
-# 				set_portraits = {
-# 					army = {
-# 						small = GFX_idea_CHI_fu_zuoyi
-# 					}
-# 				}
-# 			}
-# 			SHX_zhao_chengshou = {
-# 				set_portraits = {
-# 					army = {
-# 						large = GFX_portrait_Zhao_ChengShou
-# 						small = GFX_portrait_Zhao_ChengShou_small
-# 					}
-# 				}
-# 			}
-# 			retire_character = SHX_sun_chu
-# 			generate_character = {
-# 				token_base = SHX_sun_chu
-# 				name = CHI_Sun_Chu
-# 				portraits = {
-# 					army = {
-# 						large = GFX_portrait_Sun_Chu
-# 						small = GFX_portrait_Sun_Chu_small
-# 					}
-# 				}
-# 				advisor = {
-# 					slot = political_advisor
-# 					idea_token = SHX_sun_chu
-# 					allowed = {
-# 						original_tag = SHX
-# 					}
-# 					traits = {
-# 						prince_of_terror
-# 					}
-# 				}
-# 				corps_commander = {
-# 					skill = 2
-# 					attack_skill = 2
-# 					defense_skill = 2
-# 					planning_skill = 2
-# 					logistics_skill = 2
-# 					legacy_id = -1
-# 				}
-# 			}
-# 			retire_character = SHX_yang_chengyan
-# 			generate_character = {
-# 				token_base = SHX_yang_chengyan
-# 				name = CHI_Yang_ChengYuan
-# 				portraits = {
-# 					army = {
-# 						large = GFX_portrait_Yang_ChengYuan
-# 						small = GFX_portrait_Yang_ChengYuan_small
-# 					}
-# 				}
-# 				advisor = {
-# 					slot = army_chief
-# 					idea_token = SHX_yang_chengyan
-# 					allowed = {
-# 						original_tag = SHX
-# 					}
-# 					traits = {
-# 						army_chief_offensive_2
-# 					}
-# 					cost = 100
-# 					ai_will_do = {
-# 						factor = 1
-# 					}
-# 				}
-# 				advisor = {
-# 					cost = 100
-# 					slot = theorist
-# 					idea_token = SHX_yang_chengyan2
-# 					ledger = army
-# 					allowed = {
-# 						original_tag = SHX
-# 					}
-# 					traits = {
-# 						military_theorist
-# 					}
-# 				}
-# 				corps_commander = {
-# 					skill = 2
-# 					attack_skill = 2
-# 					defense_skill = 2
-# 					planning_skill = 2
-# 					logistics_skill = 2
-# 					legacy_id = -1
-# 				}
-# 			}
-# 			recruit_character = CHI_Yang_AiYuan
-# 			recruit_character = CHI_Chu_XiChun
-# 		}
-# 		# 适配原版
-# 		else = {
-# 			SHX_fu_zuoyi = {
-# 				set_portraits = {
-# 					army = {
-# 						small = GFX_idea_CHI_fu_zuoyi
-# 					}
-# 				}
-# 			}
-# 			recruit_character = CHI_Sun_Chu
-# 			recruit_character = CHI_Yang_AiYuan
-# 			recruit_character = CHI_Zhao_ChengShou
-# 			recruit_character = CHI_Chu_XiChun
-# 			recruit_character = CHI_Yang_ChengYuan
-# 		}
-# 	}
-# 	XSM = {
-# 		# 适配56之路
-# 		if = {
-# 			limit = {
-# 				has_global_flag = VOLGA_DON_NOT_BUILT
-# 			}
-# 			recruit_character = CHI_Ma_Biao
-# 		}
-# 		# 适配原版
-# 		else = {
-# 			# todo 有缺陷，蠢驴代码问题
-# 			# XSM_ma_bufang = {
-# 			# 	add_corps_commander_role = {
-# 			# 		traits = {
-# 			# 			cavalry_officer
-# 			# 		}
-# 			# 		skill = 3
-# 			# 		attack_skill = 4
-# 			# 		defense_skill = 2
-# 			# 		planning_skill = 2
-# 			# 		logistics_skill = 2
-# 			# 		legacy_id = -1
-# 			# 	}
-# 			# }
-# 			# todo 马鸿逵将领不能升级，P社蠢驴代码问题
-# 			recruit_character = CHI_Ma_Biao
-# 		}
-# 	}
-# 	GSM = {
-# 		# 适配56之路
-# 		if = {
-# 			limit = {
-# 				has_global_flag = VOLGA_DON_NOT_BUILT
-# 			}
-# 			recruit_character = CHI_Ma_Lu
-# 		}
-# 		# 适配原版
-# 		else = {
-# 			# todo 有缺陷，蠢驴代码问题
-# 			# XSM_ma_bufang = {
-# 			# 	add_corps_commander_role = {
-# 			# 		traits = {
-# 			# 			cavalry_officer
-# 			# 		}
-# 			# 		skill = 3
-# 			# 		attack_skill = 4
-# 			# 		defense_skill = 2
-# 			# 		planning_skill = 2
-# 			# 		logistics_skill = 2
-# 			# 		legacy_id = -1
-# 			# 	}
-# 			# }
-# 			# todo 马鸿逵将领不能升级，P社蠢驴代码问题
-# 			recruit_character = CHI_Ma_Lu
-# 		}
-# 	}
-# 	YUN = {
-# 		# 适配56之路
-# 		if = {
-# 			limit = {
-# 				has_global_flag = VOLGA_DON_NOT_BUILT
-# 			}
-# 			YUN_sun_du = {
-# 				set_portraits = {
-# 					army = {
-# 						large = GFX_portrait_Sun_Du
-# 						small = GFX_portrait_Sun_Du_small
-# 					}
-# 				}
-# 			}
-# 			recruit_character = CHI_Zhang_Chong
-# 			recruit_character = CHI_An_EnPu
-# 			recruit_character = CHI_Wang_JiaBen
-# 		}
-# 		# 适配原版
-# 		else = {
-# 			# todo 加入将领待定
-# 			# YUN_long_yun = {
-# 			# 	add_corps_commander_role = {
-# 			# 		traits = {
-# 			# 			war_hero
-# 			# 		}
-# 			# 		skill = 3
-# 			# 		attack_skill = 2
-# 			# 		defense_skill = 3
-# 			# 		planning_skill = 3
-# 			# 		logistics_skill = 2
-# 			# 		legacy_id = -1
-# 			# 	}
-# 			# }
-# 			# YUN_zhou_zhirou = {
-# 			# 	set_portraits = {
-# 			# 		army = {
-# 			# 			small = GFX_portrait_Zhou_ZhiRou_small
-# 			# 		}
-# 			# 	}
-# 			# }
-# 			recruit_character = CHI_Sun_Du
-# 			recruit_character = CHI_Zhang_Chong
-# 			recruit_character = CHI_An_EnPu
-# 			recruit_character = CHI_Wang_JiaBen
-# 		}
-# 	}
-# 	GXC = {
-# 		# 适配56之路
-# 		if = {
-# 			limit = {
-# 				has_global_flag = VOLGA_DON_NOT_BUILT
-# 			}
-# 			recruit_character = CHI_Jiang_GuangNai
-# 		}
-# 		# 适配原版
-# 		else = {
-# 			# todo 有问题，待定
-# 			# GXC_li_zongren = {
-# 			# 	add_corps_commander_role = {
-# 			# 		traits = {
-# 			# 			infantry_officer
-# 			# 		}
-# 			# 		skill = 3
-# 			# 		attack_skill = 3
-# 			# 		defense_skill = 3
-# 			# 		planning_skill = 2
-# 			# 		logistics_skill = 2
-# 			# 	}
-# 			# }
-# 			retire_character = GXC_huang_shaohong
-# 			generate_character = {
-# 				token_base = GXC_huang_shaohong
-# 				name = GXC_huang_shaohong
-# 				portraits = {
-# 					army = {
-# 						large = GFX_portrait_Huang_ShaoHong
-# 						small = GFX_portrait_Huang_ShaoHong_small
-# 					}
-# 				}
-# 				corps_commander = {
-# 					traits = {
-# 						career_officer
-# 						infantry_officer
-# 					}
-# 					skill = 2
-# 					attack_skill = 1
-# 					defense_skill = 2
-# 					planning_skill = 1
-# 					logistics_skill = 2
-# 					legacy_id = -1
-# 				}
-# 				advisor = {
-# 					cost = 100
-# 					slot = army_chief
-# 					idea_token = GXC_huang_shaohong
-# 					ledger = army
-# 					allowed = {
-# 						original_tag = GXC
-# 					}
-# 					traits = {
-# 						army_chief_offensive_2
-# 					}
-# 				}
-# 			}
-# 			retire_character = GXC_li_jishen
-# 			generate_character = {
-# 				token_base = GXC_li_jishen
-# 				name = GXC_li_jishen
-# 				portraits = {
-# 					army = {
-# 						large = GFX_portrait_Li_JiShen
-# 						small = GFX_portrait_Li_JiShen_small
-# 					}
-# 				}
-# 				corps_commander = {
-# 					traits = {
-# 						CHI_dubious_loyalty
-# 						career_officer
-# 						skilled_staffer
-# 					}
-# 					skill = 3
-# 					attack_skill = 3
-# 					defense_skill = 2
-# 					planning_skill = 3
-# 					logistics_skill = 2
-# 					legacy_id = -1
-# 				}
-# 				advisor = {
-# 					slot = political_advisor
-# 					idea_token = GXC_li_jishen
-# 					allowed = {
-# 						original_tag = GXC
-# 					}
-# 					traits = {
-# 						smooth_talking_charmer
-# 					}
-# 				}
-# 			}
-# 			GXC_wang_shuming = {
-# 				set_portraits = {
-# 					army = {
-# 						small = GFX_idea_CHI_wang_shuming
-# 					}
-# 				}
-# 			}
-# 			recruit_character = CHI_Jiang_GuangNai
-# 		}
-# 	}
-# 	SIK = {
-# 		# 适配56之路
-# 		if = {
-# 			limit = {
-# 				has_global_flag = VOLGA_DON_NOT_BUILT
-# 			}
-# 		}
-# 		# 适配原版
-# 		else = {
-# 		}
-# 	}
-# 	MAN = {
-# 		# 适配56之路
-# 		if = {
-# 			limit = {
-# 				has_global_flag = VOLGA_DON_NOT_BUILT
-# 			}
-# 			MAN_naoki_hoshino = {
-# 				set_portraits = {
-# 					civilian = {
-# 						small = GFX_portrait_Naoki_Hoshino_small
-# 					}
-# 				}
-# 			}
-# 			recruit_character = MAN_Ji_Xing
-# 			recruit_character = MAN_Xing_ShiLian
-# 			recruit_character = MAN_Yu_ChenCheng
-# 			recruit_character = MAN_Lin_Qi
-# 			recruit_character = MAN_Rokusashi_Takebe
-# 			recruit_character = MAN_Yu_JingTao
-# 			recruit_character = MAN_Zhao_XinBo
-# 			recruit_character = MAN_Cheng_ZhiYuan
-# 			recruit_character = MAN_Wang_ZhiYou
-# 			recruit_character = MAN_Ding_Mo
-# 			recruit_character = MAN_Ren_YuanDao
-# 			recruit_character = MAN_Fu_XiaoAn
-# 			recruit_character = MAN_Liu_Pei
-# 			recruit_character = MAN_Cui_PeiDe
-# 			recruit_character = MAN_Pang_BingXun
-# 			recruit_character = MAN_Li_ShiQun
-# 			recruit_character = MAN_Yang_KuiYi
-# 			recruit_character = MAN_Lin_BaiSheng
-# 			recruit_character = MAN_Mei_SiPing
-# 			recruit_character = MAN_Shen_ZhenGang
-# 			recruit_character = MAN_Luo_JunQiang
-# 			recruit_character = MAN_Chen_Qun
-# 			recruit_character = MAN_Bao_WenYue
-# 			recruit_character = MAN_Huang_DaWei
-# 			recruit_character = MAN_Qi_XieYuan
-# 		}
-# 		# 适配原版
-# 		else = {
-# 			recruit_character = MAN_Ji_Xing
-# 			recruit_character = MAN_Xing_ShiLian
-# 			recruit_character = MAN_Yu_ChenCheng
-# 			recruit_character = MAN_Lin_Qi
-# 			recruit_character = MAN_Rokusashi_Takebe
-# 			recruit_character = MAN_Naoki_Hoshino
-# 			recruit_character = MAN_Yu_JingTao
-# 			recruit_character = MAN_Zhao_XinBo
-# 			recruit_character = MAN_Cheng_ZhiYuan
-# 			recruit_character = MAN_Wang_ZhiYou
-# 			recruit_character = MAN_Ding_Mo
-# 			recruit_character = MAN_Ren_YuanDao
-# 			recruit_character = MAN_Fu_XiaoAn
-# 			recruit_character = MAN_Liu_Pei
-# 			recruit_character = MAN_Cui_PeiDe
-# 			recruit_character = MAN_Pang_BingXun
-# 			recruit_character = MAN_Li_ShiQun
-# 			recruit_character = MAN_Yang_KuiYi
-# 			recruit_character = MAN_Lin_BaiSheng
-# 			recruit_character = MAN_Mei_SiPing
-# 			recruit_character = MAN_Shen_ZhenGang
-# 			recruit_character = MAN_Luo_JunQiang
-# 			recruit_character = MAN_Chen_Qun
-# 			recruit_character = MAN_Bao_WenYue
-# 			recruit_character = MAN_Huang_DaWei
-# 			recruit_character = MAN_Qi_XieYuan
-# 		}
-# 	}
-# }
+# 旧整文件注释块已拆到 add_chi / add_prc / add_china_warlord_recruits / add_man。
+# 这里只保留仍有模组画像、且尚未迁走的军阀/共享补丁。
+# 缺 common/characters 定义的内阁人名（蔡元培等）暂不招募，避免 Unknown character。
+1936.1.1 = {
+	CHI = {
+		if = {
+			limit = {
+				has_character = CHI_chen_shaokuan
+			}
+			CHI_chen_shaokuan = {
+				set_portraits = {
+					army = {
+						small = GFX_portrait_Chen_ShaoKuan_small
+					}
+				}
+			}
+		}
+	}
+	SHX = {
+		if = {
+			limit = {
+				has_character = SHX_fu_zuoyi
+			}
+			SHX_fu_zuoyi = {
+				set_portraits = {
+					army = {
+						small = GFX_idea_CHI_fu_zuoyi
+					}
+				}
+			}
+		}
+		# 56：上游 SHX_sun_chu / SHX_yang_chengyan 仅内阁 → 补将领身份与模组肖像
+		if = {
+			limit = {
+				add_leaders_using_r56 = yes
+			}
+			if = {
+				limit = {
+					has_character = SHX_sun_chu
+				}
+				retire_character = SHX_sun_chu
+				generate_character = {
+					token_base = SHX_sun_chu
+					name = CHI_Sun_Chu
+					portraits = {
+						army = {
+							large = GFX_portrait_Sun_Chu
+							small = GFX_portrait_Sun_Chu_small
+						}
+					}
+					advisor = {
+						slot = political_advisor
+						idea_token = SHX_sun_chu
+						allowed = {
+							original_tag = SHX
+						}
+						traits = {
+							prince_of_terror
+						}
+					}
+					corps_commander = {
+						skill = 2
+						attack_skill = 2
+						defense_skill = 2
+						planning_skill = 2
+						logistics_skill = 2
+						legacy_id = -1
+					}
+				}
+			}
+			if = {
+				limit = {
+					has_character = SHX_yang_chengyan
+				}
+				retire_character = SHX_yang_chengyan
+				generate_character = {
+					token_base = SHX_yang_chengyan
+					name = CHI_Yang_ChengYuan
+					portraits = {
+						army = {
+							large = GFX_portrait_Yang_ChengYuan
+							small = GFX_portrait_Yang_ChengYuan_small
+						}
+					}
+					advisor = {
+						slot = army_chief
+						idea_token = SHX_yang_chengyan
+						allowed = {
+							original_tag = SHX
+						}
+						traits = {
+							army_chief_offensive_2
+						}
+						cost = 100
+						ai_will_do = {
+							factor = 1
+						}
+					}
+					advisor = {
+						cost = 100
+						slot = theorist
+						idea_token = SHX_yang_chengyan2
+						ledger = army
+						allowed = {
+							original_tag = SHX
+						}
+						traits = {
+							military_theorist
+						}
+					}
+					corps_commander = {
+						skill = 2
+						attack_skill = 2
+						defense_skill = 2
+						planning_skill = 2
+						logistics_skill = 2
+						legacy_id = -1
+					}
+				}
+			}
+		}
+	}
+	# YUN_sun_du / MAN_naoki_hoshino 仅存在于 R56 人物库；写死 character scope 会在原版加载时报 Invalid effect。
+	# 原版云南孙渡改肖像已由 add_china_warlord_recruits 招募 CHI_Sun_Du 覆盖。
+	GXC = {
+		# 原版黄绍竑/李济深多为内阁；补将领与模组肖像。56 已去掉黄绍竑招募，跳过。
+		if = {
+			limit = {
+				NOT = {
+					add_leaders_using_r56 = yes
+				}
+			}
+			if = {
+				limit = {
+					has_character = GXC_huang_shaohong
+				}
+				retire_character = GXC_huang_shaohong
+				generate_character = {
+					token_base = GXC_huang_shaohong
+					name = GXC_huang_shaohong
+					portraits = {
+						army = {
+							large = GFX_portrait_Huang_ShaoHong
+							small = GFX_portrait_Huang_ShaoHong_small
+						}
+					}
+					corps_commander = {
+						traits = {
+							career_officer
+							infantry_officer
+						}
+						skill = 2
+						attack_skill = 1
+						defense_skill = 2
+						planning_skill = 1
+						logistics_skill = 2
+						legacy_id = -1
+					}
+					advisor = {
+						cost = 100
+						slot = army_chief
+						idea_token = GXC_huang_shaohong
+						ledger = army
+						allowed = {
+							original_tag = GXC
+						}
+						traits = {
+							army_chief_offensive_2
+						}
+					}
+				}
+			}
+			if = {
+				limit = {
+					has_character = GXC_li_jishen
+				}
+				retire_character = GXC_li_jishen
+				generate_character = {
+					token_base = GXC_li_jishen
+					name = GXC_li_jishen
+					portraits = {
+						army = {
+							large = GFX_portrait_Li_JiShen
+							small = GFX_portrait_Li_JiShen_small
+						}
+					}
+					corps_commander = {
+						traits = {
+							career_officer
+							skilled_staffer
+						}
+						skill = 3
+						attack_skill = 3
+						defense_skill = 2
+						planning_skill = 3
+						logistics_skill = 2
+						legacy_id = -1
+					}
+					advisor = {
+						slot = political_advisor
+						idea_token = GXC_li_jishen
+						allowed = {
+							original_tag = GXC
+						}
+						traits = {
+							smooth_talking_charmer
+						}
+					}
+				}
+			}
+		}
+	}
+}

@@ -1,108 +1,143 @@
-# 1936.1.1 = {
-# 	CHI = {
-# 		# 适配56之路
-# 		if = {
-# 			limit = {
-# 				has_global_flag = VOLGA_DON_NOT_BUILT
-# 			}
-# 			retire_character = PRC_luo_ruiqing
-# 		}
-# 		# 适配原版
-# 		else = {
-# 			retire_character = CHI_kwong_jiang
-# 			retire_character = PRC_deng_xiaoping
-# 			retire_character = PRC_luo_ruiqing
-# 		}
-# 	}
-# 	PRC = {
-# 		# 适配56之路
-# 		if = {
-# 			limit = {
-# 				has_global_flag = VOLGA_DON_NOT_BUILT
-# 			}
-# 		}
-# 		# 适配原版
-# 		else = {
-# 			retire_character = generic_communist_revolutionary
-# 		}
-# 	}
-# 	SHX = {
-# 		# 适配56之路
-# 		if = {
-# 			limit = {
-# 				has_global_flag = VOLGA_DON_NOT_BUILT
-# 			}
-# 			retire_character = PRC_luo_ruiqing
-# 		}
-# 		# 适配原版
-# 		else = {
-# 			retire_character = PRC_deng_xiaoping
-# 			retire_character = PRC_luo_ruiqing
-# 		}
-# 	}
-# 	XSM = {
-# 		# 适配56之路
-# 		if = {
-# 			limit = {
-# 				has_global_flag = VOLGA_DON_NOT_BUILT
-# 			}
-# 		}
-# 		# 适配原版
-# 		else = {
-# 			retire_character = PRC_deng_xiaoping
-# 			retire_character = PRC_luo_ruiqing
-# 		}
-# 	}
-# 	YUN = {
-# 		# 适配56之路
-# 		if = {
-# 			limit = {
-# 				has_global_flag = VOLGA_DON_NOT_BUILT
-# 			}
-# 		}
-# 		# 适配原版
-# 		else = {
-# 			retire_character = PRC_deng_xiaoping
-# 			retire_character = PRC_luo_ruiqing
-# 		}
-# 	}
-# 	GXC = {
-# 		# 适配56之路
-# 		if = {
-# 			limit = {
-# 				has_global_flag = VOLGA_DON_NOT_BUILT
-# 			}
-# 		}
-# 		# 适配原版
-# 		else = {
-# 			retire_character = PRC_deng_xiaoping
-# 			retire_character = PRC_luo_ruiqing
-# 		}
-# 	}
-# 	SIK = {
-# 		# 适配56之路
-# 		if = {
-# 			limit = {
-# 				has_global_flag = VOLGA_DON_NOT_BUILT
-# 			}
-# 		}
-# 		# 适配原版
-# 		else = {
-# 			retire_character = PRC_deng_xiaoping
-# 			retire_character = PRC_luo_ruiqing
-# 		}
-# 	}
-# 	MAN = {
-# 		# 适配56之路
-# 		if = {
-# 			limit = {
-# 				has_global_flag = VOLGA_DON_NOT_BUILT
-# 			}
-# 		}
-# 		# 适配原版
-# 		else = {
-# 			retire_character = PRC_deng_xiaoping
-# 			retire_character = PRC_luo_ruiqing
-# 		}
-# 	}
-# }
+# 清理军阀/CHI 上误挂的 PRC 占位共享人；全部 has_character 护栏。
+# 不退休 CHI_kwong_jiang（NCNS 正规共享顾问，无替代定义）。
+1936.1.1 = {
+	CHI = {
+		if = {
+			limit = {
+				has_character = PRC_luo_ruiqing
+			}
+			retire_character = PRC_luo_ruiqing
+		}
+		if = {
+			limit = {
+				NOT = {
+					add_leaders_using_r56 = yes
+				}
+				has_character = PRC_deng_xiaoping
+			}
+			retire_character = PRC_deng_xiaoping
+		}
+	}
+	SHX = {
+		if = {
+			limit = {
+				has_character = PRC_luo_ruiqing
+			}
+			retire_character = PRC_luo_ruiqing
+		}
+		if = {
+			limit = {
+				NOT = {
+					add_leaders_using_r56 = yes
+				}
+				has_character = PRC_deng_xiaoping
+			}
+			retire_character = PRC_deng_xiaoping
+		}
+	}
+	XSM = {
+		if = {
+			limit = {
+				NOT = {
+					add_leaders_using_r56 = yes
+				}
+			}
+			if = {
+				limit = {
+					has_character = PRC_deng_xiaoping
+				}
+				retire_character = PRC_deng_xiaoping
+			}
+			if = {
+				limit = {
+					has_character = PRC_luo_ruiqing
+				}
+				retire_character = PRC_luo_ruiqing
+			}
+		}
+	}
+	YUN = {
+		if = {
+			limit = {
+				NOT = {
+					add_leaders_using_r56 = yes
+				}
+			}
+			if = {
+				limit = {
+					has_character = PRC_deng_xiaoping
+				}
+				retire_character = PRC_deng_xiaoping
+			}
+			if = {
+				limit = {
+					has_character = PRC_luo_ruiqing
+				}
+				retire_character = PRC_luo_ruiqing
+			}
+		}
+	}
+	GXC = {
+		if = {
+			limit = {
+				NOT = {
+					add_leaders_using_r56 = yes
+				}
+			}
+			if = {
+				limit = {
+					has_character = PRC_deng_xiaoping
+				}
+				retire_character = PRC_deng_xiaoping
+			}
+			if = {
+				limit = {
+					has_character = PRC_luo_ruiqing
+				}
+				retire_character = PRC_luo_ruiqing
+			}
+		}
+	}
+	SIK = {
+		if = {
+			limit = {
+				NOT = {
+					add_leaders_using_r56 = yes
+				}
+			}
+			if = {
+				limit = {
+					has_character = PRC_deng_xiaoping
+				}
+				retire_character = PRC_deng_xiaoping
+			}
+			if = {
+				limit = {
+					has_character = PRC_luo_ruiqing
+				}
+				retire_character = PRC_luo_ruiqing
+			}
+		}
+	}
+	MAN = {
+		if = {
+			limit = {
+				NOT = {
+					add_leaders_using_r56 = yes
+				}
+			}
+			if = {
+				limit = {
+					has_character = PRC_deng_xiaoping
+				}
+				retire_character = PRC_deng_xiaoping
+			}
+			if = {
+				limit = {
+					has_character = PRC_luo_ruiqing
+				}
+				retire_character = PRC_luo_ruiqing
+			}
+		}
+	}
+}

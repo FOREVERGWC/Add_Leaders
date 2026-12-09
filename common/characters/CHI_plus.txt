@@ -167,28 +167,10 @@ characters = {
 			legacy_id = -1
 		}
 	}
-	CHI_Shen_HongLie = {
-		name = CHI_Shen_HongLie
-		portraits = {
-			army = {
-				large = GFX_portrait_Shen_HongLie
-				small = GFX_portrait_Shen_HongLie_small
-			}
-		}
-		navy_leader = {
-			traits = {
-				green_water_expert
-			}
-			skill = 1
-			attack_skill = 1
-			defense_skill = 1
-			maneuvering_skill = 1
-			coordination_skill = 1
-			legacy_id = -1
-		}
-	}
-	CHI_Zhang_ZiZhong = {
-		name = HBC_zhang_zizhong
+	# CHI_Shen_HongLie / CHI_Xu_TingYao / CHI_Jiang_GuangNai 已移除：
+	# 与原版蛇形 token 同 person_id，改由 history retire+generate / set_portraits 处理。
+	CHI_Zhang_ZiZhong_plus = {
+		name = CHI_Zhang_ZiZhong_plus
 		portraits = {
 			army = {
 				large = GFX_portrait_Zhang_ZiZhong
@@ -518,27 +500,6 @@ characters = {
 			legacy_id = -1
 		}
 	}
-	CHI_Jiang_GuangNai = {
-		name = CHI_Jiang_GuangNai
-		portraits = {
-			army = {
-				large = GFX_portrait_Jiang_GuangNai
-				small = GFX_portrait_Jiang_GuangNai_small
-			}
-		}
-		corps_commander = {
-			traits = {
-				career_officer
-				cavalry_officer
-			}
-			skill = 2
-			attack_skill = 2
-			defense_skill = 2
-			planning_skill = 2
-			logistics_skill = 1
-			legacy_id = -1
-		}
-	}
 	CHI_Cheng_Qian = {
 		name = CHI_Cheng_Qian
 		portraits = {
@@ -602,29 +563,7 @@ characters = {
 			legacy_id = -1
 		}
 	}
-	CHI_Zhang_ZhiZhong = {
-		name = CHI_Zhang_ZhiZhong
-		portraits = {
-			army = {
-				large = GFX_portrait_Zhang_ZhiZhong
-				small = GFX_portrait_Zhang_ZhiZhong_small
-			}
-		}
-		corps_commander = {
-			traits = {
-				career_officer
-				infantry_officer
-				infantry_leader
-				skilled_staffer
-			}
-			skill = 3
-			attack_skill = 2
-			defense_skill = 3
-			planning_skill = 2
-			logistics_skill = 2
-			legacy_id = -1
-		}
-	}
+	# CHI_Zhang_ZhiZhong 已移除：与 CHI_zhang_zhizhong 同 person_id，改由 history generate。
 	CHI_Luo_ZhuoYing = {
 		name = CHI_Luo_ZhuoYing
 		portraits = {
@@ -1150,26 +1089,6 @@ characters = {
 			ai_will_do = {
 				factor = 1
 			}
-		}
-	}
-	CHI_Xu_TingYao = {
-		name = CHI_Xu_TingYao
-		portraits = {
-			army = {
-				large = GFX_portrait_Xu_TingYao
-			}
-		}
-		corps_commander = {
-			traits = {
-				armor_officer
-				career_officer
-			}
-			skill = 3
-			attack_skill = 3
-			defense_skill = 1
-			planning_skill = 2
-			logistics_skill = 2
-			legacy_id = -1
 		}
 	}
 }

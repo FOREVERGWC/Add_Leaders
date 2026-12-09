@@ -1,0 +1,21 @@
+# 开局后自检：把检测结果落到全局旗，便于 debug / 控制台核对（recruit 仍在 history 完成）。
+# on_startup 无国家 ROOT，需进入 country 作用域再求值 scripted_trigger。
+on_actions = {
+	on_startup = {
+		effect = {
+			random_country = {
+				if = {
+					limit = {
+						add_leaders_using_r56 = yes
+					}
+					set_global_flag = add_leaders_detected_r56
+					clr_global_flag = add_leaders_detected_vanilla
+				}
+				else = {
+					set_global_flag = add_leaders_detected_vanilla
+					clr_global_flag = add_leaders_detected_r56
+				}
+			}
+		}
+	}
+}

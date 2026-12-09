@@ -1,24 +1,5 @@
 characters = {
-	PRC_Deng_XiaoPing = {
-		name = PRC_deng_ye_peng
-		portraits = {
-			army = {
-				large = GFX_portrait_Deng_XiaoPing
-			}
-		}
-		corps_commander = {
-			traits = {
-				PRC_survivor_of_the_long_march
-				politically_connected
-			}
-			skill = 1
-			attack_skill = 1
-			defense_skill = 1
-			planning_skill = 1
-			logistics_skill = 1
-			legacy_id = -1
-		}
-	}
+	# PRC_Deng_XiaoPing 已移除：与原版 PRC_deng_xiaoping 同 person_id，改由 history set_portraits。
 	PRC_Xu_HaiDong_plus = {
 		name = PRC_Xu_HaiDong_plus
 		portraits = {

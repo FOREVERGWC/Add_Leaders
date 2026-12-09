@@ -603,8 +603,9 @@ characters = {
 			}
 		}
 	}
-	MAN_Qi_XieYuan = {
-		name = MAN_Qi_XieYuan
+	# 56 已有 MAN_qi_xieyuan；原版 RNG 用 _plus 独有 token
+	MAN_Qi_XieYuan_plus = {
+		name = MAN_Qi_XieYuan_plus
 		portraits = {
 			army = {
 				large = GFX_portrait_Qi_XieYuan
@@ -625,7 +626,7 @@ characters = {
 		}
 		advisor = {
 			slot = high_command
-			idea_token = MAN_Qi_XieYuan
+			idea_token = MAN_Qi_XieYuan_plus
 			ledger = army
 			allowed = {
 				original_tag = RNG

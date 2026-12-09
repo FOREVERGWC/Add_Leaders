@@ -1,38 +1,78 @@
 1936.1.1 = {
 	PRC = {
-		# 原版适配
-		# 暂时只考虑原版，不处理 56 之路分流
-		# 用当前模组版本替换原版占位人物
-		retire_character = PRC_deng_ye_peng
-		recruit_character = PRC_Deng_XiaoPing
+		# NCNS 起邓小平为 PRC_deng_xiaoping，占位顾问仅在无 DLC 时招募。
+		# 禁止再招驼峰 PRC_Deng_XiaoPing（与蛇形 token 同 person_id）。
+		if = {
+			limit = {
+				has_character = PRC_deng_xiaoping
+			}
+			PRC_deng_xiaoping = {
+				set_portraits = {
+					army = {
+						large = GFX_portrait_Deng_XiaoPing
+					}
+				}
+			}
+		}
+		if = {
+			limit = {
+				has_character = PRC_deng_ye_peng
+			}
+			retire_character = PRC_deng_ye_peng
+		}
 		# 原版人物修正
-		PRC_mao_zedong = {
-			remove_unit_leader_trait = politically_connected
-			add_unit_leader_trait = brilliant_strategist
+		if = {
+			limit = {
+				has_character = PRC_mao_zedong
+			}
+			PRC_mao_zedong = {
+				remove_unit_leader_trait = politically_connected
+				add_unit_leader_trait = brilliant_strategist
+			}
 		}
-		PRC_he_yuandang = {
-			set_portraits = {
-				civilian = {
-					small = GFX_portrait_Wu_YunDuo_small
+		if = {
+			limit = {
+				has_character = PRC_he_yuandang
+			}
+			PRC_he_yuandang = {
+				set_portraits = {
+					civilian = {
+						small = GFX_portrait_Wu_YunDuo_small
+					}
 				}
 			}
 		}
-		PRC_fang_zeyi = {
-			set_portraits = {
-				army = {
-					small = GFX_portrait_Fang_ZiYi_small
+		if = {
+			limit = {
+				has_character = PRC_fang_zeyi
+			}
+			PRC_fang_zeyi = {
+				set_portraits = {
+					army = {
+						small = GFX_portrait_Fang_ZiYi_small
+					}
 				}
 			}
 		}
-		PRC_lin_bojiu = {
-			set_portraits = {
-				civilian = {
-					small = GFX_portrait_Lin_BoQu_small
+		if = {
+			limit = {
+				has_character = PRC_lin_bojiu
+			}
+			PRC_lin_bojiu = {
+				set_portraits = {
+					civilian = {
+						small = GFX_portrait_Lin_BoQu_small
+					}
 				}
 			}
 		}
 		# 原版徐向前只有内阁身份，重建为“内阁 + 将领”
-		retire_character = PRC_xu_xiangqian
+		if = {
+			limit = {
+				has_character = PRC_xu_xiangqian
+			}
+			retire_character = PRC_xu_xiangqian
+		}
 		if = {
 			limit = {
 				has_dlc = "No Compromise, No Surrender"

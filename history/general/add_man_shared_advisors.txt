@@ -34,6 +34,14 @@
 		recruit_character = MAN_Chen_Qun
 		recruit_character = MAN_Bao_WenYue
 		recruit_character = MAN_Huang_DaWei
-		recruit_character = MAN_Qi_XieYuan
+		# 56 已把 MAN_qi_xieyuan 分给 MAN；原版才给 RNG 补 _plus
+		if = {
+			limit = {
+				NOT = {
+					add_leaders_using_r56 = yes
+				}
+			}
+			recruit_character = MAN_Qi_XieYuan_plus
+		}
 	}
 }

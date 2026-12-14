@@ -1,6 +1,21 @@
 # 军阀/分系将领招募（非替换 history/countries）
 # 从旧版 add_china_shared_advisors 注释块迁出并启用；分流依赖 add_leaders_using_r56。
 1936.1.1 = {
+	# 无 NCNS 时原版把张学良放在 CHI、万福麟不招募；桌面分别为东北军、宋哲元部
+	CHI = {
+		if = {
+			limit = {
+				has_character = CHI_zhang_xueliang
+			}
+			retire_character = CHI_zhang_xueliang
+		}
+		if = {
+			limit = {
+				has_character = CHI_wan_fulin
+			}
+			retire_character = CHI_wan_fulin
+		}
+	}
 	GDC = {
 		recruit_character = CHI_Xiang_HanPing
 		recruit_character = CHI_Deng_LongGuang
@@ -11,6 +26,28 @@
 		recruit_character = CHI_Yang_HuCheng
 		recruit_character = CHI_Zhao_ShouShan
 		recruit_character = CHI_Wang_YiZhe
+		recruit_character = CHI_Su_BingWen
+		if = {
+			limit = {
+				NOT = {
+					has_character = CHI_zhang_xueliang
+				}
+			}
+			recruit_character = CHI_zhang_xueliang
+		}
+		if = {
+			limit = {
+				has_character = CHI_zhang_xueliang
+			}
+			CHI_zhang_xueliang = {
+				set_portraits = {
+					army = {
+						large = GFX_portrait_Zhang_XueLiang
+						small = GFX_portrait_Zhang_XueLiang_small
+					}
+				}
+			}
+		}
 	}
 	HBC = {
 		recruit_character = CHI_Feng_ZhiAn
@@ -24,14 +61,33 @@
 			}
 			recruit_character = CHI_Zhang_ZiZhong_plus
 		}
+		if = {
+			limit = {
+				NOT = {
+					has_character = CHI_wan_fulin
+				}
+			}
+			recruit_character = CHI_wan_fulin
+		}
 	}
 	SND = {
 		recruit_character = CHI_Gu_LiangMin
 		recruit_character = CHI_Cao_FuLin
 	}
 	SIC = {
+		# 顾祝同按 1936 中央军身份收回 CHI；有 NCNS 时原版把他放在川军
+		if = {
+			limit = {
+				has_character = CHI_gu_zhutong
+			}
+			retire_character = CHI_gu_zhutong
+		}
 		recruit_character = CHI_Wang_LingJi
 		recruit_character = CHI_Deng_XiHou
+		recruit_character = CHI_Tang_ShiZun
+		recruit_character = CHI_Sun_Zhen
+		recruit_character = CHI_Pan_WenHua
+		recruit_character = CHI_Geng_YaoZhang
 	}
 	SHX = {
 		if = {
@@ -59,6 +115,19 @@
 	YUN = {
 		if = {
 			limit = {
+				has_character = YUN_long_yun
+			}
+			YUN_long_yun = {
+				set_portraits = {
+					army = {
+						large = GFX_portrait_Long_Yun
+						small = GFX_portrait_Long_Yun_small
+					}
+				}
+			}
+		}
+		if = {
+			limit = {
 				add_leaders_using_r56 = yes
 			}
 			recruit_character = CHI_Zhang_Chong
@@ -72,6 +141,209 @@
 			recruit_character = CHI_Wang_JiaBen
 		}
 	}
-	# 蒋光鼐：NCNS/上游已在 CHI 招募，不可再分给 GXC；肖像改在 add_chi_shared_advisors
+	GXC = {
+		recruit_character = CHI_Xia_Wei
+		if = {
+			limit = {
+				has_character = GXC_wei_yunsong
+			}
+			retire_character = GXC_wei_yunsong
+		}
+		generate_character = {
+			token_base = GXC_wei_yunsong
+			name = GXC_wei_yunsong
+			portraits = {
+				army = {
+					large = GFX_portrait_Wei_YunSong
+					small = GFX_portrait_Wei_YunSong_small
+				}
+			}
+
+		corps_commander = {
+			traits = {
+				career_officer
+			}
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+			legacy_id = -1
+		}
+		
+		advisor = {
+			slot = political_advisor
+			idea_token = GXC_wei_yunsong_political_advisor
+			allowed = {
+				original_tag = GXC
+			}
+			available = {
+				not_already_hired_except_as = political_advisor
+			}
+			traits = {
+				war_industrialist
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = GXC_wei_yunsong_high_command
+			ledger = army
+			allowed = {
+				original_tag = GXC
+			}
+			available = {
+				not_already_hired_except_as = high_command
+			}
+			traits = {
+				army_entrenchment_1
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1
+			}
+		}
+}
+		if = {
+			limit = {
+				has_character = GXC_liao_lei
+			}
+			retire_character = GXC_liao_lei
+		}
+		generate_character = {
+			token_base = GXC_liao_lei
+			name = GXC_liao_lei
+			portraits = {
+				army = {
+					large = GFX_portrait_Liao_Lei
+					small = GFX_portrait_Liao_Lei_small
+				}
+			}
+		corps_commander = {
+			traits = {
+				career_officer
+				infantry_officer
+			}
+			skill = 2
+			attack_skill = 2
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 2
+			legacy_id = -1
+		}
+		
+
+
+
+
+		advisor = {
+			slot = high_command
+			idea_token = GXC_liao_lei_high_command
+			ledger = army
+			allowed = {
+				original_tag = GXC
+			}
+			traits = {
+				army_infantry_2
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1
+			}
+		}
+}
+		if = {
+			limit = {
+				has_character = GXC_li_pinxian
+			}
+			retire_character = GXC_li_pinxian
+		}
+		generate_character = {
+			token_base = GXC_li_pinxian
+			name = GXC_li_pinxian
+			portraits = {
+				army = {
+					large = GFX_portrait_Li_PinXian
+					small = GFX_portrait_Li_PinXian_small
+				}
+			}
+
+		corps_commander = {
+			traits = {
+				career_officer
+			}
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+			legacy_id = -1
+		}
+		
+		advisor = {
+			slot = army_chief
+			idea_token = GXC_li_pinxian_army_chief
+			ledger = army
+			allowed = {
+				original_tag = GXC
+			}
+			available = {
+				not_already_hired_except_as = army_chief
+			}
+			traits = {
+				army_chief_offensive_1
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = GXC_li_pinxian_high_command
+			ledger = army
+			allowed = {
+				original_tag = GXC
+			}
+			available = {
+				not_already_hired_except_as = high_command
+			}
+			traits = {
+				army_artillery_2
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1
+			}
+		}
+}
+	}
+	# 顾祝同须在川军退役之后再回到中央
+	CHI = {
+		if = {
+			limit = {
+				NOT = {
+					has_character = CHI_gu_zhutong
+				}
+			}
+			recruit_character = CHI_gu_zhutong
+		}
+		if = {
+			limit = {
+				has_character = CHI_gu_zhutong
+			}
+			CHI_gu_zhutong = {
+				set_portraits = {
+					army = {
+						large = GFX_portrait_Gu_ZhuTong
+						small = GFX_portrait_Gu_ZhuTong_small
+					}
+				}
+			}
+		}
+	}
 }
 

@@ -20,7 +20,24 @@ characters = {
 			logistics_skill = 2
 			legacy_id = -1
 		}
-	}
+	
+
+		advisor = {
+			slot = high_command
+			idea_token = PRC_Xu_HaiDong_plus_high_command
+			ledger = army
+			allowed = {
+				original_tag = PRC
+			}
+			traits = {
+				army_infantry_2
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1
+			}
+		}
+}
 	PRC_Huang_KeCheng_plus = {
 		name = PRC_Huang_KeCheng_plus
 		portraits = {
@@ -42,7 +59,46 @@ characters = {
 			logistics_skill = 2
 			legacy_id = -1
 		}
-	}
+	
+
+
+		advisor = {
+			slot = army_chief
+			idea_token = PRC_Huang_KeCheng_plus_army_chief
+			ledger = army
+			allowed = {
+				original_tag = PRC
+			}
+			available = {
+				not_already_hired_except_as = army_chief
+			}
+			traits = {
+				army_chief_organizational_1
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1
+			}
+		}
+		advisor = {
+			slot = theorist
+			idea_token = PRC_Huang_KeCheng_plus_theorist
+			ledger = army
+			allowed = {
+				original_tag = PRC
+			}
+			available = {
+				not_already_hired_except_as = theorist
+			}
+			traits = {
+				military_theorist
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1
+			}
+		}
+}
 	PRC_Tan_Zheng_plus = {
 		name = PRC_Tan_Zheng_plus
 		portraits = {
@@ -63,7 +119,45 @@ characters = {
 			logistics_skill = 2
 			legacy_id = -1
 		}
-	}
+	
+
+
+		advisor = {
+			slot = army_chief
+			idea_token = PRC_Tan_Zheng_plus_army_chief
+			ledger = army
+			allowed = {
+				original_tag = PRC
+			}
+			available = {
+				not_already_hired_except_as = army_chief
+			}
+			traits = {
+				army_chief_morale_1
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = PRC_Tan_Zheng_plus_political_advisor
+			allowed = {
+				original_tag = PRC
+			}
+			available = {
+				not_already_hired_except_as = political_advisor
+			}
+			traits = {
+				JUNO_minister_of_defense
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1
+			}
+		}
+}
 	PRC_Wang_ShuSheng_plus = {
 		name = PRC_Wang_ShuSheng_plus
 		portraits = {
@@ -84,6 +178,12 @@ characters = {
 			logistics_skill = 2
 			legacy_id = -1
 		}
+	
+
+
+
+	
+	
 	}
 	PRC_Xu_GuangDa_plus = {
 		name = PRC_Xu_GuangDa_plus
@@ -97,18 +197,20 @@ characters = {
 			traits = {
 				career_officer
 				armor_officer
-				bearer_of_artillery
 			}
-			skill = 1
+			skill = 2
 			attack_skill = 2
-			defense_skill = 1
-			planning_skill = 1
-			logistics_skill = 1
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
 			legacy_id = -1
 		}
+
+	
+
 		advisor = {
 			slot = high_command
-			idea_token = PRC_Xu_GuangDa_plus
+			idea_token = PRC_Xu_GuangDa_plus_high_command
 			ledger = army
 			allowed = {
 				original_tag = PRC
@@ -116,12 +218,12 @@ characters = {
 			traits = {
 				army_armored_2
 			}
+			cost = 100
 			ai_will_do = {
 				factor = 1
 			}
-			cost = 100
 		}
-	}
+}
 	PRC_Zhou_XiHan = {
 		name = PRC_Zhou_XiHan
 		portraits = {
@@ -131,9 +233,6 @@ characters = {
 			}
 		}
 		navy_leader = {
-			visible = {
-				has_country_flag = PRC_form_PLAN
-			}
 			traits = {
 				PRC_survivor_of_the_long_march
 				skilled_staffer
@@ -143,8 +242,29 @@ characters = {
 			defense_skill = 1
 			maneuvering_skill = 1
 			coordination_skill = 1
+			legacy_id = -1
+			visible = {
+				has_country_flag = PRC_form_PLAN
+			}
 		}
-	}
+	
+
+		advisor = {
+			slot = theorist
+			idea_token = PRC_Zhou_XiHan_theorist
+			ledger = army
+			allowed = {
+				original_tag = PRC
+			}
+			traits = {
+				military_theorist
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1
+			}
+		}
+}
 	PRC_Zeng_KeLin = {
 		name = PRC_Zeng_KeLin
 		portraits = {
@@ -153,28 +273,8 @@ characters = {
 				small = GFX_portrait_Zeng_KeLin_small
 			}
 		}
-		advisor = {
-			slot = high_command
-			ledger = army
-			cost = 50
-			idea_token = PRC_Zeng_KeLin
-			traits = {
-				air_naval_strike_2
-			}
-			allowed = {
-				original_tag = PRC
-			}
-			available = {
-				has_country_flag = PRC_form_PLAN
-			}
-			ai_will_do = {
-				factor = 1
-			}
-		}
+
 		navy_leader = {
-			visible = {
-				has_country_flag = PRC_form_PLAN
-			}
 			traits = {
 				aviation_enthusiast
 			}
@@ -183,8 +283,51 @@ characters = {
 			defense_skill = 1
 			maneuvering_skill = 1
 			coordination_skill = 1
+			legacy_id = -1
+			visible = {
+				has_country_flag = PRC_form_PLAN
+			}
 		}
-	}
+	
+
+
+		advisor = {
+			slot = high_command
+			idea_token = PRC_Zeng_KeLin_high_command
+			ledger = air
+			allowed = {
+				original_tag = PRC
+			}
+			available = {
+				not_already_hired_except_as = high_command
+			}
+			traits = {
+				air_naval_strike_2
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1
+			}
+		}
+		advisor = {
+			slot = navy_chief
+			idea_token = PRC_Zeng_KeLin_navy_chief
+			ledger = navy
+			allowed = {
+				original_tag = PRC
+			}
+			available = {
+				not_already_hired_except_as = navy_chief
+			}
+			traits = {
+				navy_chief_decisive_battle_1
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1
+			}
+		}
+}
 	PRC_Huang_ZhongCheng = {
 		name = PRC_Huang_ZhongCheng
 		portraits = {
@@ -194,9 +337,6 @@ characters = {
 			}
 		}
 		navy_leader = {
-			visible = {
-				has_country_flag = PRC_form_PLAN
-			}
 			traits = {
 				PRC_survivor_of_the_long_march
 			}
@@ -205,8 +345,29 @@ characters = {
 			defense_skill = 1
 			maneuvering_skill = 1
 			coordination_skill = 1
+			legacy_id = -1
+			visible = {
+				has_country_flag = PRC_form_PLAN
+			}
 		}
-	}
+	
+
+		advisor = {
+			slot = high_command
+			idea_token = PRC_Huang_ZhongCheng_high_command
+			ledger = navy
+			allowed = {
+				original_tag = PRC
+			}
+			traits = {
+				navy_screen_1
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1
+			}
+		}
+}
 	PRC_Ma_ZhongQuan = {
 		name = PRC_Ma_ZhongQuan
 		portraits = {
@@ -216,9 +377,6 @@ characters = {
 			}
 		}
 		navy_leader = {
-			visible = {
-				has_country_flag = PRC_form_PLAN
-			}
 			traits = {
 				spotter
 				PRC_survivor_of_the_long_march
@@ -228,8 +386,29 @@ characters = {
 			defense_skill = 1
 			maneuvering_skill = 1
 			coordination_skill = 1
+			legacy_id = -1
+			visible = {
+				has_country_flag = PRC_form_PLAN
+			}
 		}
-	}
+	
+
+		advisor = {
+			slot = high_command
+			idea_token = PRC_Ma_ZhongQuan_high_command
+			ledger = navy
+			allowed = {
+				original_tag = PRC
+			}
+			traits = {
+				navy_screen_1
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1
+			}
+		}
+}
 	PRC_Liu_HuaQing = {
 		name = PRC_Liu_HuaQing
 		portraits = {
@@ -239,9 +418,6 @@ characters = {
 			}
 		}
 		navy_leader = {
-			visible = {
-				has_country_flag = PRC_form_PLAN
-			}
 			traits = {
 				PRC_survivor_of_the_long_march
 				aviation_enthusiast
@@ -252,26 +428,52 @@ characters = {
 			defense_skill = 1
 			maneuvering_skill = 1
 			coordination_skill = 1
-		}
-		advisor = {
-			slot = theorist
-			ledger = navy
-			cost = 50
-			idea_token = PRC_Liu_HuaQing
-			traits = {
-				naval_aviation_pioneer
-			}
-			allowed = {
-				original_tag = PRC
-			}
+			legacy_id = -1
 			visible = {
 				has_country_flag = PRC_form_PLAN
 			}
+		}
+
+	
+
+
+		advisor = {
+			slot = theorist
+			idea_token = PRC_Liu_HuaQing_theorist
+			ledger = navy
+			allowed = {
+				original_tag = PRC
+			}
+			available = {
+				not_already_hired_except_as = theorist
+			}
+			traits = {
+				naval_aviation_pioneer
+			}
+			cost = 100
 			ai_will_do = {
 				factor = 1
 			}
 		}
-	}
+		advisor = {
+			slot = navy_chief
+			idea_token = PRC_Liu_HuaQing_navy_chief
+			ledger = navy
+			allowed = {
+				original_tag = PRC
+			}
+			available = {
+				not_already_hired_except_as = navy_chief
+			}
+			traits = {
+				navy_chief_decisive_battle_1
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1
+			}
+		}
+}
 	PRC_Liu_ChangYi = {
 		name = PRC_Liu_ChangYi
 		portraits = {
@@ -281,9 +483,6 @@ characters = {
 			}
 		}
 		navy_leader = {
-			visible = {
-				has_country_flag = PRC_form_PLAN
-			}
 			traits = {
 				bold
 				PRC_survivor_of_the_long_march
@@ -293,6 +492,27 @@ characters = {
 			defense_skill = 1
 			maneuvering_skill = 1
 			coordination_skill = 1
+			legacy_id = -1
+			visible = {
+				has_country_flag = PRC_form_PLAN
+			}
 		}
-	}
+	
+
+		advisor = {
+			slot = high_command
+			idea_token = PRC_Liu_ChangYi_high_command
+			ledger = navy
+			allowed = {
+				original_tag = PRC
+			}
+			traits = {
+				navy_screen_1
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1
+			}
+		}
+}
 }

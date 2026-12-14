@@ -19,35 +19,41 @@
 						small = GFX_portrait_Xiao_YiSu_small
 					}
 				}
-				advisor = {
-					slot = high_command
-					idea_token = high_command
-					ledger = army
-					allowed = {
-						original_tag = CHI
-					}
-					traits = {
-						army_infantry_2
-					}
-					cost = 100
-					ai_will_do = {
-						factor = 5
-					}
-				}
-				corps_commander = {
-					traits = {
-						harsh_leader
-						career_officer
-						skilled_staffer
-					}
-					skill = 2
-					attack_skill = 2
-					defense_skill = 3
-					planning_skill = 3
-					logistics_skill = 2
-					legacy_id = -1
-				}
+
+		corps_commander = {
+			traits = {
+				skilled_staffer
 			}
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 2
+			legacy_id = -1
+		}
+			
+
+
+
+
+
+
+		advisor = {
+			slot = theorist
+			idea_token = CHI_xiao_yisu_theorist
+			ledger = army
+			allowed = {
+				original_tag = CHI
+			}
+			traits = {
+				military_theorist
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1
+			}
+		}
+}
 			generate_character = {
 				token_base = CHI_he_yingqin
 				name = CHI_he_yingqin
@@ -57,46 +63,80 @@
 						small = GFX_idea_CHI_he_yingqin
 					}
 				}
-				advisor = {
-					slot = army_chief
-					idea_token = army_chief
-					allowed = {
-						original_tag = CHI
-					}
-					traits = {
-						army_chief_maneuver_1
-					}
-					cost = 100
-					ai_will_do = {
-						factor = 1
-					}
-				}
-				advisor = {
-					slot = political_advisor
-					idea_token = political_advisor
-					allowed = {
-						original_tag = CHI
-					}
-					traits = {
-						JUNO_minister_of_defense
-					}
-					cost = 100
-					ai_will_do = {
-						factor = 1
-					}
-				}
-				corps_commander = {
-					skill = 2
-					attack_skill = 2
-					defense_skill = 2
-					planning_skill = 2
-					logistics_skill = 2
-					legacy_id = -1
+
+
+		corps_commander = {
+			traits = {
+				organizer
+			}
+			skill = 3
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 3
+			legacy_id = -1
 					visible = {
 						has_completed_focus = CHI_crackdown_on_corruption_in_recruitment
 					}
-				}
+		}
+			
+
+
+
+		advisor = {
+			slot = army_chief
+			idea_token = CHI_he_yingqin_army_chief
+			ledger = army
+			allowed = {
+				original_tag = CHI
 			}
+			available = {
+				not_already_hired_except_as = army_chief
+			}
+			traits = {
+				army_chief_maneuver_1
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = CHI_he_yingqin_high_command
+			ledger = army
+			allowed = {
+				original_tag = CHI
+			}
+			available = {
+				not_already_hired_except_as = high_command
+			}
+			traits = {
+				army_logistics_1
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = CHI_he_yingqin_political_advisor
+			allowed = {
+				original_tag = CHI
+			}
+			available = {
+				not_already_hired_except_as = political_advisor
+			}
+			traits = {
+				JUNO_minister_of_defense
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1
+			}
+		}
+}
 			generate_character = {
 				token_base = CHI_hsueh_yueh
 				name = CHI_hsueh_yueh
@@ -106,51 +146,45 @@
 						small = GFX_portrait_CHI_hsueh_yueh_small
 					}
 				}
-				advisor = {
-					slot = theorist
-					idea_token = theorist
-					ledger = army
-					allowed = {
-						original_tag = CHI
-					}
-					traits = {
-						mass_assault_expert
-					}
-					cost = 100
-					ai_will_do = {
-						factor = 1
-					}
-				}
-				advisor = {
-					slot = high_command
-					idea_token = high_command
-					ledger = army
-					allowed = {
-						original_tag = CHI
-					}
-					traits = {
-						army_chief_entrenchment_2
-					}
-					cost = 100
-					ai_will_do = {
-						factor = 1
-					}
-				}
-				field_marshal = {
-					traits = {
-						brilliant_strategist
-						trait_reckless
-						war_hero
-						offensive_doctrine
-					}
-					skill = 3
-					attack_skill = 3
-					defense_skill = 3
-					planning_skill = 1
-					logistics_skill = 3
-					legacy_id = -1
-				}
+
+
+		field_marshal = {
+			traits = {
+				brilliant_strategist
+				trait_reckless
+				war_hero
+				offensive_doctrine
 			}
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 1
+			logistics_skill = 3
+			legacy_id = -1
+		}
+			
+
+
+
+
+
+
+		advisor = {
+			slot = army_chief
+			idea_token = CHI_hsueh_yueh_army_chief
+			ledger = army
+			allowed = {
+				original_tag = CHI
+			}
+			traits = {
+				army_chief_offensive_2
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1
+			}
+		}
+}
 			retire_character = CHI_huang_qixiang
 			generate_character = {
 				token_base = CHI_huang_qixiang
@@ -205,36 +239,36 @@
 						small = GFX_portrait_Zhang_ZhiZhong_small
 					}
 				}
-				advisor = {
-					slot = high_command
-					idea_token = high_command
-					ledger = army
-					allowed = {
-						original_tag = CHI
-					}
-					traits = {
-						army_entrenchment_1
-					}
-					cost = 50
-					ai_will_do = {
-						base = 1
-					}
-				}
-				corps_commander = {
-					traits = {
-						career_officer
-						infantry_officer
-						infantry_leader
-						skilled_staffer
-					}
-					skill = 3
-					attack_skill = 2
-					defense_skill = 3
-					planning_skill = 2
-					logistics_skill = 2
-					legacy_id = -1
-				}
+
+		corps_commander = {
+			traits = {
+				career_officer
 			}
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+			legacy_id = -1
+		}
+			
+
+		advisor = {
+			slot = high_command
+			idea_token = CHI_zhang_zhizhong_high_command
+			ledger = army
+			allowed = {
+				original_tag = CHI
+			}
+			traits = {
+				army_entrenchment_1
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1
+			}
+		}
+}
 			retire_character = CHI_jiang_baili
 			generate_character = {
 				token_base = CHI_jiang_baili
@@ -283,35 +317,41 @@
 						small = GFX_portrait_Xiao_YiSu_small
 					}
 				}
-				advisor = {
-					slot = high_command
-					idea_token = high_command
-					ledger = army
-					allowed = {
-						original_tag = CHI
-					}
-					traits = {
-						army_infantry_2
-					}
-					cost = 100
-					ai_will_do = {
-						factor = 2
-					}
-				}
-				corps_commander = {
-					traits = {
-						harsh_leader
-						career_officer
-						skilled_staffer
-					}
-					skill = 2
-					attack_skill = 2
-					defense_skill = 3
-					planning_skill = 3
-					logistics_skill = 2
-					legacy_id = -1
-				}
+
+		corps_commander = {
+			traits = {
+				skilled_staffer
 			}
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 2
+			legacy_id = -1
+		}
+			
+
+
+
+
+
+
+		advisor = {
+			slot = theorist
+			idea_token = CHI_xiao_yisu_theorist
+			ledger = army
+			allowed = {
+				original_tag = CHI
+			}
+			traits = {
+				military_theorist
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1
+			}
+		}
+}
 			generate_character = {
 				token_base = CHI_he_yingqin
 				name = CHI_he_yingqin
@@ -321,46 +361,80 @@
 						small = GFX_idea_CHI_he_yingqin
 					}
 				}
-				advisor = {
-					slot = army_chief
-					idea_token = army_chief
-					allowed = {
-						original_tag = CHI
-					}
-					traits = {
-						army_chief_maneuver_1
-					}
-					cost = 100
-					ai_will_do = {
-						factor = 1
-					}
-				}
-				advisor = {
-					slot = political_advisor
-					idea_token = political_advisor
-					allowed = {
-						original_tag = CHI
-					}
-					traits = {
-						JUNO_minister_of_defense
-					}
-					cost = 100
-					ai_will_do = {
-						factor = 1
-					}
-				}
-				corps_commander = {
-					skill = 2
-					attack_skill = 2
-					defense_skill = 2
-					planning_skill = 2
-					logistics_skill = 2
-					legacy_id = -1
+
+
+		corps_commander = {
+			traits = {
+				organizer
+			}
+			skill = 3
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 3
+			legacy_id = -1
 					visible = {
 						has_completed_focus = CHI_crackdown_on_corruption_in_recruitment
 					}
-				}
+		}
+			
+
+
+
+		advisor = {
+			slot = army_chief
+			idea_token = CHI_he_yingqin_army_chief
+			ledger = army
+			allowed = {
+				original_tag = CHI
 			}
+			available = {
+				not_already_hired_except_as = army_chief
+			}
+			traits = {
+				army_chief_maneuver_1
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = CHI_he_yingqin_high_command
+			ledger = army
+			allowed = {
+				original_tag = CHI
+			}
+			available = {
+				not_already_hired_except_as = high_command
+			}
+			traits = {
+				army_logistics_1
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = CHI_he_yingqin_political_advisor
+			allowed = {
+				original_tag = CHI
+			}
+			available = {
+				not_already_hired_except_as = political_advisor
+			}
+			traits = {
+				JUNO_minister_of_defense
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1
+			}
+		}
+}
 			generate_character = {
 				token_base = CHI_hsueh_yueh
 				name = CHI_hsueh_yueh
@@ -370,51 +444,45 @@
 						small = GFX_portrait_CHI_hsueh_yueh_small
 					}
 				}
-				advisor = {
-					slot = theorist
-					idea_token = theorist
-					ledger = army
-					allowed = {
-						original_tag = CHI
-					}
-					traits = {
-						mass_assault_expert
-					}
-					cost = 100
-					ai_will_do = {
-						factor = 1
-					}
-				}
-				advisor = {
-					slot = high_command
-					idea_token = high_command
-					ledger = army
-					allowed = {
-						original_tag = CHI
-					}
-					traits = {
-						army_chief_entrenchment_2
-					}
-					cost = 100
-					ai_will_do = {
-						factor = 1
-					}
-				}
-				field_marshal = {
-					traits = {
-						brilliant_strategist
-						trait_reckless
-						war_hero
-						offensive_doctrine
-					}
-					skill = 3
-					attack_skill = 3
-					defense_skill = 3
-					planning_skill = 1
-					logistics_skill = 3
-					legacy_id = -1
-				}
+
+
+		field_marshal = {
+			traits = {
+				brilliant_strategist
+				trait_reckless
+				war_hero
+				offensive_doctrine
 			}
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 1
+			logistics_skill = 3
+			legacy_id = -1
+		}
+			
+
+
+
+
+
+
+		advisor = {
+			slot = army_chief
+			idea_token = CHI_hsueh_yueh_army_chief
+			ledger = army
+			allowed = {
+				original_tag = CHI
+			}
+			traits = {
+				army_chief_offensive_2
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1
+			}
+		}
+}
 			retire_character = CHI_yu_hanmou
 			generate_character = {
 				token_base = CHI_yu_hanmou
@@ -497,20 +565,7 @@
 						small = GFX_idea_CHI_li_zongren
 					}
 				}
-				advisor = {
-					slot = army_chief
-					idea_token = army_chief
-					allowed = {
-						original_tag = CHI
-					}
-					traits = {
-						army_chief_defensive_3
-					}
-					cost = 200
-					ai_will_do = {
-						base = 1
-					}
-				}
+
 				field_marshal = {
 					skill = 3
 					attack_skill = 3
@@ -522,7 +577,24 @@
 						inflexible_strategist
 					}
 				}
+			
+
+		advisor = {
+			slot = army_chief
+			idea_token = CHI_li_zongren_army_chief
+			ledger = army
+			allowed = {
+				original_tag = CHI
 			}
+			traits = {
+				army_chief_defensive_3
+			}
+			cost = 200
+			ai_will_do = {
+				factor = 1
+			}
+		}
+}
 		}
 		# 模组追加人物：两侧共用（上游无同 token 的补全）
 		recruit_character = CHI_Deng_ZhaoXiang
@@ -540,10 +612,9 @@
 		recruit_character = CHI_Huang_Jie
 		recruit_character = CHI_He_ChengJun
 		recruit_character = CHI_Liu_Zhi
-		recruit_character = CHI_Xia_Wei
 		recruit_character = CHI_Wang_ZhongLian
 		recruit_character = CHI_Wu_QiWei
-		recruit_character = CHI_Tang_ShiZun
+		# 夏威→桂系 GXC，唐式遵→川军 SIC，见 add_china_warlord_recruits
 		recruit_character = CHI_Xia_ChuZhong
 		recruit_character = CHI_Xu_YuanQuan
 		recruit_character = CHI_Li_YuTang
@@ -690,5 +761,46 @@
 				}
 			}
 		}
+		if = {
+			limit = {
+				has_character = CHI_hu_zongnan
+			}
+			CHI_hu_zongnan = {
+				set_portraits = {
+					army = {
+						large = GFX_portrait_Hu_ZongNan
+						small = GFX_portrait_Hu_ZongNan_small
+					}
+				}
+			}
+		}
+		if = {
+			limit = {
+				NOT = {
+					has_character = CHI_zhu_shaoliang
+				}
+			}
+			recruit_character = CHI_zhu_shaoliang
+		}
+		if = {
+			limit = {
+				has_character = CHI_zhu_shaoliang
+			}
+			CHI_zhu_shaoliang = {
+				set_portraits = {
+					army = {
+						large = GFX_portrait_Zhu_ShaoLiang
+						small = GFX_portrait_Zhu_ShaoLiang_small
+					}
+				}
+			}
+		}
+		recruit_character = CHI_Li_XianZhou
+		recruit_character = CHI_Guo_PeiShan
+		recruit_character = CHI_Zhao_ZhongYao
+		recruit_character = CHI_Jiang_Biao
+		recruit_character = CHI_Wang_RongBin
+		recruit_character = CHI_Xie_LiHui
+		recruit_character = CHI_Ye_ZaiFu
 	}
 }

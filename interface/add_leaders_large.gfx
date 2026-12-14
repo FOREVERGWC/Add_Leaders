@@ -211,4 +211,76 @@ spriteTypes = {
 		name = "GFX_portrait_Qi_XieYuan"
 		texturefile = "gfx/leaders/MAN/portrait_MAN_Qi_XieYuan.dds"
 	}
+	spriteType = {
+		name = "GFX_portrait_Hu_ZongNan"
+		texturefile = "gfx/leaders/CHI/portrait_CHI_Hu_ZongNan.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_Zhu_ShaoLiang"
+		texturefile = "gfx/leaders/CHI/portrait_CHI_Zhu_ShaoLiang.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_Gu_ZhuTong"
+		texturefile = "gfx/leaders/CHI/portrait_CHI_Gu_ZhuTong.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_Li_XianZhou"
+		texturefile = "gfx/leaders/CHI/portrait_CHI_Li_XianZhou.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_Wei_YunSong"
+		texturefile = "gfx/leaders/CHI/portrait_CHI_Wei_YunSong.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_Liao_Lei"
+		texturefile = "gfx/leaders/CHI/portrait_CHI_Liao_Lei.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_Li_PinXian"
+		texturefile = "gfx/leaders/CHI/portrait_CHI_Li_PinXian.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_Su_BingWen"
+		texturefile = "gfx/leaders/CHI/portrait_CHI_Su_BingWen.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_Sun_Zhen"
+		texturefile = "gfx/leaders/CHI/portrait_CHI_Sun_Zhen.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_Pan_WenHua"
+		texturefile = "gfx/leaders/CHI/portrait_CHI_Pan_WenHua.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_Guo_PeiShan"
+		texturefile = "gfx/leaders/CHI/portrait_CHI_Guo_PeiShan.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_Zhao_ZhongYao"
+		texturefile = "gfx/leaders/CHI/portrait_CHI_Zhao_ZhongYao.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_Jiang_Biao"
+		texturefile = "gfx/leaders/CHI/portrait_CHI_Jiang_Biao.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_Wang_RongBin"
+		texturefile = "gfx/leaders/CHI/portrait_CHI_Wang_RongBin.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_Xie_LiHui"
+		texturefile = "gfx/leaders/CHI/portrait_CHI_Xie_LiHui.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_Ye_ZaiFu"
+		texturefile = "gfx/leaders/CHI/portrait_CHI_Ye_ZaiFu.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_Zhang_XueLiang"
+		texturefile = "gfx/leaders/CHI/portrait_CHI_Zhang_XueLiang.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_Long_Yun"
+		texturefile = "gfx/leaders/CHI/portrait_CHI_Long_Yun.dds"
+	}
 }

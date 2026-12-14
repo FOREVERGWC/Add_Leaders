@@ -17,6 +17,12 @@ characters = {
 			logistics_skill = 1
 			legacy_id = -1
 		}
+	
+
+
+
+	
+	
 	}
 	MAN_Xing_ShiLian = {
 		name = MAN_Xing_ShiLian
@@ -36,6 +42,12 @@ characters = {
 			logistics_skill = 1
 			legacy_id = -1
 		}
+	
+
+
+
+	
+	
 	}
 	MAN_Yu_ChenCheng = {
 		name = MAN_Yu_ChenCheng
@@ -49,27 +61,32 @@ characters = {
 			traits = {
 				cavalry_leader
 			}
-			skill = 1
-			attack_skill = 1
-			defense_skill = 1
-			planning_skill = 1
-			logistics_skill = 1
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
 			legacy_id = -1
 		}
+
+	
+
 		advisor = {
 			slot = high_command
-			idea_token = MAN_Yu_ChenCheng
+			idea_token = MAN_Yu_ChenCheng_high_command
+			ledger = army
 			allowed = {
 				original_tag = MAN
 			}
 			traits = {
 				army_cavalry_1
 			}
+			cost = 100
 			ai_will_do = {
 				factor = 1
 			}
 		}
-	}
+}
 	MAN_Lin_Qi = {
 		name = MAN_Lin_Qi
 		portraits = {
@@ -166,14 +183,31 @@ characters = {
 			traits = {
 				cavalry_officer
 			}
-			skill = 1
-			attack_skill = 1
-			defense_skill = 1
-			planning_skill = 1
-			logistics_skill = 1
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
 			legacy_id = -1
 		}
-	}
+	
+
+		advisor = {
+			slot = high_command
+			idea_token = MAN_Cheng_ZhiYuan_high_command
+			ledger = army
+			allowed = {
+				original_tag = MAN
+			}
+			traits = {
+				army_cavalry_1
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1
+			}
+		}
+}
 	MAN_Wang_ZhiYou = {
 		name = MAN_Wang_ZhiYou
 		portraits = {
@@ -192,6 +226,12 @@ characters = {
 			logistics_skill = 1
 			legacy_id = -1
 		}
+	
+
+
+
+	
+	
 	}
 	############################################################
 	###############   RNG              #########################
@@ -229,27 +269,41 @@ characters = {
 			traits = {
 				career_officer
 			}
-			skill = 1
-			attack_skill = 1
-			defense_skill = 1
-			planning_skill = 1
-			logistics_skill = 1
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
 			legacy_id = -1
 		}
+
+	
+
+
+
+
+
+
+	
+
+
+	
 		advisor = {
 			slot = high_command
-			idea_token = MAN_Ren_YuanDao
+			idea_token = MAN_Ren_YuanDao_high_command
 			ledger = army
 			allowed = {
-				original_tag = RNG
+				original_tag = MAN
 			}
 			traits = {
 				army_logistics_1
 			}
+			cost = 100
 			ai_will_do = {
 				factor = 1
 			}
 		}
+
 	}
 	MAN_Fu_XiaoAn = {
 		name = MAN_Fu_XiaoAn
@@ -290,20 +344,34 @@ characters = {
 			logistics_skill = 1
 			legacy_id = -1
 		}
+
+	
+
+
+
+
+
+
+	
+
+
+	
 		advisor = {
 			slot = army_chief
-			idea_token = MAN_Liu_Pei
+			idea_token = MAN_Liu_Pei_army_chief
+			ledger = army
 			allowed = {
-				original_tag = RNG
+				original_tag = MAN
 			}
 			traits = {
 				army_chief_drill_1
 			}
-			cost = 50
+			cost = 100
 			ai_will_do = {
 				factor = 1
 			}
 		}
+
 	}
 	MAN_Cui_PeiDe = {
 		name = MAN_Cui_PeiDe
@@ -323,11 +391,24 @@ characters = {
 			logistics_skill = 1
 			legacy_id = -1
 		}
+
+	
+
+
+
+
+
+
+	
+
+
+	
 		advisor = {
 			slot = army_chief
-			idea_token = MAN_Cui_PeiDe
+			idea_token = MAN_Cui_PeiDe_army_chief
+			ledger = army
 			allowed = {
-				original_tag = RNG
+				original_tag = MAN
 			}
 			traits = {
 				army_chief_reform_1
@@ -337,6 +418,7 @@ characters = {
 				factor = 1
 			}
 		}
+
 	}
 	MAN_Pang_BingXun = {
 		name = MAN_Pang_BingXun
@@ -349,30 +431,56 @@ characters = {
 		corps_commander = {
 			traits = {
 				career_officer
+				infantry_officer
 			}
-			skill = 1
-			attack_skill = 1
-			defense_skill = 1
-			planning_skill = 1
-			logistics_skill = 1
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
 			legacy_id = -1
 		}
+
+	
+
+
 		advisor = {
 			slot = high_command
-			idea_token = MAN_Pang_BingXun
+			idea_token = MAN_Pang_BingXun_high_command
 			ledger = army
 			allowed = {
 				original_tag = RNG
 			}
+			available = {
+				not_already_hired_except_as = high_command
+			}
 			traits = {
 				army_regrouping_1
 			}
-			cost = 50
+			cost = 100
 			ai_will_do = {
-				base = 1
+				factor = 1
 			}
 		}
-	}
+		advisor = {
+			slot = army_chief
+			idea_token = MAN_Pang_BingXun_army_chief
+			ledger = army
+			allowed = {
+				original_tag = RNG
+			}
+			available = {
+				not_already_hired_except_as = army_chief
+			}
+			traits = {
+				army_chief_defensive_1
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1
+			}
+		}
+}
 	MAN_Li_ShiQun = {
 		name = MAN_Li_ShiQun
 		portraits = {
@@ -404,19 +512,22 @@ characters = {
 		}
 		corps_commander = {
 			traits = {
-				bearer_of_artillery
 				career_officer
+				bearer_of_artillery
 			}
-			skill = 1
-			attack_skill = 1
-			defense_skill = 1
-			planning_skill = 1
-			logistics_skill = 1
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
 			legacy_id = -1
 		}
+
+	
+
 		advisor = {
 			slot = high_command
-			idea_token = MAN_Yang_KuiYi
+			idea_token = MAN_Yang_KuiYi_high_command
 			ledger = army
 			allowed = {
 				original_tag = RNG
@@ -429,7 +540,7 @@ characters = {
 				factor = 1
 			}
 		}
-	}
+}
 	MAN_Lin_BaiSheng = {
 		name = MAN_Lin_BaiSheng
 		portraits = {
@@ -545,21 +656,29 @@ characters = {
 		}
 		corps_commander = {
 			traits = {
-				infantry_officer
 				career_officer
+				skilled_staffer
 			}
-			skill = 1
-			attack_skill = 1
-			defense_skill = 1
-			planning_skill = 1
-			logistics_skill = 1
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
 			legacy_id = -1
 		}
+
+	
+
+
 		advisor = {
 			slot = army_chief
-			idea_token = MAN_Bao_WenYue
+			idea_token = MAN_Bao_WenYue_army_chief
+			ledger = army
 			allowed = {
 				original_tag = RNG
+			}
+			available = {
+				not_already_hired_except_as = army_chief
 			}
 			traits = {
 				army_chief_defensive_1
@@ -569,7 +688,25 @@ characters = {
 				factor = 1
 			}
 		}
-	}
+		advisor = {
+			slot = theorist
+			idea_token = MAN_Bao_WenYue_theorist
+			ledger = army
+			allowed = {
+				original_tag = RNG
+			}
+			available = {
+				not_already_hired_except_as = theorist
+			}
+			traits = {
+				military_theorist
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1
+			}
+		}
+}
 	MAN_Huang_DaWei = {
 		name = MAN_Huang_DaWei
 		portraits = {
@@ -588,11 +725,24 @@ characters = {
 			logistics_skill = 1
 			legacy_id = -1
 		}
+
+	
+
+
+
+
+
+
+	
+
+
+	
 		advisor = {
 			slot = army_chief
-			idea_token = MAN_Huang_DaWei
+			idea_token = MAN_Huang_DaWei_army_chief
+			ledger = army
 			allowed = {
-				original_tag = RNG
+				original_tag = MAN
 			}
 			traits = {
 				army_chief_offensive_1
@@ -602,6 +752,7 @@ characters = {
 				factor = 1
 			}
 		}
+
 	}
 	# 56 已有 MAN_qi_xieyuan；原版 RNG 用 _plus 独有 token
 	MAN_Qi_XieYuan_plus = {
@@ -614,30 +765,22 @@ characters = {
 		}
 		corps_commander = {
 			traits = {
-				infantry_officer
 				career_officer
+				politically_connected
 			}
-			skill = 1
+			skill = 2
 			attack_skill = 1
-			defense_skill = 1
+			defense_skill = 2
 			planning_skill = 1
-			logistics_skill = 1
+			logistics_skill = 2
 			legacy_id = -1
 		}
-		advisor = {
-			slot = high_command
-			idea_token = MAN_Qi_XieYuan_plus
-			ledger = army
-			allowed = {
-				original_tag = RNG
-			}
-			traits = {
-				army_infantry_1
-			}
-			cost = 50
-			ai_will_do = {
-				base = 1
-			}
-		}
+
+	
+
+
+
+	
+	
 	}
 }

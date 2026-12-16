@@ -1,38 +1,30 @@
 # 刘斌：新疆；56之路复用已有角色，原版使用模组定义。
 # 卢忠良：宁夏独立时归宁夏，否则归三马；不改上游国家和部队编制。
-1936.1.1 =
-{
-	SIK =
-	{
-		if =
-		{
-			limit =
-			{
+1936.1.1 = {
+	SIK = {
+		if = {
+			limit = {
 				add_leaders_using_r56 = yes
 			}
-			if =
-			{
-				limit =
-				{
+			if = {
+				limit = {
 					has_character = SIK_liu_pin
 				}
-				SIK_liu_pin =
-				{
-					set_portraits =
-					{
-						army =
-						{
+				every_character = {
+					limit = {
+						is_character = SIK_liu_pin
+					}
+					set_portraits = {
+						army = {
 							large = GFX_portrait_Liu_Bin
 							small = GFX_portrait_Liu_Bin_small
 						}
 					}
 					set_character_name = ADDL_SIK_Liu_Bin
 					# 只重设将领身份以准确应用等级、四维和特质，保留原人物标识。
-					remove_corps_commander_role = yes
-					add_corps_commander_role =
-					{
-						traits =
-						{
+					remove_unit_leader_role = yes
+					add_corps_commander_role = {
+						traits = {
 							trait_mountaineer
 						}
 						skill = 1
@@ -44,14 +36,10 @@
 					}
 				}
 			}
-			else =
-			{
-				if =
-				{
-					limit =
-					{
-						NOT =
-						{
+			else = {
+				if = {
+					limit = {
+						NOT = {
 							has_character = ADDL_SIK_Liu_Bin
 						}
 					}
@@ -59,14 +47,10 @@
 				}
 			}
 		}
-		else =
-		{
-			if =
-			{
-				limit =
-				{
-					NOT =
-					{
+		else = {
+			if = {
+				limit = {
+					NOT = {
 						has_character = ADDL_SIK_Liu_Bin
 					}
 				}
@@ -74,25 +58,17 @@
 			}
 		}
 	}
-	XSM =
-	{
-		if =
-		{
-			limit =
-			{
-				NXM =
-				{
+	XSM = {
+		if = {
+			limit = {
+				NXM = {
 					exists = yes
 				}
 			}
-			NXM =
-			{
-				if =
-				{
-					limit =
-					{
-						NOT =
-						{
+			NXM = {
+				if = {
+					limit = {
+						NOT = {
 							has_character = ADDL_XSM_Lu_ZhongLiang
 						}
 					}
@@ -100,14 +76,10 @@
 				}
 			}
 		}
-		else =
-		{
-			if =
-			{
-				limit =
-				{
-					NOT =
-					{
+		else = {
+			if = {
+				limit = {
+					NOT = {
 						has_character = ADDL_XSM_Lu_ZhongLiang
 					}
 				}

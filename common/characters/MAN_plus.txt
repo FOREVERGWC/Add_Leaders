@@ -17,12 +17,6 @@ characters = {
 			logistics_skill = 1
 			legacy_id = -1
 		}
-	
-
-
-
-	
-	
 	}
 	MAN_Xing_ShiLian = {
 		name = MAN_Xing_ShiLian
@@ -42,12 +36,6 @@ characters = {
 			logistics_skill = 1
 			legacy_id = -1
 		}
-	
-
-
-
-	
-	
 	}
 	MAN_Yu_ChenCheng = {
 		name = MAN_Yu_ChenCheng
@@ -68,9 +56,6 @@ characters = {
 			logistics_skill = 2
 			legacy_id = -1
 		}
-
-	
-
 		advisor = {
 			slot = high_command
 			idea_token = MAN_Yu_ChenCheng_high_command
@@ -86,7 +71,7 @@ characters = {
 				factor = 1
 			}
 		}
-}
+	}
 	MAN_Lin_Qi = {
 		name = MAN_Lin_Qi
 		portraits = {
@@ -190,8 +175,6 @@ characters = {
 			logistics_skill = 2
 			legacy_id = -1
 		}
-	
-
 		advisor = {
 			slot = high_command
 			idea_token = MAN_Cheng_ZhiYuan_high_command
@@ -207,7 +190,7 @@ characters = {
 				factor = 1
 			}
 		}
-}
+	}
 	MAN_Wang_ZhiYou = {
 		name = MAN_Wang_ZhiYou
 		portraits = {
@@ -226,12 +209,6 @@ characters = {
 			logistics_skill = 1
 			legacy_id = -1
 		}
-	
-
-
-
-	
-	
 	}
 	############################################################
 	###############   RNG              #########################
@@ -276,18 +253,6 @@ characters = {
 			logistics_skill = 2
 			legacy_id = -1
 		}
-
-	
-
-
-
-
-
-
-	
-
-
-	
 		advisor = {
 			slot = high_command
 			idea_token = MAN_Ren_YuanDao_high_command
@@ -303,7 +268,6 @@ characters = {
 				factor = 1
 			}
 		}
-
 	}
 	MAN_Fu_XiaoAn = {
 		name = MAN_Fu_XiaoAn
@@ -344,18 +308,6 @@ characters = {
 			logistics_skill = 1
 			legacy_id = -1
 		}
-
-	
-
-
-
-
-
-
-	
-
-
-	
 		advisor = {
 			slot = army_chief
 			idea_token = MAN_Liu_Pei_army_chief
@@ -371,7 +323,6 @@ characters = {
 				factor = 1
 			}
 		}
-
 	}
 	MAN_Cui_PeiDe = {
 		name = MAN_Cui_PeiDe
@@ -391,18 +342,6 @@ characters = {
 			logistics_skill = 1
 			legacy_id = -1
 		}
-
-	
-
-
-
-
-
-
-	
-
-
-	
 		advisor = {
 			slot = army_chief
 			idea_token = MAN_Cui_PeiDe_army_chief
@@ -418,7 +357,6 @@ characters = {
 				factor = 1
 			}
 		}
-
 	}
 	MAN_Pang_BingXun = {
 		name = MAN_Pang_BingXun
@@ -440,10 +378,6 @@ characters = {
 			logistics_skill = 2
 			legacy_id = -1
 		}
-
-	
-
-
 		advisor = {
 			slot = high_command
 			idea_token = MAN_Pang_BingXun_high_command
@@ -480,7 +414,7 @@ characters = {
 				factor = 1
 			}
 		}
-}
+	}
 	MAN_Li_ShiQun = {
 		name = MAN_Li_ShiQun
 		portraits = {
@@ -522,9 +456,6 @@ characters = {
 			logistics_skill = 2
 			legacy_id = -1
 		}
-
-	
-
 		advisor = {
 			slot = high_command
 			idea_token = MAN_Yang_KuiYi_high_command
@@ -540,7 +471,7 @@ characters = {
 				factor = 1
 			}
 		}
-}
+	}
 	MAN_Lin_BaiSheng = {
 		name = MAN_Lin_BaiSheng
 		portraits = {
@@ -666,10 +597,6 @@ characters = {
 			logistics_skill = 2
 			legacy_id = -1
 		}
-
-	
-
-
 		advisor = {
 			slot = army_chief
 			idea_token = MAN_Bao_WenYue_army_chief
@@ -706,7 +633,7 @@ characters = {
 				factor = 1
 			}
 		}
-}
+	}
 	MAN_Huang_DaWei = {
 		name = MAN_Huang_DaWei
 		portraits = {
@@ -725,18 +652,6 @@ characters = {
 			logistics_skill = 1
 			legacy_id = -1
 		}
-
-	
-
-
-
-
-
-
-	
-
-
-	
 		advisor = {
 			slot = army_chief
 			idea_token = MAN_Huang_DaWei_army_chief
@@ -752,7 +667,6 @@ characters = {
 				factor = 1
 			}
 		}
-
 	}
 	# 56 已有 MAN_qi_xieyuan；原版 RNG 用 _plus 独有 token
 	MAN_Qi_XieYuan_plus = {
@@ -775,12 +689,5 @@ characters = {
 			logistics_skill = 2
 			legacy_id = -1
 		}
-
-	
-
-
-
-	
-	
 	}
 }

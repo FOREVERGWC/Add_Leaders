@@ -19,8 +19,6 @@ characters = {
 			logistics_skill = 2
 			legacy_id = -1
 		}
-	
-
 		advisor = {
 			slot = high_command
 			idea_token = CHI_Deng_LongGuang_high_command
@@ -36,7 +34,7 @@ characters = {
 				factor = 1
 			}
 		}
-}
+	}
 	CHI_Zhang_KeXia = {
 		name = CHI_Zhang_KeXia
 		portraits = {
@@ -57,10 +55,6 @@ characters = {
 			logistics_skill = 2
 			legacy_id = -1
 		}
-	
-
-
-
 		advisor = {
 			slot = high_command
 			idea_token = CHI_Zhang_KeXia_high_command
@@ -79,7 +73,7 @@ characters = {
 				factor = 1
 			}
 		}
-}
+	}
 	CHI_Cao_FuLin = {
 		name = CHI_Cao_FuLin
 		portraits = {
@@ -99,8 +93,6 @@ characters = {
 			logistics_skill = 1
 			legacy_id = -1
 		}
-	
-
 		advisor = {
 			slot = high_command
 			idea_token = CHI_Cao_FuLin_high_command
@@ -116,7 +108,7 @@ characters = {
 				factor = 1
 			}
 		}
-}
+	}
 	CHI_Gu_LiangMin = {
 		name = CHI_Gu_LiangMin
 		portraits = {
@@ -136,12 +128,6 @@ characters = {
 			logistics_skill = 1
 			legacy_id = -1
 		}
-	
-
-
-
-	
-	
 	}
 	CHI_Xiang_HanPing = {
 		name = CHI_Xiang_HanPing
@@ -162,8 +148,6 @@ characters = {
 			logistics_skill = 2
 			legacy_id = -1
 		}
-	
-
 		advisor = {
 			slot = army_chief
 			idea_token = CHI_Xiang_HanPing_army_chief
@@ -179,7 +163,7 @@ characters = {
 				factor = 1
 			}
 		}
-}
+	}
 	CHI_Zhao_ShouShan = {
 		name = CHI_Zhao_ShouShan
 		portraits = {
@@ -199,17 +183,6 @@ characters = {
 			logistics_skill = 2
 			legacy_id = -1
 		}
-	
-
-
-
-
-
-
-	
-
-
-	
 		advisor = {
 			slot = theorist
 			idea_token = CHI_Zhao_ShouShan_theorist
@@ -225,7 +198,6 @@ characters = {
 				factor = 1
 			}
 		}
-
 	}
 	CHI_Wang_YiZhe = {
 		name = CHI_Wang_YiZhe
@@ -247,12 +219,6 @@ characters = {
 			logistics_skill = 2
 			legacy_id = -1
 		}
-	
-
-
-
-	
-	
 	}
 	CHI_Deng_XiHou = {
 		name = CHI_Deng_XiHou
@@ -274,17 +240,6 @@ characters = {
 			logistics_skill = 2
 			legacy_id = -1
 		}
-	
-
-
-
-
-
-
-	
-
-
-	
 		advisor = {
 			slot = army_chief
 			idea_token = CHI_Deng_XiHou_army_chief
@@ -300,7 +255,6 @@ characters = {
 				factor = 1
 			}
 		}
-
 	}
 	CHI_Yang_HuCheng = {
 		name = CHI_Yang_HuCheng
@@ -321,8 +275,6 @@ characters = {
 			logistics_skill = 1
 			legacy_id = -1
 		}
-	
-
 		advisor = {
 			slot = army_chief
 			idea_token = CHI_Yang_HuCheng_army_chief
@@ -338,7 +290,7 @@ characters = {
 				factor = 1
 			}
 		}
-}
+	}
 	# CHI_Shen_HongLie / CHI_Xu_TingYao / CHI_Jiang_GuangNai 已移除：
 	# 与原版蛇形 token 同 person_id，改由 history retire+generate / set_portraits 处理。
 	CHI_Zhang_ZiZhong_plus = {
@@ -361,17 +313,6 @@ characters = {
 			logistics_skill = 2
 			legacy_id = -1
 		}
-	
-
-
-
-
-
-
-	
-
-
-	
 		advisor = {
 			slot = army_chief
 			idea_token = CHI_Zhang_ZiZhong_plus_army_chief
@@ -387,7 +328,6 @@ characters = {
 				factor = 1
 			}
 		}
-
 	}
 	CHI_Deng_ZhaoXiang = {
 		name = CHI_Deng_ZhaoXiang
@@ -408,9 +348,7 @@ characters = {
 			coordination_skill = 1
 			legacy_id = -1
 		}
-	
-
-}
+	}
 	CHI_Sa_ZhenBing = {
 		name = CHI_Sa_ZhenBing
 		portraits = {
@@ -430,11 +368,6 @@ characters = {
 			coordination_skill = 1
 			legacy_id = -1
 		}
-
-
-	
-
-
 		advisor = {
 			slot = high_command
 			idea_token = CHI_Sa_ZhenBing_high_command
@@ -453,7 +386,7 @@ characters = {
 				factor = 1
 			}
 		}
-}
+	}
 	CHI_Chen_JiLiang = {
 		name = CHI_Chen_JiLiang
 		portraits = {
@@ -473,9 +406,7 @@ characters = {
 			coordination_skill = 1
 			legacy_id = -1
 		}
-	
-
-}
+	}
 	CHI_Ma_Lu = {
 		name = CHI_Ma_Lu
 		portraits = {
@@ -495,8 +426,6 @@ characters = {
 			logistics_skill = 2
 			legacy_id = -1
 		}
-	
-
 		advisor = {
 			slot = high_command
 			idea_token = CHI_Ma_Lu_high_command
@@ -512,7 +441,7 @@ characters = {
 				factor = 1
 			}
 		}
-}
+	}
 	CHI_Ma_Biao = {
 		name = CHI_Ma_Biao
 		portraits = {
@@ -532,8 +461,6 @@ characters = {
 			logistics_skill = 2
 			legacy_id = -1
 		}
-	
-
 		advisor = {
 			slot = high_command
 			idea_token = CHI_Ma_Biao_high_command
@@ -549,7 +476,7 @@ characters = {
 				factor = 1
 			}
 		}
-}
+	}
 	CHI_Sun_Du = {
 		name = CHI_Sun_Du
 		portraits = {
@@ -570,12 +497,6 @@ characters = {
 			logistics_skill = 2
 			legacy_id = -1
 		}
-	
-
-
-
-	
-	
 	}
 	CHI_Zhang_Chong = {
 		name = CHI_Zhang_Chong
@@ -596,8 +517,6 @@ characters = {
 			logistics_skill = 2
 			legacy_id = -1
 		}
-	
-
 		advisor = {
 			slot = army_chief
 			idea_token = CHI_Zhang_Chong_army_chief
@@ -613,7 +532,7 @@ characters = {
 				factor = 1
 			}
 		}
-}
+	}
 	CHI_An_EnPu = {
 		name = CHI_An_EnPu
 		portraits = {
@@ -634,12 +553,6 @@ characters = {
 			logistics_skill = 2
 			legacy_id = -1
 		}
-	
-
-
-
-	
-	
 	}
 	CHI_Sun_Chu = {
 		name = CHI_Sun_Chu
@@ -661,8 +574,6 @@ characters = {
 			logistics_skill = 2
 			legacy_id = -1
 		}
-	
-
 		advisor = {
 			slot = high_command
 			idea_token = CHI_Sun_Chu_high_command
@@ -678,7 +589,7 @@ characters = {
 				factor = 1
 			}
 		}
-}
+	}
 	CHI_Wang_JiaBen = {
 		name = CHI_Wang_JiaBen
 		portraits = {
@@ -698,8 +609,6 @@ characters = {
 			logistics_skill = 2
 			legacy_id = -1
 		}
-	
-
 		advisor = {
 			slot = high_command
 			idea_token = CHI_Wang_JiaBen_high_command
@@ -715,7 +624,7 @@ characters = {
 				factor = 1
 			}
 		}
-}
+	}
 	CHI_Yang_AiYuan = {
 		name = CHI_Yang_AiYuan
 		portraits = {
@@ -735,15 +644,6 @@ characters = {
 			logistics_skill = 2
 			legacy_id = -1
 		}
-	
-
-
-
-
-	
-
-
-	
 		advisor = {
 			slot = army_chief
 			idea_token = CHI_Yang_AiYuan_army_chief
@@ -759,7 +659,6 @@ characters = {
 				factor = 1
 			}
 		}
-
 	}
 	CHI_Zhao_ChengShou = {
 		name = CHI_Zhao_ChengShou
@@ -780,8 +679,6 @@ characters = {
 			logistics_skill = 2
 			legacy_id = -1
 		}
-	
-
 		advisor = {
 			slot = high_command
 			idea_token = CHI_Zhao_ChengShou_high_command
@@ -797,7 +694,7 @@ characters = {
 				factor = 1
 			}
 		}
-}
+	}
 	CHI_Chu_XiChun = {
 		name = CHI_Chu_XiChun
 		portraits = {
@@ -817,17 +714,6 @@ characters = {
 			logistics_skill = 2
 			legacy_id = -1
 		}
-	
-
-
-
-
-
-
-	
-
-
-	
 		advisor = {
 			slot = army_chief
 			idea_token = CHI_Chu_XiChun_army_chief
@@ -843,7 +729,6 @@ characters = {
 				factor = 1
 			}
 		}
-
 	}
 	CHI_Yang_ChengYuan = {
 		name = CHI_Yang_ChengYuan
@@ -864,12 +749,6 @@ characters = {
 			logistics_skill = 2
 			legacy_id = -1
 		}
-	
-
-
-
-	
-	
 	}
 	CHI_Cheng_Qian = {
 		name = CHI_Cheng_Qian
@@ -891,8 +770,6 @@ characters = {
 			logistics_skill = 2
 			legacy_id = -1
 		}
-	
-
 		advisor = {
 			slot = theorist
 			idea_token = CHI_Cheng_Qian_theorist
@@ -908,7 +785,7 @@ characters = {
 				factor = 1
 			}
 		}
-}
+	}
 	CHI_Sun_LianZhong = {
 		name = CHI_Sun_LianZhong
 		portraits = {
@@ -929,18 +806,6 @@ characters = {
 			logistics_skill = 2
 			legacy_id = -1
 		}
-	
-
-
-
-
-
-
-	
-
-
-	
-
 	}
 	CHI_Shang_Zhen = {
 		name = CHI_Shang_Zhen
@@ -961,14 +826,6 @@ characters = {
 			logistics_skill = 2
 			legacy_id = -1
 		}
-	
-
-
-
-
-
-	
-	
 	}
 	# CHI_Zhang_ZhiZhong 已移除：与 CHI_zhang_zhizhong 同 person_id，改由 history generate。
 	CHI_Luo_ZhuoYing = {
@@ -991,17 +848,6 @@ characters = {
 			logistics_skill = 2
 			legacy_id = -1
 		}
-	
-
-
-
-
-
-
-	
-
-
-	
 		advisor = {
 			slot = high_command
 			idea_token = CHI_Luo_ZhuoYing_high_command
@@ -1017,9 +863,7 @@ characters = {
 				factor = 1
 			}
 		}
-
 	}
-
 	CHI_Song_XiLian = {
 		name = CHI_Song_XiLian
 		portraits = {
@@ -1040,12 +884,6 @@ characters = {
 			logistics_skill = 2
 			legacy_id = -1
 		}
-	
-
-
-
-	
-	
 	}
 	CHI_Guan_LinZheng = {
 		name = CHI_Guan_LinZheng
@@ -1066,12 +904,6 @@ characters = {
 			logistics_skill = 2
 			legacy_id = -1
 		}
-	
-
-
-
-	
-	
 	}
 	CHI_Sun_WeiRu = {
 		name = CHI_Sun_WeiRu
@@ -1093,18 +925,6 @@ characters = {
 			logistics_skill = 2
 			legacy_id = -1
 		}
-	
-
-
-
-
-
-
-	
-
-
-	
-
 	}
 	CHI_Li_MoAn = {
 		name = CHI_Li_MoAn
@@ -1126,12 +946,6 @@ characters = {
 			logistics_skill = 2
 			legacy_id = -1
 		}
-	
-
-
-
-	
-	
 	}
 	CHI_Huang_Jie = {
 		name = CHI_Huang_Jie
@@ -1153,12 +967,6 @@ characters = {
 			logistics_skill = 2
 			legacy_id = -1
 		}
-	
-
-
-
-	
-	
 	}
 	CHI_He_ChengJun = {
 		name = CHI_He_ChengJun
@@ -1179,9 +987,7 @@ characters = {
 			logistics_skill = 2
 			legacy_id = -1
 		}
-	
-
-}
+	}
 	CHI_He_ZhuGuo = {
 		name = CHI_He_ZhuGuo
 		portraits = {
@@ -1202,8 +1008,6 @@ characters = {
 			logistics_skill = 2
 			legacy_id = -1
 		}
-	
-
 		advisor = {
 			slot = high_command
 			idea_token = CHI_He_ZhuGuo_high_command
@@ -1219,7 +1023,7 @@ characters = {
 				factor = 1
 			}
 		}
-}
+	}
 	CHI_Feng_ZhiAn = {
 		name = HBC_feng_zhian
 		portraits = {
@@ -1239,8 +1043,6 @@ characters = {
 			logistics_skill = 2
 			legacy_id = -1
 		}
-	
-
 		advisor = {
 			slot = high_command
 			idea_token = CHI_Feng_ZhiAn_high_command
@@ -1256,7 +1058,7 @@ characters = {
 				factor = 1
 			}
 		}
-}
+	}
 	CHI_Liu_Zhi = {
 		name = CHI_Liu_Zhi
 		portraits = {
@@ -1277,8 +1079,6 @@ characters = {
 			logistics_skill = 2
 			legacy_id = -1
 		}
-	
-
 		advisor = {
 			slot = army_chief
 			idea_token = CHI_Liu_Zhi_army_chief
@@ -1294,7 +1094,7 @@ characters = {
 				factor = 1
 			}
 		}
-}
+	}
 	CHI_Xia_Wei = {
 		name = CHI_Xia_Wei
 		portraits = {
@@ -1315,14 +1115,6 @@ characters = {
 			logistics_skill = 2
 			legacy_id = -1
 		}
-	
-
-
-
-
-
-	
-	
 	}
 	CHI_Wang_ZhongLian = {
 		name = CHI_Wang_ZhongLian
@@ -1343,12 +1135,6 @@ characters = {
 			logistics_skill = 2
 			legacy_id = -1
 		}
-	
-
-
-
-	
-	
 	}
 	CHI_Yu_XueZhong = {
 		name = CHI_Yu_XueZhong
@@ -1370,8 +1156,6 @@ characters = {
 			logistics_skill = 2
 			legacy_id = -1
 		}
-	
-
 		advisor = {
 			slot = high_command
 			idea_token = CHI_Yu_XueZhong_high_command
@@ -1387,7 +1171,7 @@ characters = {
 				factor = 1
 			}
 		}
-}
+	}
 	CHI_Wu_QiWei = {
 		name = CHI_Wu_QiWei
 		portraits = {
@@ -1408,12 +1192,6 @@ characters = {
 			logistics_skill = 2
 			legacy_id = -1
 		}
-	
-
-
-
-	
-	
 	}
 	CHI_Tang_ShiZun = {
 		name = CHI_Tang_ShiZun
@@ -1435,8 +1213,6 @@ characters = {
 			logistics_skill = 2
 			legacy_id = -1
 		}
-	
-
 		advisor = {
 			slot = high_command
 			idea_token = CHI_Tang_ShiZun_high_command
@@ -1452,7 +1228,7 @@ characters = {
 				factor = 1
 			}
 		}
-}
+	}
 	CHI_Xia_ChuZhong = {
 		name = CHI_Xia_ChuZhong
 		portraits = {
@@ -1473,12 +1249,6 @@ characters = {
 			logistics_skill = 1
 			legacy_id = -1
 		}
-	
-
-
-
-	
-	
 	}
 	CHI_Xu_YuanQuan = {
 		name = CHI_Xu_YuanQuan
@@ -1499,12 +1269,6 @@ characters = {
 			logistics_skill = 2
 			legacy_id = -1
 		}
-	
-
-
-
-	
-	
 	}
 	CHI_Li_YuTang = {
 		name = CHI_Li_YuTang
@@ -1526,12 +1290,6 @@ characters = {
 			logistics_skill = 2
 			legacy_id = -1
 		}
-	
-
-
-
-	
-	
 	}
 	CHI_Yu_ChengWan = {
 		name = CHI_Yu_ChengWan
@@ -1553,9 +1311,7 @@ characters = {
 			logistics_skill = 2
 			legacy_id = -1
 		}
-	
-
-}
+	}
 	CHI_Tang_EnBo = {
 		name = CHI_Tang_EnBo
 		portraits = {
@@ -1576,14 +1332,6 @@ characters = {
 			logistics_skill = 2
 			legacy_id = -1
 		}
-	
-
-
-
-
-
-	
-	
 	}
 	CHI_Wang_LingJi = {
 		name = CHI_Wang_LingJi
@@ -1604,8 +1352,6 @@ characters = {
 			logistics_skill = 2
 			legacy_id = -1
 		}
-	
-
 		advisor = {
 			slot = army_chief
 			idea_token = CHI_Wang_LingJi_army_chief
@@ -1621,7 +1367,7 @@ characters = {
 				factor = 1
 			}
 		}
-}
+	}
 	CHI_Huang_Wei = {
 		name = CHI_Huang_Wei
 		portraits = {
@@ -1641,12 +1387,6 @@ characters = {
 			logistics_skill = 2
 			legacy_id = -1
 		}
-	
-
-
-
-	
-	
 	}
 	CHI_Yang_Jie = {
 		name = CHI_Yang_Jie
@@ -1668,11 +1408,6 @@ characters = {
 			logistics_skill = 3
 			legacy_id = -1
 		}
-
-
-	
-
-
 		advisor = {
 			slot = theorist
 			idea_token = CHI_Yang_Jie_theorist
@@ -1709,7 +1444,7 @@ characters = {
 				factor = 1
 			}
 		}
-}
+	}
 	CHI_Su_BingWen = {
 		name = CHI_Su_BingWen
 		portraits = {
@@ -1729,12 +1464,6 @@ characters = {
 			logistics_skill = 1
 			legacy_id = -1
 		}
-	
-
-
-
-	
-	
 	}
 	CHI_Sun_Zhen = {
 		name = CHI_Sun_Zhen
@@ -1756,8 +1485,6 @@ characters = {
 			logistics_skill = 2
 			legacy_id = -1
 		}
-	
-
 		advisor = {
 			slot = high_command
 			idea_token = CHI_Sun_Zhen_high_command
@@ -1773,7 +1500,7 @@ characters = {
 				factor = 1
 			}
 		}
-}
+	}
 	CHI_Pan_WenHua = {
 		name = CHI_Pan_WenHua
 		portraits = {
@@ -1794,12 +1521,6 @@ characters = {
 			logistics_skill = 2
 			legacy_id = -1
 		}
-	
-
-
-
-	
-	
 	}
 	CHI_Geng_YaoZhang = {
 		name = CHI_Geng_YaoZhang
@@ -1826,7 +1547,6 @@ characters = {
 				factor = 1
 			}
 		}
-
 	}
 	CHI_Li_XianZhou = {
 		name = CHI_Li_XianZhou
@@ -1848,12 +1568,6 @@ characters = {
 			logistics_skill = 2
 			legacy_id = -1
 		}
-	
-
-
-
-	
-	
 	}
 	CHI_Guo_PeiShan = {
 		name = CHI_Guo_PeiShan
@@ -1864,8 +1578,12 @@ characters = {
 			}
 		}
 		scientist = {
-			traits = { scientist_trait_bombs_expert }
-			skills = { specialization_air = 2 }
+			traits = {
+				scientist_trait_bombs_expert
+			}
+			skills = {
+				specialization_air = 2
+			}
 		}
 	}
 	CHI_Zhao_ZhongYao = {
@@ -1877,8 +1595,12 @@ characters = {
 			}
 		}
 		scientist = {
-			traits = { scientist_trait_nuclear_specialist }
-			skills = { specialization_nuclear = 2 }
+			traits = {
+				scientist_trait_nuclear_specialist
+			}
+			skills = {
+				specialization_nuclear = 2
+			}
 		}
 	}
 	CHI_Jiang_Biao = {
@@ -1890,8 +1612,12 @@ characters = {
 			}
 		}
 		scientist = {
-			traits = { scientist_trait_artillery_specialist }
-			skills = { specialization_land = 2 }
+			traits = {
+				scientist_trait_artillery_specialist
+			}
+			skills = {
+				specialization_land = 2
+			}
 		}
 	}
 	CHI_Wang_RongBin = {
@@ -1903,8 +1629,12 @@ characters = {
 			}
 		}
 		scientist = {
-			traits = { scientist_trait_submarine_specialist }
-			skills = { specialization_naval = 2 }
+			traits = {
+				scientist_trait_submarine_specialist
+			}
+			skills = {
+				specialization_naval = 2
+			}
 		}
 	}
 	CHI_Xie_LiHui = {
@@ -1916,8 +1646,12 @@ characters = {
 			}
 		}
 		scientist = {
-			traits = { scientist_trait_electronics_specialist }
-			skills = { specialization_air = 2 }
+			traits = {
+				scientist_trait_electronics_specialist
+			}
+			skills = {
+				specialization_air = 2
+			}
 		}
 	}
 	CHI_Ye_ZaiFu = {
@@ -1929,8 +1663,12 @@ characters = {
 			}
 		}
 		scientist = {
-			traits = { scientist_trait_surface_ship_specialist }
-			skills = { specialization_naval = 2 }
+			traits = {
+				scientist_trait_surface_ship_specialist
+			}
+			skills = {
+				specialization_naval = 2
+			}
 		}
 	}
 }

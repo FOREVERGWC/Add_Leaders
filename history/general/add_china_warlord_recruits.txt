@@ -49,7 +49,9 @@
 					}
 				}
 				# 原版无此部长职位，移除56之路附加的陆军顾问身份。
-				remove_advisor_role = { slot = army_chief }
+				remove_advisor_role = {
+					slot = army_chief
+				}
 			}
 		}
 	}
@@ -165,40 +167,37 @@
 					small = GFX_portrait_Wei_YunSong_small
 				}
 			}
-
-		corps_commander = {
-			traits = {
-				career_officer
+			corps_commander = {
+				traits = {
+					career_officer
+				}
+				skill = 2
+				attack_skill = 2
+				defense_skill = 2
+				planning_skill = 2
+				logistics_skill = 2
+				legacy_id = -1
 			}
-			skill = 2
-			attack_skill = 2
-			defense_skill = 2
-			planning_skill = 2
-			logistics_skill = 2
-			legacy_id = -1
-		}
-
-		# 韦云淞仅移除政治顾问职位，保留将领及军事最高指挥部身份。
-
-		advisor = {
-			slot = high_command
-			idea_token = GXC_wei_yunsong_high_command
-			ledger = army
-			allowed = {
-				original_tag = GXC
-			}
-			available = {
-				not_already_hired_except_as = high_command
-			}
-			traits = {
-				army_entrenchment_1
-			}
-			cost = 100
-			ai_will_do = {
-				factor = 1
+			# 韦云淞仅移除政治顾问职位，保留将领及军事最高指挥部身份。
+			advisor = {
+				slot = high_command
+				idea_token = GXC_wei_yunsong_high_command
+				ledger = army
+				allowed = {
+					original_tag = GXC
+				}
+				available = {
+					not_already_hired_except_as = high_command
+				}
+				traits = {
+					army_entrenchment_1
+				}
+				cost = 100
+				ai_will_do = {
+					factor = 1
+				}
 			}
 		}
-}
 		if = {
 			limit = {
 				has_character = GXC_liao_lei
@@ -214,39 +213,34 @@
 					small = GFX_portrait_Liao_Lei_small
 				}
 			}
-		corps_commander = {
-			traits = {
-				career_officer
-				infantry_officer
+			corps_commander = {
+				traits = {
+					career_officer
+					infantry_officer
+				}
+				skill = 2
+				attack_skill = 2
+				defense_skill = 3
+				planning_skill = 2
+				logistics_skill = 2
+				legacy_id = -1
 			}
-			skill = 2
-			attack_skill = 2
-			defense_skill = 3
-			planning_skill = 2
-			logistics_skill = 2
-			legacy_id = -1
-		}
-		
-
-
-
-
-		advisor = {
-			slot = high_command
-			idea_token = GXC_liao_lei_high_command
-			ledger = army
-			allowed = {
-				original_tag = GXC
-			}
-			traits = {
-				army_infantry_2
-			}
-			cost = 100
-			ai_will_do = {
-				factor = 1
+			advisor = {
+				slot = high_command
+				idea_token = GXC_liao_lei_high_command
+				ledger = army
+				allowed = {
+					original_tag = GXC
+				}
+				traits = {
+					army_infantry_2
+				}
+				cost = 100
+				ai_will_do = {
+					factor = 1
+				}
 			}
 		}
-}
 		if = {
 			limit = {
 				has_character = GXC_li_pinxian
@@ -262,56 +256,54 @@
 					small = GFX_portrait_Li_PinXian_small
 				}
 			}
-
-		corps_commander = {
-			traits = {
-				career_officer
+			corps_commander = {
+				traits = {
+					career_officer
+				}
+				skill = 2
+				attack_skill = 2
+				defense_skill = 2
+				planning_skill = 2
+				logistics_skill = 2
+				legacy_id = -1
 			}
-			skill = 2
-			attack_skill = 2
-			defense_skill = 2
-			planning_skill = 2
-			logistics_skill = 2
-			legacy_id = -1
+			advisor = {
+				slot = army_chief
+				idea_token = GXC_li_pinxian_army_chief
+				ledger = army
+				allowed = {
+					original_tag = GXC
+				}
+				available = {
+					not_already_hired_except_as = army_chief
+				}
+				traits = {
+					army_chief_offensive_1
+				}
+				cost = 100
+				ai_will_do = {
+					factor = 1
+				}
+			}
+			advisor = {
+				slot = high_command
+				idea_token = GXC_li_pinxian_high_command
+				ledger = army
+				allowed = {
+					original_tag = GXC
+				}
+				available = {
+					not_already_hired_except_as = high_command
+				}
+				traits = {
+					army_artillery_2
+				}
+				cost = 100
+				ai_will_do = {
+					factor = 1
+				}
+			}
 		}
-		
-		advisor = {
-			slot = army_chief
-			idea_token = GXC_li_pinxian_army_chief
-			ledger = army
-			allowed = {
-				original_tag = GXC
-			}
-			available = {
-				not_already_hired_except_as = army_chief
-			}
-			traits = {
-				army_chief_offensive_1
-			}
-			cost = 100
-			ai_will_do = {
-				factor = 1
-			}
-		}
-		advisor = {
-			slot = high_command
-			idea_token = GXC_li_pinxian_high_command
-			ledger = army
-			allowed = {
-				original_tag = GXC
-			}
-			available = {
-				not_already_hired_except_as = high_command
-			}
-			traits = {
-				army_artillery_2
-			}
-			cost = 100
-			ai_will_do = {
-				factor = 1
-			}
-		}
-}
 	}
 	# 顾祝同须在川军退役之后再回到中央
 	CHI = {
@@ -338,4 +330,3 @@
 		}
 	}
 }
-

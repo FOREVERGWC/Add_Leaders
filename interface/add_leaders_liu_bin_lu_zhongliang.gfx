@@ -1,22 +1,17 @@
-spriteTypes =
-{
-	spriteType =
-	{
+spriteTypes = {
+	spriteType = {
 		name = "GFX_portrait_Liu_Bin"
 		texturefile = "gfx/leaders/SIK/portrait_SIK_Liu_Bin.dds"
 	}
-	spriteType =
-	{
+	spriteType = {
 		name = "GFX_portrait_Liu_Bin_small"
 		texturefile = "gfx/interface/ideas/characters/SIK/idea_generic_Liu_Bin.dds"
 	}
-	spriteType =
-	{
+	spriteType = {
 		name = "GFX_portrait_Lu_ZhongLiang"
 		texturefile = "gfx/leaders/XSM/portrait_XSM_Lu_ZhongLiang.dds"
 	}
-	spriteType =
-	{
+	spriteType = {
 		name = "GFX_portrait_Lu_ZhongLiang_small"
 		texturefile = "gfx/interface/ideas/characters/XSM/idea_generic_Lu_ZhongLiang.dds"
 	}

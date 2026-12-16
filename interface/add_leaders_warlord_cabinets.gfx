@@ -1,187 +1,149 @@
-spriteTypes =
-{
-	spriteType =
-	{
+spriteTypes = {
+	spriteType = {
 		name = "GFX_portrait_ADDL_SIC_Deng_HanXiang_small"
 		texturefile = "gfx/interface/ideas/characters/SIC/idea_ADDL_SIC_Deng_HanXiang.dds"
 	}
-	spriteType =
-	{
+	spriteType = {
 		name = "GFX_portrait_ADDL_SIC_Gan_JiYong_small"
 		texturefile = "gfx/interface/ideas/characters/SIC/idea_ADDL_SIC_Gan_JiYong.dds"
 	}
-	spriteType =
-	{
+	spriteType = {
 		name = "GFX_portrait_ADDL_SIC_Guo_ChangMing_small"
 		texturefile = "gfx/interface/ideas/characters/SIC/idea_ADDL_SIC_Guo_ChangMing.dds"
 	}
-	spriteType =
-	{
+	spriteType = {
 		name = "GFX_portrait_ADDL_SIC_Liu_HangChen_small"
 		texturefile = "gfx/interface/ideas/characters/SIC/idea_ADDL_SIC_Liu_HangChen.dds"
 	}
-	spriteType =
-	{
+	spriteType = {
 		name = "GFX_portrait_ADDL_SIC_Lu_ZuoFu_small"
 		texturefile = "gfx/interface/ideas/characters/SIC/idea_ADDL_SIC_Lu_ZuoFu.dds"
 	}
-	spriteType =
-	{
+	spriteType = {
 		name = "GFX_portrait_ADDL_YUN_Gong_ZiZhi_small"
 		texturefile = "gfx/interface/ideas/characters/YUN/idea_ADDL_YUN_Gong_ZiZhi.dds"
 	}
-	spriteType =
-	{
+	spriteType = {
 		name = "GFX_portrait_ADDL_YUN_Lu_ChongRen_small"
 		texturefile = "gfx/interface/ideas/characters/YUN/idea_ADDL_YUN_Lu_ChongRen.dds"
 	}
-	spriteType =
-	{
+	spriteType = {
 		name = "GFX_portrait_ADDL_YUN_Miao_YunTai_small"
 		texturefile = "gfx/interface/ideas/characters/YUN/idea_ADDL_YUN_Miao_YunTai.dds"
 	}
-	spriteType =
-	{
+	spriteType = {
 		name = "GFX_portrait_ADDL_YUN_Zhang_BangHan_small"
 		texturefile = "gfx/interface/ideas/characters/YUN/idea_ADDL_YUN_Zhang_BangHan.dds"
 	}
-	spriteType =
-	{
+	spriteType = {
 		name = "GFX_portrait_ADDL_XIC_Gao_ChongMin_small"
 		texturefile = "gfx/interface/ideas/characters/XIC/idea_ADDL_XIC_Gao_ChongMin.dds"
 	}
-	spriteType =
-	{
+	spriteType = {
 		name = "GFX_portrait_ADDL_XIC_Li_TianCai_small"
 		texturefile = "gfx/interface/ideas/characters/XIC/idea_ADDL_XIC_Li_TianCai.dds"
 	}
-	spriteType =
-	{
+	spriteType = {
 		name = "GFX_portrait_ADDL_XIC_Liu_Ding_small"
 		texturefile = "gfx/interface/ideas/characters/XIC/idea_ADDL_XIC_Liu_Ding.dds"
 	}
-	spriteType =
-	{
+	spriteType = {
 		name = "GFX_portrait_ADDL_XIC_Wang_ShuHan_small"
 		texturefile = "gfx/interface/ideas/characters/XIC/idea_ADDL_XIC_Wang_ShuHan.dds"
 	}
-	spriteType =
-	{
+	spriteType = {
 		name = "GFX_portrait_ADDL_GXC_Huang_XuChu_small"
 		texturefile = "gfx/interface/ideas/characters/GXC/idea_ADDL_GXC_Huang_XuChu.dds"
 	}
-	spriteType =
-	{
+	spriteType = {
 		name = "GFX_portrait_ADDL_GXC_Li_JiShen_small"
 		texturefile = "gfx/interface/ideas/characters/GXC/idea_ADDL_GXC_Li_JiShen.dds"
 	}
-	spriteType =
-	{
+	spriteType = {
 		name = "GFX_portrait_ADDL_GXC_Liu_ZhongRong_small"
 		texturefile = "gfx/interface/ideas/characters/GXC/idea_ADDL_GXC_Liu_ZhongRong.dds"
 	}
-	spriteType =
-	{
+	spriteType = {
 		name = "GFX_portrait_ADDL_GXC_Pan_YiZhi_small"
 		texturefile = "gfx/interface/ideas/characters/GXC/idea_ADDL_GXC_Pan_YiZhi.dds"
 	}
-	spriteType =
-	{
+	spriteType = {
 		name = "GFX_portrait_ADDL_SHX_Jia_JingDe_small"
 		texturefile = "gfx/interface/ideas/characters/SHX/idea_ADDL_SHX_Jia_JingDe.dds"
 	}
-	spriteType =
-	{
+	spriteType = {
 		name = "GFX_portrait_ADDL_SHX_Su_TiRen_small"
 		texturefile = "gfx/interface/ideas/characters/SHX/idea_ADDL_SHX_Su_TiRen.dds"
 	}
-	spriteType =
-	{
+	spriteType = {
 		name = "GFX_portrait_ADDL_SHX_Zhao_DaiWen_small"
 		texturefile = "gfx/interface/ideas/characters/SHX/idea_ADDL_SHX_Zhao_DaiWen.dds"
 	}
-	spriteType =
-	{
+	spriteType = {
 		name = "GFX_portrait_ADDL_SND_Han_DuoFeng_small"
 		texturefile = "gfx/interface/ideas/characters/SND/idea_ADDL_SND_Han_DuoFeng.dds"
 	}
-	spriteType =
-	{
+	spriteType = {
 		name = "GFX_portrait_ADDL_SND_He_SiYuan_small"
 		texturefile = "gfx/interface/ideas/characters/SND/idea_ADDL_SND_He_SiYuan.dds"
 	}
-	spriteType =
-	{
+	spriteType = {
 		name = "GFX_portrait_ADDL_SND_Li_ShuChun_small"
 		texturefile = "gfx/interface/ideas/characters/SND/idea_ADDL_SND_Li_ShuChun.dds"
 	}
-	spriteType =
-	{
+	spriteType = {
 		name = "GFX_portrait_ADDL_SND_Yu_XinQing_small"
 		texturefile = "gfx/interface/ideas/characters/SND/idea_ADDL_SND_Yu_XinQing.dds"
 	}
-	spriteType =
-	{
+	spriteType = {
 		name = "GFX_portrait_ADDL_NXM_Li_HanYuan_small"
 		texturefile = "gfx/interface/ideas/characters/NXM/idea_ADDL_NXM_Li_HanYuan.dds"
 	}
-	spriteType =
-	{
+	spriteType = {
 		name = "GFX_portrait_ADDL_XSM_Li_Dan_small"
 		texturefile = "gfx/interface/ideas/characters/XSM/idea_ADDL_XSM_Li_Dan.dds"
 	}
-	spriteType =
-	{
+	spriteType = {
 		name = "GFX_portrait_ADDL_XSM_Tan_KeMin_small"
 		texturefile = "gfx/interface/ideas/characters/XSM/idea_ADDL_XSM_Tan_KeMin.dds"
 	}
-	spriteType =
-	{
+	spriteType = {
 		name = "GFX_portrait_ADDL_HBC_Chen_JueSheng_small"
 		texturefile = "gfx/interface/ideas/characters/HBC/idea_ADDL_HBC_Chen_JueSheng.dds"
 	}
-	spriteType =
-	{
+	spriteType = {
 		name = "GFX_portrait_ADDL_HBC_Ge_DingYuan_small"
 		texturefile = "gfx/interface/ideas/characters/HBC/idea_ADDL_HBC_Ge_DingYuan.dds"
 	}
-	spriteType =
-	{
+	spriteType = {
 		name = "GFX_portrait_ADDL_HBC_Qin_DeChun_small"
 		texturefile = "gfx/interface/ideas/characters/HBC/idea_ADDL_HBC_Qin_DeChun.dds"
 	}
-	spriteType =
-	{
+	spriteType = {
 		name = "GFX_portrait_ADDL_HBC_Xiao_ZhenYing_small"
 		texturefile = "gfx/interface/ideas/characters/HBC/idea_ADDL_HBC_Xiao_ZhenYing.dds"
 	}
-	spriteType =
-	{
+	spriteType = {
 		name = "GFX_portrait_ADDL_SIK_Bao_ErHan_small"
 		texturefile = "gfx/interface/ideas/characters/SIK/idea_ADDL_SIK_Bao_ErHan.dds"
 	}
-	spriteType =
-	{
+	spriteType = {
 		name = "GFX_portrait_ADDL_SIK_Li_Rong_small"
 		texturefile = "gfx/interface/ideas/characters/SIK/idea_ADDL_SIK_Li_Rong.dds"
 	}
-	spriteType =
-	{
+	spriteType = {
 		name = "GFX_portrait_ADDL_SIK_Shi_ShiChang_small"
 		texturefile = "gfx/interface/ideas/characters/SIK/idea_ADDL_SIK_Shi_ShiChang.dds"
 	}
-	spriteType =
-	{
+	spriteType = {
 		name = "GFX_portrait_ADDL_GDC_Li_YangJing_small"
 		texturefile = "gfx/interface/ideas/characters/GDC/idea_ADDL_GDC_Li_YangJing.dds"
 	}
-	spriteType =
-	{
+	spriteType = {
 		name = "GFX_portrait_ADDL_GDC_Lin_YiZhong_small"
 		texturefile = "gfx/interface/ideas/characters/GDC/idea_ADDL_GDC_Lin_YiZhong.dds"
 	}
-	spriteType =
-	{
+	spriteType = {
 		name = "GFX_portrait_ADDL_GDC_Ou_FangPu_small"
 		texturefile = "gfx/interface/ideas/characters/GDC/idea_ADDL_GDC_Ou_FangPu.dds"
 	}

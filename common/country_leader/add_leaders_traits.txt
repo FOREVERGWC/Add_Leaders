@@ -14,8 +14,8 @@ leader_traits = {
 			cat_medium_armor = 0.08
 			cat_heavy_armor = 0.08
 		}
-		new_mobile_warfare_mastery_gain_factor = 0.10
-		land_doctrine_cost_factor = -0.10
+		new_mobile_warfare_mastery_gain_factor = 0.1
+		land_doctrine_cost_factor = -0.1
 		ai_will_do = {
 			factor = 1
 		}

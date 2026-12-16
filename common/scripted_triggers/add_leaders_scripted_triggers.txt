@@ -1,19 +1,12 @@
 # Add_Leaders：原版 / Road to 56 检测
-# 官方无 is_mod_loaded；以 R56 独有 game_rule 为主（大厅阶段即可用，不依赖 history 顺序），
-# VOLGA_DON_NOT_BUILT 仅作辅助探针（语义是运河未建，中盘可能被清除，不可单独依赖）。
-
+# 56 之路在西藏和但泽的国家历史中设置民兵旗标。任一命中即可，兼容单个国家历史被覆盖的情况。
 add_leaders_using_r56 = {
 	OR = {
-		# R56 common/game_rules：rt56_ai_behavior（原版无此规则；未加载时 has_game_rule 为 false）
-		has_game_rule = {
-			rule = rt56_ai_behavior
-			option = DEFAULT
+		TIB = {
+			has_country_flag = r56_militia_formation_flag
 		}
-		has_game_rule = {
-			rule = rt56_ai_behavior
-			option = OLD_SCHOOL
+		DNZ = {
+			has_country_flag = r56_militia_formation_flag
 		}
-		# 辅助：R56 苏联开局仍会设此旗；仅作兜底，不作唯一依据
-		has_global_flag = VOLGA_DON_NOT_BUILT
 	}
 }

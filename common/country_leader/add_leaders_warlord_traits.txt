@@ -1,9 +1,7 @@
 # 数值沿用头像目录提供的特质.txt；使用模组独立键名避免冲突。
-leader_traits =
-{
+leader_traits = {
 	# 建设厅长
-	ADDL_public_works =
-	{
+	ADDL_public_works = {
 		random = no
 		sprite = 14
 		global_building_slots_factor = 0.15
@@ -11,40 +9,34 @@ leader_traits =
 		production_speed_industrial_complex_factor = 0.1
 	}
 	# 秘书长
-	ADDL_secretary_general =
-	{
+	ADDL_secretary_general = {
 		random = no
 		sprite = 13
 		political_advisor_cost_factor = -0.1
 		political_power_factor = 0.1
 	}
 	# 航运业先驱
-	ADDL_shipping_pioneer =
-	{
+	ADDL_shipping_pioneer = {
 		random = no
 		sprite = 13
 		industrial_capacity_dockyard = 0.1
 		production_speed_industrial_complex_factor = 0.05
 		production_speed_dockyard_factor = 0.1
-		equipment_bonus =
-		{
-			convoy =
-			{
+		equipment_bonus = {
+			convoy = {
 				reliability = 0.1
 				build_cost_ic = -0.15
 			}
 		}
 	}
 	# 东北救亡总会委员
-	ADDL_northeast_salvation =
-	{
+	ADDL_northeast_salvation = {
 		random = no
 		sprite = 13
 		party_popularity_stability_factor = 0.05
 		war_support_factor = 0.1
 		max_surrender_limit_offset = 0.15
-		targeted_modifier =
-		{
+		targeted_modifier = {
 			tag = MAN
 			# 战斗修正种类
 			attack_bonus_against = 0.1
@@ -52,23 +44,20 @@ leader_traits =
 		}
 	}
 	# 中共代表
-	ADDL_ccp_representative =
-	{
+	ADDL_ccp_representative = {
 		random = no
 		sprite = 12
 		communism_drift = 0.01
 		operative_slot = 1
-		targeted_modifier =
-		{
+		targeted_modifier = {
 			tag = PRC
 			# 战斗修正种类
 			army_intel_to_others = 15
-			enemy_operative_detection_chance =  -0.15
+			enemy_operative_detection_chance = -0.15
 		}
 	}
 	# 少帅谋臣
-	ADDL_young_marshal_strategist =
-	{
+	ADDL_young_marshal_strategist = {
 		random = no
 		sprite = 18
 		max_planning = 0.05
@@ -76,8 +65,7 @@ leader_traits =
 		mobilization_speed = 0.05
 	}
 	# 政府主席
-	ADDL_government_president =
-	{
+	ADDL_government_president = {
 		random = no
 		sprite = 13
 		stability_factor = 0.05
@@ -85,8 +73,7 @@ leader_traits =
 		industrial_capacity_factory = 0.05
 	}
 	# 政训处处长
-	ADDL_political_training_director =
-	{
+	ADDL_political_training_director = {
 		random = no
 		sprite = 13
 		party_popularity_stability_factor = 0.1
@@ -94,8 +81,7 @@ leader_traits =
 		army_core_defence_factor = 0.05
 	}
 	# 三年计划规划者
-	ADDL_three_year_plan =
-	{
+	ADDL_three_year_plan = {
 		random = no
 		sprite = 13
 		industrial_capacity_factory = 0.05
@@ -104,8 +90,7 @@ leader_traits =
 		production_speed_infrastructure_factor = 0.1
 	}
 	# 军事教育长
-	ADDL_military_education =
-	{
+	ADDL_military_education = {
 		random = no
 		sprite = 13
 		planning_speed = 0.1
@@ -113,8 +98,7 @@ leader_traits =
 		defensive_war_stability_factor = 0.15
 	}
 	# 首席文官
-	ADDL_chief_civil_official =
-	{
+	ADDL_chief_civil_official = {
 		random = no
 		sprite = 13
 		political_power_gain = 0.05

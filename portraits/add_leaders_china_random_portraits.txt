@@ -1,12 +1,9 @@
 # 中国及军阀专用随机男性陆军将领头像池；不扩展亚洲大陆池。
 # 国家专用池优先于大陆池，因此显式保留五张原版通用陆军头像。
 # 原版和56之路共用此区域配置；不修改海军、文官、间谍或科学家头像池。
-CHI =
-{
-	army =
-	{
-		male =
-		{
+CHI = {
+	army = {
+		male = {
 			"GFX_Portrait_Asia_Generic_land_1"
 			"GFX_Portrait_Asia_Generic_land_2"
 			"GFX_Portrait_Asia_Generic_land_3"
@@ -26,12 +23,9 @@ CHI =
 	}
 }
 
-PRC =
-{
-	army =
-	{
-		male =
-		{
+PRC = {
+	army = {
+		male = {
 			"GFX_Portrait_Asia_Generic_land_1"
 			"GFX_Portrait_Asia_Generic_land_2"
 			"GFX_Portrait_Asia_Generic_land_3"
@@ -51,12 +45,9 @@ PRC =
 	}
 }
 
-GXC =
-{
-	army =
-	{
-		male =
-		{
+GXC = {
+	army = {
+		male = {
 			"GFX_Portrait_Asia_Generic_land_1"
 			"GFX_Portrait_Asia_Generic_land_2"
 			"GFX_Portrait_Asia_Generic_land_3"
@@ -76,12 +67,9 @@ GXC =
 	}
 }
 
-YUN =
-{
-	army =
-	{
-		male =
-		{
+YUN = {
+	army = {
+		male = {
 			"GFX_Portrait_Asia_Generic_land_1"
 			"GFX_Portrait_Asia_Generic_land_2"
 			"GFX_Portrait_Asia_Generic_land_3"
@@ -101,12 +89,9 @@ YUN =
 	}
 }
 
-SHX =
-{
-	army =
-	{
-		male =
-		{
+SHX = {
+	army = {
+		male = {
 			"GFX_Portrait_Asia_Generic_land_1"
 			"GFX_Portrait_Asia_Generic_land_2"
 			"GFX_Portrait_Asia_Generic_land_3"
@@ -126,12 +111,9 @@ SHX =
 	}
 }
 
-XSM =
-{
-	army =
-	{
-		male =
-		{
+XSM = {
+	army = {
+		male = {
 			"GFX_Portrait_Asia_Generic_land_1"
 			"GFX_Portrait_Asia_Generic_land_2"
 			"GFX_Portrait_Asia_Generic_land_3"
@@ -151,12 +133,9 @@ XSM =
 	}
 }
 
-SIK =
-{
-	army =
-	{
-		male =
-		{
+SIK = {
+	army = {
+		male = {
 			"GFX_Portrait_Asia_Generic_land_1"
 			"GFX_Portrait_Asia_Generic_land_2"
 			"GFX_Portrait_Asia_Generic_land_3"
@@ -176,12 +155,9 @@ SIK =
 	}
 }
 
-SIC =
-{
-	army =
-	{
-		male =
-		{
+SIC = {
+	army = {
+		male = {
 			"GFX_Portrait_Asia_Generic_land_1"
 			"GFX_Portrait_Asia_Generic_land_2"
 			"GFX_Portrait_Asia_Generic_land_3"
@@ -201,12 +177,9 @@ SIC =
 	}
 }
 
-XIC =
-{
-	army =
-	{
-		male =
-		{
+XIC = {
+	army = {
+		male = {
 			"GFX_Portrait_Asia_Generic_land_1"
 			"GFX_Portrait_Asia_Generic_land_2"
 			"GFX_Portrait_Asia_Generic_land_3"
@@ -226,12 +199,9 @@ XIC =
 	}
 }
 
-HBC =
-{
-	army =
-	{
-		male =
-		{
+HBC = {
+	army = {
+		male = {
 			"GFX_Portrait_Asia_Generic_land_1"
 			"GFX_Portrait_Asia_Generic_land_2"
 			"GFX_Portrait_Asia_Generic_land_3"
@@ -251,12 +221,9 @@ HBC =
 	}
 }
 
-GDC =
-{
-	army =
-	{
-		male =
-		{
+GDC = {
+	army = {
+		male = {
 			"GFX_Portrait_Asia_Generic_land_1"
 			"GFX_Portrait_Asia_Generic_land_2"
 			"GFX_Portrait_Asia_Generic_land_3"
@@ -276,12 +243,9 @@ GDC =
 	}
 }
 
-NXM =
-{
-	army =
-	{
-		male =
-		{
+NXM = {
+	army = {
+		male = {
 			"GFX_Portrait_Asia_Generic_land_1"
 			"GFX_Portrait_Asia_Generic_land_2"
 			"GFX_Portrait_Asia_Generic_land_3"
@@ -301,12 +265,9 @@ NXM =
 	}
 }
 
-GSM =
-{
-	army =
-	{
-		male =
-		{
+GSM = {
+	army = {
+		male = {
 			"GFX_Portrait_Asia_Generic_land_1"
 			"GFX_Portrait_Asia_Generic_land_2"
 			"GFX_Portrait_Asia_Generic_land_3"
@@ -326,12 +287,9 @@ GSM =
 	}
 }
 
-SND =
-{
-	army =
-	{
-		male =
-		{
+SND = {
+	army = {
+		male = {
 			"GFX_Portrait_Asia_Generic_land_1"
 			"GFX_Portrait_Asia_Generic_land_2"
 			"GFX_Portrait_Asia_Generic_land_3"

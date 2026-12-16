@@ -4,860 +4,1309 @@ on_actions = {
 			# 按阵营去掉重复步兵总司令后，重算相对原版多出来或要撤掉的内阁
 			if = {
 				limit = {
-					NOT = { has_global_flag = add_leaders_balance_advisors_v2 }
-				}
-				every_country = {
-					limit = { has_character = CHI_alexander_von_falkenhausen }
-					CHI_alexander_von_falkenhausen = {
-						remove_advisor_role = { slot = theorist }
+					NOT = {
+						has_global_flag = add_leaders_balance_advisors_v2
 					}
 				}
 				every_country = {
-					limit = { has_character = CHI_bai_chongxi }
+					limit = {
+						has_character = CHI_alexander_von_falkenhausen
+					}
+					CHI_alexander_von_falkenhausen = {
+						remove_advisor_role = {
+							slot = theorist
+						}
+					}
+				}
+				every_country = {
+					limit = {
+						has_character = CHI_bai_chongxi
+					}
 					CHI_bai_chongxi = {
-						remove_advisor_role = { slot = navy_chief }
+						remove_advisor_role = {
+							slot = navy_chief
+						}
 						add_advisor_role = {
 							advisor = {
 								slot = theorist
 								idea_token = CHI_bai_chongxi_theorist
 								ledger = army
-								allowed = { is_literally_china = yes }
-								traits = { military_theorist }
+								allowed = {
+									is_literally_china = yes
+								}
+								traits = {
+									military_theorist
+								}
 								cost = 100
 							}
 						}
 					}
 				}
 				every_country = {
-					limit = { has_character = CHI_cai_tingkai }
+					limit = {
+						has_character = CHI_cai_tingkai
+					}
 					CHI_cai_tingkai = {
-						remove_advisor_role = { slot = high_command }
+						remove_advisor_role = {
+							slot = high_command
+						}
 					}
 				}
 				every_country = {
-					limit = { has_character = CHI_chen_cheng }
+					limit = {
+						has_character = CHI_chen_cheng
+					}
 					CHI_chen_cheng = {
-						remove_advisor_role = { slot = army_chief }
+						remove_advisor_role = {
+							slot = army_chief
+						}
 					}
 				}
 				every_country = {
-					limit = { has_character = CHI_chen_mingshu }
+					limit = {
+						has_character = CHI_chen_mingshu
+					}
 					CHI_chen_mingshu = {
-						remove_advisor_role = { slot = high_command }
+						remove_advisor_role = {
+							slot = high_command
+						}
 					}
 				}
 				every_country = {
-					limit = { has_character = CHI_feng_yuxiang }
+					limit = {
+						has_character = CHI_feng_yuxiang
+					}
 					CHI_feng_yuxiang = {
-						remove_advisor_role = { slot = high_command }
+						remove_advisor_role = {
+							slot = high_command
+						}
 					}
 				}
 				every_country = {
-					limit = { has_character = CHI_fu_zuoyi }
+					limit = {
+						has_character = CHI_fu_zuoyi
+					}
 					CHI_fu_zuoyi = {
-						remove_advisor_role = { slot = high_command }
+						remove_advisor_role = {
+							slot = high_command
+						}
 					}
 				}
 				every_country = {
-					limit = { has_character = CHI_gu_zhutong }
+					limit = {
+						has_character = CHI_gu_zhutong
+					}
 					CHI_gu_zhutong = {
-						remove_advisor_role = { slot = high_command }
+						remove_advisor_role = {
+							slot = high_command
+						}
 					}
 				}
 				every_country = {
-					limit = { has_character = CHI_he_yingqin }
+					limit = {
+						has_character = CHI_he_yingqin
+					}
 					CHI_he_yingqin = {
 						add_advisor_role = {
 							advisor = {
 								slot = political_advisor
 								idea_token = CHI_he_yingqin_political_advisor
-								allowed = { is_literally_china = yes }
+								allowed = {
+									is_literally_china = yes
+								}
 								available = {
 									not_already_hired_except_as = political_advisor
 								}
-								traits = { JUNO_minister_of_defense }
+								traits = {
+									JUNO_minister_of_defense
+								}
 								cost = 100
 							}
 						}
 					}
 				}
 				every_country = {
-					limit = { has_character = CHI_hsueh_yueh }
+					limit = {
+						has_character = CHI_hsueh_yueh
+					}
 					CHI_hsueh_yueh = {
-						remove_advisor_role = { slot = high_command }
+						remove_advisor_role = {
+							slot = high_command
+						}
 						add_advisor_role = {
 							advisor = {
 								slot = army_chief
 								idea_token = CHI_hsueh_yueh_army_chief
 								ledger = army
-								allowed = { is_literally_china = yes }
-								traits = { army_chief_offensive_2 }
+								allowed = {
+									is_literally_china = yes
+								}
+								traits = {
+									army_chief_offensive_2
+								}
 								cost = 100
 							}
 						}
 					}
 				}
 				every_country = {
-					limit = { has_character = CHI_hu_zongnan }
+					limit = {
+						has_character = CHI_hu_zongnan
+					}
 					CHI_hu_zongnan = {
-						remove_advisor_role = { slot = high_command }
+						remove_advisor_role = {
+							slot = high_command
+						}
 					}
 				}
 				every_country = {
-					limit = { has_character = CHI_jiang_dingwen }
+					limit = {
+						has_character = CHI_jiang_dingwen
+					}
 					CHI_jiang_dingwen = {
-						remove_advisor_role = { slot = high_command }
+						remove_advisor_role = {
+							slot = high_command
+						}
 					}
 				}
 				every_country = {
-					limit = { has_character = CHI_jiang_guangnai }
+					limit = {
+						has_character = CHI_jiang_guangnai
+					}
 					CHI_jiang_guangnai = {
-						remove_advisor_role = { slot = high_command }
+						remove_advisor_role = {
+							slot = high_command
+						}
 					}
 				}
 				every_country = {
-					limit = { has_character = CHI_song_zheyuan }
+					limit = {
+						has_character = CHI_song_zheyuan
+					}
 					CHI_song_zheyuan = {
-						remove_advisor_role = { slot = high_command }
+						remove_advisor_role = {
+							slot = high_command
+						}
 					}
 				}
 				every_country = {
-					limit = { has_character = CHI_sun_li_jen }
+					limit = {
+						has_character = CHI_sun_li_jen
+					}
 					CHI_sun_li_jen = {
-						remove_advisor_role = { slot = army_chief }
+						remove_advisor_role = {
+							slot = army_chief
+						}
 					}
 				}
 				every_country = {
-					limit = { has_character = CHI_sun_tongxuan }
+					limit = {
+						has_character = CHI_sun_tongxuan
+					}
 					CHI_sun_tongxuan = {
-						remove_advisor_role = { slot = high_command }
+						remove_advisor_role = {
+							slot = high_command
+						}
 					}
 				}
 				every_country = {
-					limit = { has_character = CHI_wan_fulin }
+					limit = {
+						has_character = CHI_wan_fulin
+					}
 					CHI_wan_fulin = {
 						add_advisor_role = {
 							advisor = {
 								slot = high_command
 								idea_token = CHI_wan_fulin_high_command
 								ledger = army
-								allowed = { is_literally_china = yes }
-								traits = { army_logistics_1 }
+								allowed = {
+									is_literally_china = yes
+								}
+								traits = {
+									army_logistics_1
+								}
 								cost = 100
 							}
 						}
 					}
 				}
 				every_country = {
-					limit = { has_character = CHI_wang_yaowu }
+					limit = {
+						has_character = CHI_wang_yaowu
+					}
 					CHI_wang_yaowu = {
 						add_advisor_role = {
 							advisor = {
 								slot = high_command
 								idea_token = CHI_wang_yaowu_high_command
 								ledger = army
-								allowed = { is_literally_china = yes }
-								traits = { army_infantry_1 }
+								allowed = {
+									is_literally_china = yes
+								}
+								traits = {
+									army_infantry_1
+								}
 								cost = 100
 							}
 						}
 					}
 				}
 				every_country = {
-					limit = { has_character = CHI_wei_lihuang }
+					limit = {
+						has_character = CHI_wei_lihuang
+					}
 					CHI_wei_lihuang = {
-						remove_advisor_role = { slot = high_command }
+						remove_advisor_role = {
+							slot = high_command
+						}
 					}
 				}
 				every_country = {
-					limit = { has_character = CHI_xiao_yisu }
+					limit = {
+						has_character = CHI_xiao_yisu
+					}
 					CHI_xiao_yisu = {
-						remove_advisor_role = { slot = high_command }
+						remove_advisor_role = {
+							slot = high_command
+						}
 						add_advisor_role = {
 							advisor = {
 								slot = theorist
 								idea_token = CHI_xiao_yisu_theorist
 								ledger = army
-								allowed = { is_literally_china = yes }
-								traits = { military_theorist }
+								allowed = {
+									is_literally_china = yes
+								}
+								traits = {
+									military_theorist
+								}
 								cost = 100
 							}
 						}
 					}
 				}
 				every_country = {
-					limit = { has_character = CHI_zhang_fakui }
+					limit = {
+						has_character = CHI_zhang_fakui
+					}
 					CHI_zhang_fakui = {
-						remove_advisor_role = { slot = high_command }
+						remove_advisor_role = {
+							slot = high_command
+						}
 					}
 				}
 				every_country = {
-					limit = { has_character = CHI_zhang_xueliang }
+					limit = {
+						has_character = CHI_zhang_xueliang
+					}
 					CHI_zhang_xueliang = {
-						remove_advisor_role = { slot = high_command }
-
+						remove_advisor_role = {
+							slot = high_command
+						}
 					}
 				}
 				every_country = {
-					limit = { has_character = CHI_zhu_shaoliang }
+					limit = {
+						has_character = CHI_zhu_shaoliang
+					}
 					CHI_zhu_shaoliang = {
 						add_advisor_role = {
 							advisor = {
 								slot = high_command
 								idea_token = CHI_zhu_shaoliang_high_command
 								ledger = army
-								allowed = { is_literally_china = yes }
-								traits = { army_commando_1 }
+								allowed = {
+									is_literally_china = yes
+								}
+								traits = {
+									army_commando_1
+								}
 								cost = 100
 							}
 						}
 					}
 				}
 				every_country = {
-					limit = { has_character = GND_yu_hanmou }
+					limit = {
+						has_character = GND_yu_hanmou
+					}
 					GND_yu_hanmou = {
-						remove_advisor_role = { slot = high_command }
+						remove_advisor_role = {
+							slot = high_command
+						}
 					}
 				}
 				every_country = {
-					limit = { has_character = GXC_bai_chongxi }
+					limit = {
+						has_character = GXC_bai_chongxi
+					}
 					GXC_bai_chongxi = {
-						remove_advisor_role = { slot = navy_chief }
-						remove_advisor_role = { slot = high_command }
+						remove_advisor_role = {
+							slot = navy_chief
+						}
+						remove_advisor_role = {
+							slot = high_command
+						}
 						add_advisor_role = {
 							advisor = {
 								slot = army_chief
 								idea_token = GXC_bai_chongxi_army_chief
 								ledger = army
-								allowed = { is_literally_china = yes }
-								traits = { army_chief_planning_2 }
+								allowed = {
+									is_literally_china = yes
+								}
+								traits = {
+									army_chief_planning_2
+								}
 								cost = 100
 							}
 						}
 					}
 				}
 				every_country = {
-					limit = { has_character = GXC_chen_jitang }
+					limit = {
+						has_character = GXC_chen_jitang
+					}
 					GXC_chen_jitang = {
-						remove_advisor_role = { slot = high_command }
+						remove_advisor_role = {
+							slot = high_command
+						}
 					}
 				}
 				every_country = {
-					limit = { has_character = GXC_li_zongren }
+					limit = {
+						has_character = GXC_li_zongren
+					}
 					GXC_li_zongren = {
 						add_advisor_role = {
 							advisor = {
 								slot = army_chief
 								idea_token = GXC_li_zongren_army_chief
 								ledger = army
-								allowed = { is_literally_china = yes }
+								allowed = {
+									is_literally_china = yes
+								}
 								available = {
 									not_already_hired_except_as = army_chief
 								}
-								traits = { army_chief_defensive_2 }
+								traits = {
+									army_chief_defensive_2
+								}
 								cost = 100
 							}
 						}
 					}
 				}
 				every_country = {
-					limit = { has_character = KHM_ma_hushan }
+					limit = {
+						has_character = KHM_ma_hushan
+					}
 					KHM_ma_hushan = {
-						remove_advisor_role = { slot = high_command }
+						remove_advisor_role = {
+							slot = high_command
+						}
 					}
 				}
 				every_country = {
-					limit = { has_character = KHM_ma_zhancang }
+					limit = {
+						has_character = KHM_ma_zhancang
+					}
 					KHM_ma_zhancang = {
 						add_advisor_role = {
 							advisor = {
 								slot = high_command
 								idea_token = KHM_ma_zhancang_high_command
 								ledger = army
-								allowed = { is_literally_china = yes }
-								traits = { army_commando_1 }
+								allowed = {
+									is_literally_china = yes
+								}
+								traits = {
+									army_commando_1
+								}
 								cost = 100
 							}
 						}
 					}
 				}
 				every_country = {
-					limit = { has_character = KHM_mahmut_muhiti }
+					limit = {
+						has_character = KHM_mahmut_muhiti
+					}
 					KHM_mahmut_muhiti = {
-						remove_advisor_role = { slot = high_command }
+						remove_advisor_role = {
+							slot = high_command
+						}
 					}
 				}
 				every_country = {
-					limit = { has_character = KUM_yulbars_khan }
+					limit = {
+						has_character = KUM_yulbars_khan
+					}
 					KUM_yulbars_khan = {
 						add_advisor_role = {
 							advisor = {
 								slot = high_command
 								idea_token = KUM_yulbars_khan_high_command
 								ledger = army
-								allowed = { is_literally_china = yes }
-								traits = { army_cavalry_1 }
+								allowed = {
+									is_literally_china = yes
+								}
+								traits = {
+									army_cavalry_1
+								}
 								cost = 100
 							}
 						}
 					}
 				}
 				every_country = {
-					limit = { has_character = MAN_jonjurjab }
+					limit = {
+						has_character = MAN_jonjurjab
+					}
 					MAN_jonjurjab = {
-						remove_advisor_role = { slot = army_chief }
+						remove_advisor_role = {
+							slot = army_chief
+						}
 					}
 				}
 				every_country = {
-					limit = { has_character = MAN_kyoiji_tomonaga }
+					limit = {
+						has_character = MAN_kyoiji_tomonaga
+					}
 					MAN_kyoiji_tomonaga = {
-						remove_advisor_role = { slot = high_command }
+						remove_advisor_role = {
+							slot = high_command
+						}
 					}
 				}
 				every_country = {
-					limit = { has_character = MAN_ma_zhanshan }
+					limit = {
+						has_character = MAN_ma_zhanshan
+					}
 					MAN_ma_zhanshan = {
 						add_advisor_role = {
 							advisor = {
 								slot = high_command
 								idea_token = MAN_ma_zhanshan_high_command
 								ledger = army
-								allowed = { original_tag = MAN }
-								traits = { army_cavalry_1 }
+								allowed = {
+									original_tag = MAN
+								}
+								traits = {
+									army_cavalry_1
+								}
 								cost = 100
 							}
 						}
 					}
 				}
 				every_country = {
-					limit = { has_character = MAN_urzhin_garmaev }
+					limit = {
+						has_character = MAN_urzhin_garmaev
+					}
 					MAN_urzhin_garmaev = {
 						add_advisor_role = {
 							advisor = {
 								slot = high_command
 								idea_token = MAN_urzhin_garmaev_high_command
 								ledger = army
-								allowed = { original_tag = MAN }
-								traits = { army_logistics_1 }
+								allowed = {
+									original_tag = MAN
+								}
+								traits = {
+									army_logistics_1
+								}
 								cost = 100
 							}
 						}
 					}
 				}
 				every_country = {
-					limit = { has_character = MAN_yin_zuoqian }
+					limit = {
+						has_character = MAN_yin_zuoqian
+					}
 					MAN_yin_zuoqian = {
 						add_advisor_role = {
 							advisor = {
 								slot = navy_chief
 								idea_token = MAN_yin_zuoqian_navy_chief
 								ledger = navy
-								allowed = { original_tag = MAN }
-								traits = { navy_chief_decisive_battle_1 }
+								allowed = {
+									original_tag = MAN
+								}
+								traits = {
+									navy_chief_decisive_battle_1
+								}
 								cost = 100
 							}
 						}
 					}
 				}
 				every_country = {
-					limit = { has_character = MAN_yoshiko_kawashima }
+					limit = {
+						has_character = MAN_yoshiko_kawashima
+					}
 					MAN_yoshiko_kawashima = {
 						add_advisor_role = {
 							advisor = {
 								slot = high_command
 								idea_token = MAN_yoshiko_kawashima_high_command
 								ledger = army
-								allowed = { original_tag = MAN }
-								traits = { army_cavalry_1 }
+								allowed = {
+									original_tag = MAN
+								}
+								traits = {
+									army_cavalry_1
+								}
 								cost = 100
 							}
 						}
 					}
 				}
 				every_country = {
-					limit = { has_character = MAN_yu_zishan }
+					limit = {
+						has_character = MAN_yu_zishan
+					}
 					MAN_yu_zishan = {
-						remove_advisor_role = { slot = theorist }
+						remove_advisor_role = {
+							slot = theorist
+						}
 					}
 				}
 				every_country = {
-					limit = { has_character = MAN_zhang_haipeng }
+					limit = {
+						has_character = MAN_zhang_haipeng
+					}
 					MAN_zhang_haipeng = {
-						remove_advisor_role = { slot = high_command }
+						remove_advisor_role = {
+							slot = high_command
+						}
 					}
 				}
 				every_country = {
-					limit = { has_character = MAN_zhang_jinghui }
+					limit = {
+						has_character = MAN_zhang_jinghui
+					}
 					MAN_zhang_jinghui = {
-						remove_advisor_role = { slot = high_command }
+						remove_advisor_role = {
+							slot = high_command
+						}
 					}
 				}
 				every_country = {
-					limit = { has_character = MEN_altanochir }
+					limit = {
+						has_character = MEN_altanochir
+					}
 					MEN_altanochir = {
 						add_advisor_role = {
 							advisor = {
 								slot = high_command
 								idea_token = MEN_altanochir_high_command
 								ledger = army
-								allowed = { original_tag = MEN }
-								traits = { army_commando_1 }
+								allowed = {
+									original_tag = MEN
+								}
+								traits = {
+									army_commando_1
+								}
 								cost = 100
 							}
 						}
 					}
 				}
 				every_country = {
-					limit = { has_character = MEN_jodbajab }
+					limit = {
+						has_character = MEN_jodbajab
+					}
 					MEN_jodbajab = {
 						add_advisor_role = {
 							advisor = {
 								slot = high_command
 								idea_token = MEN_jodbajab_high_command
 								ledger = army
-								allowed = { original_tag = MEN }
-								traits = { army_cavalry_1 }
+								allowed = {
+									original_tag = MEN
+								}
+								traits = {
+									army_cavalry_1
+								}
 								cost = 100
 							}
 						}
 					}
 				}
 				every_country = {
-					limit = { has_character = MEN_kyoiji_tomonaga }
+					limit = {
+						has_character = MEN_kyoiji_tomonaga
+					}
 					MEN_kyoiji_tomonaga = {
-						remove_advisor_role = { slot = high_command }
+						remove_advisor_role = {
+							slot = high_command
+						}
 					}
 				}
 				every_country = {
-					limit = { has_character = MEN_li_shouxin }
+					limit = {
+						has_character = MEN_li_shouxin
+					}
 					MEN_li_shouxin = {
 						add_advisor_role = {
 							advisor = {
 								slot = theorist
 								idea_token = MEN_li_shouxin_theorist
 								ledger = army
-								allowed = { original_tag = MEN }
-								traits = { military_theorist }
+								allowed = {
+									original_tag = MEN
+								}
+								traits = {
+									military_theorist
+								}
 								cost = 100
 							}
 						}
 					}
 				}
 				every_country = {
-					limit = { has_character = MEN_prince_demchugdongrub }
+					limit = {
+						has_character = MEN_prince_demchugdongrub
+					}
 					MEN_prince_demchugdongrub = {
 						add_advisor_role = {
 							advisor = {
 								slot = high_command
 								idea_token = MEN_prince_demchugdongrub_high_command
 								ledger = army
-								allowed = { original_tag = MEN }
-								traits = { army_cavalry_1 }
+								allowed = {
+									original_tag = MEN
+								}
+								traits = {
+									army_cavalry_1
+								}
 								cost = 100
 							}
 						}
 					}
 				}
 				every_country = {
-					limit = { has_character = PRC_bo_gu }
+					limit = {
+						has_character = PRC_bo_gu
+					}
 					PRC_bo_gu = {
-						remove_advisor_role = { slot = high_command }
+						remove_advisor_role = {
+							slot = high_command
+						}
 					}
 				}
 				every_country = {
-					limit = { has_character = PRC_chen_geng }
+					limit = {
+						has_character = PRC_chen_geng
+					}
 					PRC_chen_geng = {
-						remove_advisor_role = { slot = army_chief }
+						remove_advisor_role = {
+							slot = army_chief
+						}
 					}
 				}
 				every_country = {
-					limit = { has_character = PRC_chen_yi }
+					limit = {
+						has_character = PRC_chen_yi
+					}
 					PRC_chen_yi = {
-						remove_advisor_role = { slot = army_chief }
+						remove_advisor_role = {
+							slot = army_chief
+						}
 					}
 				}
 				every_country = {
-					limit = { has_character = PRC_cheng_zihua }
+					limit = {
+						has_character = PRC_cheng_zihua
+					}
 					PRC_cheng_zihua = {
-						remove_advisor_role = { slot = high_command }
+						remove_advisor_role = {
+							slot = high_command
+						}
 					}
 				}
 				every_country = {
-					limit = { has_character = PRC_deng_zihiu }
+					limit = {
+						has_character = PRC_deng_zihiu
+					}
 					PRC_deng_zihiu = {
-						remove_advisor_role = { slot = high_command }
+						remove_advisor_role = {
+							slot = high_command
+						}
 					}
 				}
 				every_country = {
-					limit = { has_character = PRC_gao_gang }
+					limit = {
+						has_character = PRC_gao_gang
+					}
 					PRC_gao_gang = {
 						add_advisor_role = {
 							advisor = {
 								slot = theorist
 								idea_token = PRC_gao_gang_theorist
 								ledger = army
-								allowed = { is_literally_china = yes }
-								traits = { military_theorist }
+								allowed = {
+									is_literally_china = yes
+								}
+								traits = {
+									military_theorist
+								}
 								cost = 100
 							}
 						}
 					}
 				}
 				every_country = {
-					limit = { has_character = PRC_he_long }
+					limit = {
+						has_character = PRC_he_long
+					}
 					PRC_he_long = {
-						remove_advisor_role = { slot = high_command }
+						remove_advisor_role = {
+							slot = high_command
+						}
 					}
 				}
 				every_country = {
-					limit = { has_character = PRC_li_zhen }
+					limit = {
+						has_character = PRC_li_zhen
+					}
 					PRC_li_zhen = {
-						remove_advisor_role = { slot = high_command }
+						remove_advisor_role = {
+							slot = high_command
+						}
 					}
 				}
 				every_country = {
-					limit = { has_character = PRC_lin_biao }
+					limit = {
+						has_character = PRC_lin_biao
+					}
 					PRC_lin_biao = {
 						add_advisor_role = {
 							advisor = {
 								slot = theorist
 								idea_token = PRC_lin_biao_theorist
 								ledger = army
-								allowed = { is_literally_china = yes }
-								traits = { military_theorist }
+								allowed = {
+									is_literally_china = yes
+								}
+								traits = {
+									military_theorist
+								}
 								cost = 100
 							}
 						}
 					}
 				}
 				every_country = {
-					limit = { has_character = PRC_liu_bocheng }
+					limit = {
+						has_character = PRC_liu_bocheng
+					}
 					PRC_liu_bocheng = {
-						remove_advisor_role = { slot = army_chief }
+						remove_advisor_role = {
+							slot = army_chief
+						}
 					}
 				}
 				every_country = {
-					limit = { has_character = PRC_lu_sheng }
+					limit = {
+						has_character = PRC_lu_sheng
+					}
 					PRC_lu_sheng = {
-						remove_advisor_role = { slot = high_command }
+						remove_advisor_role = {
+							slot = high_command
+						}
 					}
 				}
 				every_country = {
-					limit = { has_character = PRC_luo_ronghuan }
+					limit = {
+						has_character = PRC_luo_ronghuan
+					}
 					PRC_luo_ronghuan = {
-						remove_advisor_role = { slot = high_command }
+						remove_advisor_role = {
+							slot = high_command
+						}
 					}
 				}
 				every_country = {
-					limit = { has_character = PRC_luo_ruiqing }
+					limit = {
+						has_character = PRC_luo_ruiqing
+					}
 					PRC_luo_ruiqing = {
-						remove_advisor_role = { slot = high_command }
+						remove_advisor_role = {
+							slot = high_command
+						}
 					}
 				}
 				every_country = {
-					limit = { has_character = PRC_nie_rongzhen }
+					limit = {
+						has_character = PRC_nie_rongzhen
+					}
 					PRC_nie_rongzhen = {
-						remove_advisor_role = { slot = army_chief }
+						remove_advisor_role = {
+							slot = army_chief
+						}
 					}
 				}
 				every_country = {
-					limit = { has_character = PRC_otto_braun }
+					limit = {
+						has_character = PRC_otto_braun
+					}
 					PRC_otto_braun = {
-						remove_advisor_role = { slot = high_command }
+						remove_advisor_role = {
+							slot = high_command
+						}
 					}
 				}
 				every_country = {
-					limit = { has_character = PRC_peng_dehuai }
+					limit = {
+						has_character = PRC_peng_dehuai
+					}
 					PRC_peng_dehuai = {
-						remove_advisor_role = { slot = high_command }
+						remove_advisor_role = {
+							slot = high_command
+						}
 					}
 				}
 				every_country = {
-					limit = { has_character = PRC_rao_shoukun }
+					limit = {
+						has_character = PRC_rao_shoukun
+					}
 					PRC_rao_shoukun = {
 						add_advisor_role = {
 							advisor = {
 								slot = high_command
 								idea_token = PRC_rao_shoukun_high_command
 								ledger = navy
-								allowed = { is_literally_china = yes }
-								traits = { navy_screen_1 }
+								allowed = {
+									is_literally_china = yes
+								}
+								traits = {
+									navy_screen_1
+								}
 								cost = 100
 							}
 						}
 					}
 				}
 				every_country = {
-					limit = { has_character = PRC_su_yu }
+					limit = {
+						has_character = PRC_su_yu
+					}
 					PRC_su_yu = {
-						remove_advisor_role = { slot = theorist }
+						remove_advisor_role = {
+							slot = theorist
+						}
 					}
 				}
 				every_country = {
-					limit = { has_character = PRC_su_zhenhua }
+					limit = {
+						has_character = PRC_su_zhenhua
+					}
 					PRC_su_zhenhua = {
 						add_advisor_role = {
 							advisor = {
 								slot = high_command
 								idea_token = PRC_su_zhenhua_high_command
 								ledger = navy
-								allowed = { is_literally_china = yes }
-								traits = { navy_screen_1 }
+								allowed = {
+									is_literally_china = yes
+								}
+								traits = {
+									navy_screen_1
+								}
 								cost = 100
 							}
 						}
 					}
 				}
 				every_country = {
-					limit = { has_character = PRC_ulanhu }
+					limit = {
+						has_character = PRC_ulanhu
+					}
 					PRC_ulanhu = {
 						add_advisor_role = {
 							advisor = {
 								slot = high_command
 								idea_token = PRC_ulanhu_high_command
 								ledger = army
-								allowed = { is_literally_china = yes }
-								traits = { army_cavalry_1 }
+								allowed = {
+									is_literally_china = yes
+								}
+								traits = {
+									army_cavalry_1
+								}
 								cost = 100
 							}
 						}
 					}
 				}
 				every_country = {
-					limit = { has_character = PRC_xiao_ke }
+					limit = {
+						has_character = PRC_xiao_ke
+					}
 					PRC_xiao_ke = {
 						add_advisor_role = {
 							advisor = {
 								slot = theorist
 								idea_token = PRC_xiao_ke_theorist
 								ledger = army
-								allowed = { is_literally_china = yes }
-								traits = { military_theorist }
+								allowed = {
+									is_literally_china = yes
+								}
+								traits = {
+									military_theorist
+								}
 								cost = 100
 							}
 						}
 					}
 				}
 				every_country = {
-					limit = { has_character = PRC_ye_jianying }
+					limit = {
+						has_character = PRC_ye_jianying
+					}
 					PRC_ye_jianying = {
-						remove_advisor_role = { slot = army_chief }
+						remove_advisor_role = {
+							slot = army_chief
+						}
 					}
 				}
 				every_country = {
-					limit = { has_character = PRC_ye_ting }
+					limit = {
+						has_character = PRC_ye_ting
+					}
 					PRC_ye_ting = {
-						remove_advisor_role = { slot = high_command }
+						remove_advisor_role = {
+							slot = high_command
+						}
 					}
 				}
 				every_country = {
-					limit = { has_character = PRC_zhang_dingcheng }
+					limit = {
+						has_character = PRC_zhang_dingcheng
+					}
 					PRC_zhang_dingcheng = {
-						remove_advisor_role = { slot = high_command }
+						remove_advisor_role = {
+							slot = high_command
+						}
 					}
 				}
 				every_country = {
-					limit = { has_character = PRC_zhang_qinqiu }
+					limit = {
+						has_character = PRC_zhang_qinqiu
+					}
 					PRC_zhang_qinqiu = {
-						remove_advisor_role = { slot = high_command }
+						remove_advisor_role = {
+							slot = high_command
+						}
 					}
 				}
 				every_country = {
-					limit = { has_character = PRC_zhang_yunyi }
+					limit = {
+						has_character = PRC_zhang_yunyi
+					}
 					PRC_zhang_yunyi = {
-						remove_advisor_role = { slot = high_command }
+						remove_advisor_role = {
+							slot = high_command
+						}
 					}
 				}
 				every_country = {
-					limit = { has_character = PRC_zhang_zongxun }
+					limit = {
+						has_character = PRC_zhang_zongxun
+					}
 					PRC_zhang_zongxun = {
-						remove_advisor_role = { slot = high_command }
+						remove_advisor_role = {
+							slot = high_command
+						}
 					}
 				}
 				every_country = {
-					limit = { has_character = PRC_zhu_de }
+					limit = {
+						has_character = PRC_zhu_de
+					}
 					PRC_zhu_de = {
-						remove_advisor_role = { slot = theorist }
+						remove_advisor_role = {
+							slot = theorist
+						}
 					}
 				}
 				every_country = {
-					limit = { has_character = PRC_ziao_jingguang }
+					limit = {
+						has_character = PRC_ziao_jingguang
+					}
 					PRC_ziao_jingguang = {
 						add_advisor_role = {
 							advisor = {
 								slot = high_command
 								idea_token = PRC_ziao_jingguang_high_command
 								ledger = army
-								allowed = { is_literally_china = yes }
-								traits = { army_entrenchment_1 }
+								allowed = {
+									is_literally_china = yes
+								}
+								traits = {
+									army_entrenchment_1
+								}
 								cost = 100
 							}
 						}
 					}
 				}
 				every_country = {
-					limit = { has_character = PRC_zuo_quan }
+					limit = {
+						has_character = PRC_zuo_quan
+					}
 					PRC_zuo_quan = {
-						remove_advisor_role = { slot = army_chief }
+						remove_advisor_role = {
+							slot = army_chief
+						}
 					}
 				}
 				every_country = {
-					limit = { has_character = QHM_ma_lin }
+					limit = {
+						has_character = QHM_ma_lin
+					}
 					QHM_ma_lin = {
-						remove_advisor_role = { slot = high_command }
+						remove_advisor_role = {
+							slot = high_command
+						}
 					}
 				}
 				every_country = {
-					limit = { has_character = SHX_wang_jingguo }
+					limit = {
+						has_character = SHX_wang_jingguo
+					}
 					SHX_wang_jingguo = {
-						remove_advisor_role = { slot = high_command }
+						remove_advisor_role = {
+							slot = high_command
+						}
 					}
 				}
 				every_country = {
-					limit = { has_character = SIC_liu_wenhui }
+					limit = {
+						has_character = SIC_liu_wenhui
+					}
 					SIC_liu_wenhui = {
-						remove_advisor_role = { slot = high_command }
+						remove_advisor_role = {
+							slot = high_command
+						}
 					}
 				}
 				every_country = {
-					limit = { has_character = SIC_liu_xiang }
+					limit = {
+						has_character = SIC_liu_xiang
+					}
 					SIC_liu_xiang = {
-						remove_advisor_role = { slot = high_command }
+						remove_advisor_role = {
+							slot = high_command
+						}
 					}
 				}
 				every_country = {
-					limit = { has_character = SIC_yang_sen }
+					limit = {
+						has_character = SIC_yang_sen
+					}
 					SIC_yang_sen = {
 						add_advisor_role = {
 							advisor = {
 								slot = theorist
 								idea_token = SIC_yang_sen_theorist
 								ledger = army
-								allowed = { is_literally_china = yes }
-								traits = { military_theorist }
+								allowed = {
+									is_literally_china = yes
+								}
+								traits = {
+									military_theorist
+								}
 								cost = 100
 							}
 						}
 					}
 				}
 				every_country = {
-					limit = { has_character = SIK_chiang_yufen }
+					limit = {
+						has_character = SIK_chiang_yufen
+					}
 					SIK_chiang_yufen = {
-						remove_advisor_role = { slot = high_command }
+						remove_advisor_role = {
+							slot = high_command
+						}
 					}
 				}
 				every_country = {
-					limit = { has_character = SIK_ishaq_musonov }
+					limit = {
+						has_character = SIK_ishaq_musonov
+					}
 					SIK_ishaq_musonov = {
-						remove_advisor_role = { slot = high_command }
+						remove_advisor_role = {
+							slot = high_command
+						}
 					}
 				}
 				every_country = {
-					limit = { has_character = SIK_mao_wu }
+					limit = {
+						has_character = SIK_mao_wu
+					}
 					SIK_mao_wu = {
-						remove_advisor_role = { slot = high_command }
+						remove_advisor_role = {
+							slot = high_command
+						}
 					}
 				}
 				every_country = {
-					limit = { has_character = SIK_sheng_shiqi }
+					limit = {
+						has_character = SIK_sheng_shiqi
+					}
 					SIK_sheng_shiqi = {
 						add_advisor_role = {
 							advisor = {
 								slot = theorist
 								idea_token = SIK_sheng_shiqi_theorist
 								ledger = army
-								allowed = { is_literally_china = yes }
-								traits = { military_theorist }
+								allowed = {
+									is_literally_china = yes
+								}
+								traits = {
+									military_theorist
+								}
 								cost = 100
 							}
 						}
 					}
 				}
 				every_country = {
-					limit = { has_character = SND_han_fuju }
+					limit = {
+						has_character = SND_han_fuju
+					}
 					SND_han_fuju = {
-						remove_advisor_role = { slot = high_command }
+						remove_advisor_role = {
+							slot = high_command
+						}
 					}
 				}
 				every_country = {
-					limit = { has_character = XSM_han_yimu }
+					limit = {
+						has_character = XSM_han_yimu
+					}
 					XSM_han_yimu = {
-						remove_advisor_role = { slot = high_command }
+						remove_advisor_role = {
+							slot = high_command
+						}
 					}
 				}
 				every_country = {
-					limit = { has_character = XSM_han_youwen }
+					limit = {
+						has_character = XSM_han_youwen
+					}
 					XSM_han_youwen = {
 						add_advisor_role = {
 							advisor = {
 								slot = high_command
 								idea_token = XSM_han_youwen_high_command
 								ledger = army
-								allowed = { is_literally_china = yes }
-								traits = { army_cavalry_1 }
+								allowed = {
+									is_literally_china = yes
+								}
+								traits = {
+									army_cavalry_1
+								}
 								cost = 100
 							}
 						}
 					}
 				}
 				every_country = {
-					limit = { has_character = XSM_ma_bufang }
+					limit = {
+						has_character = XSM_ma_bufang
+					}
 					XSM_ma_bufang = {
 						add_advisor_role = {
 							advisor = {
 								slot = high_command
 								idea_token = XSM_ma_bufang_high_command
 								ledger = army
-								allowed = { is_literally_china = yes }
+								allowed = {
+									is_literally_china = yes
+								}
 								available = {
 									not_already_hired_except_as = high_command
 								}
-								traits = { army_cavalry_1 }
+								traits = {
+									army_cavalry_1
+								}
 								cost = 100
 							}
 						}
 					}
 				}
 				every_country = {
-					limit = { has_character = XSM_ma_buqing }
+					limit = {
+						has_character = XSM_ma_buqing
+					}
 					XSM_ma_buqing = {
-						remove_advisor_role = { slot = high_command }
+						remove_advisor_role = {
+							slot = high_command
+						}
 					}
 				}
 				every_country = {
-					limit = { has_character = XSM_ma_hongbin }
+					limit = {
+						has_character = XSM_ma_hongbin
+					}
 					XSM_ma_hongbin = {
-						remove_advisor_role = { slot = high_command }
+						remove_advisor_role = {
+							slot = high_command
+						}
 					}
 				}
 				every_country = {
-					limit = { has_character = XSM_ma_hongkui }
+					limit = {
+						has_character = XSM_ma_hongkui
+					}
 					XSM_ma_hongkui = {
-						remove_advisor_role = { slot = army_chief }
+						remove_advisor_role = {
+							slot = army_chief
+						}
 					}
 				}
 				every_country = {
-					limit = { has_character = YUN_hu_ruoyu }
+					limit = {
+						has_character = YUN_hu_ruoyu
+					}
 					YUN_hu_ruoyu = {
-						remove_advisor_role = { slot = high_command }
+						remove_advisor_role = {
+							slot = high_command
+						}
 					}
 				}
 				every_country = {
-					limit = { has_character = YUN_hu_wei }
+					limit = {
+						has_character = YUN_hu_wei
+					}
 					YUN_hu_wei = {
-						remove_advisor_role = { slot = high_command }
+						remove_advisor_role = {
+							slot = high_command
+						}
 					}
 				}
 				every_country = {
-					limit = { has_character = YUN_lu_han }
+					limit = {
+						has_character = YUN_lu_han
+					}
 					YUN_lu_han = {
 						add_advisor_role = {
 							advisor = {
 								slot = theorist
 								idea_token = YUN_lu_han_theorist
 								ledger = army
-								allowed = { is_literally_china = yes }
-								traits = { military_theorist }
+								allowed = {
+									is_literally_china = yes
+								}
+								traits = {
+									military_theorist
+								}
 								cost = 100
 							}
 						}

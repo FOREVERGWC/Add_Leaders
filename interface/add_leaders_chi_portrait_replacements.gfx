@@ -1,33 +1,26 @@
-spriteTypes =
-{
-	spriteType =
-	{
+spriteTypes = {
+	spriteType = {
 		name = "GFX_portrait_Huang_QiXiang"
 		texturefile = "gfx/leaders/CHI/portrait_CHI_Huang_QiXiang.dds"
 	}
-	spriteType =
-	{
+	spriteType = {
 		name = "GFX_portrait_Huang_QiXiang_small"
 		texturefile = "gfx/interface/ideas/characters/CHI/idea_generic_Huang_QiXiang.dds"
 	}
-	spriteType =
-	{
+	spriteType = {
 		name = "GFX_portrait_Jiang_BaiLi"
 		texturefile = "gfx/leaders/CHI/portrait_CHI_Jiang_BaiLi.dds"
 	}
-	spriteType =
-	{
+	spriteType = {
 		name = "GFX_portrait_Jiang_BaiLi_small"
 		texturefile = "gfx/interface/ideas/characters/CHI/idea_generic_Jiang_BaiLi.dds"
 	}
-	spriteType =
-	{
+	spriteType = {
 		name = "GFX_portrait_Xu_TingYao_small"
 		texturefile = "gfx/interface/ideas/characters/CHI/idea_generic_Xu_TingYao.dds"
 	}
 	# 原版科学家蓝底图使用独立资源，避免其他模组覆盖同名上游头像。
-	spriteType =
-	{
+	spriteType = {
 		name = "GFX_portrait_ADDL_Xu_TingYao_scientist"
 		texturefile = "gfx/leaders/CHI/portrait_CHI_Xu_TingYao_scientist.dds"
 	}

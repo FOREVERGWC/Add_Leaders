@@ -13,7 +13,9 @@ There is no build pipeline or automated test runner in this repo. Use lightweigh
 Validation is manual: launch HOI4 with this mod enabled, load the affected country/content path, and review `Documents\Paradox Interactive\Hearts of Iron IV\logs\error.log` for missing sprites, bad localisation keys, or script errors.
 
 ## Coding Style & Naming Conventions
-Match the existing Clausewitz style: tabs for indentation, braces on their own lines, and one logical block per character or sprite entry. Keep filenames and IDs consistent across folders, for example `CHI_plus.txt`, `portrait_CHI_Wang_YaoWu.dds`, `idea_generic_Wang_YaoWu.dds`, and `GFX_portrait_Wang_YaoWu`. Localisation files must stay UTF-8 with BOM and begin with the language header such as `l_english:`.
+使用 CWTools 格式化 HOI4 的 `.txt` 和 `.gfx` 脚本。使用 Tab 缩进，左花括号与等号同行，右花括号独立成行，每个人物或精灵条目各用一个逻辑块。
+
+Keep filenames and IDs consistent across folders, for example `CHI_plus.txt`, `portrait_CHI_Wang_YaoWu.dds`, `idea_generic_Wang_YaoWu.dds`, and `GFX_portrait_Wang_YaoWu`. Localisation files must stay UTF-8 with BOM and begin with the language header such as `l_english:`.
 
 ## Testing Guidelines
 There is no coverage target. For every new leader or adviser, verify the full content chain: character definition, sprite declaration, portrait file, and localisation key. For decision, history, or `on_actions` changes, test the exact trigger path from a fresh game load.

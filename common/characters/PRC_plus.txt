@@ -20,8 +20,6 @@ characters = {
 			logistics_skill = 2
 			legacy_id = -1
 		}
-	
-
 		advisor = {
 			slot = high_command
 			idea_token = PRC_Xu_HaiDong_plus_high_command
@@ -37,7 +35,7 @@ characters = {
 				factor = 1
 			}
 		}
-}
+	}
 	PRC_Huang_KeCheng_plus = {
 		name = PRC_Huang_KeCheng_plus
 		portraits = {
@@ -59,9 +57,6 @@ characters = {
 			logistics_skill = 2
 			legacy_id = -1
 		}
-	
-
-
 		advisor = {
 			slot = army_chief
 			idea_token = PRC_Huang_KeCheng_plus_army_chief
@@ -80,8 +75,7 @@ characters = {
 				factor = 1
 			}
 		}
-
-}
+	}
 	PRC_Tan_Zheng_plus = {
 		name = PRC_Tan_Zheng_plus
 		portraits = {
@@ -102,9 +96,6 @@ characters = {
 			logistics_skill = 2
 			legacy_id = -1
 		}
-	
-
-
 		advisor = {
 			slot = army_chief
 			idea_token = PRC_Tan_Zheng_plus_army_chief
@@ -140,7 +131,7 @@ characters = {
 				factor = 1
 			}
 		}
-}
+	}
 	PRC_Wang_ShuSheng_plus = {
 		name = PRC_Wang_ShuSheng_plus
 		portraits = {
@@ -161,12 +152,6 @@ characters = {
 			logistics_skill = 2
 			legacy_id = -1
 		}
-	
-
-
-
-	
-	
 	}
 	PRC_Xu_GuangDa_plus = {
 		name = PRC_Xu_GuangDa_plus
@@ -188,9 +173,6 @@ characters = {
 			logistics_skill = 2
 			legacy_id = -1
 		}
-
-	
-
 		advisor = {
 			slot = high_command
 			idea_token = PRC_Xu_GuangDa_plus_high_command
@@ -206,7 +188,7 @@ characters = {
 				factor = 1
 			}
 		}
-}
+	}
 	PRC_Zhou_XiHan = {
 		name = PRC_Zhou_XiHan
 		portraits = {
@@ -230,10 +212,7 @@ characters = {
 				has_country_flag = PRC_form_PLAN
 			}
 		}
-	
-
-
-}
+	}
 	PRC_Zeng_KeLin = {
 		name = PRC_Zeng_KeLin
 		portraits = {
@@ -242,7 +221,6 @@ characters = {
 				small = GFX_portrait_Zeng_KeLin_small
 			}
 		}
-
 		navy_leader = {
 			traits = {
 				aviation_enthusiast
@@ -257,9 +235,6 @@ characters = {
 				has_country_flag = PRC_form_PLAN
 			}
 		}
-	
-
-
 		advisor = {
 			slot = high_command
 			idea_token = PRC_Zeng_KeLin_high_command
@@ -278,8 +253,7 @@ characters = {
 				factor = 1
 			}
 		}
-
-}
+	}
 	PRC_Huang_ZhongCheng = {
 		name = PRC_Huang_ZhongCheng
 		portraits = {
@@ -302,10 +276,7 @@ characters = {
 				has_country_flag = PRC_form_PLAN
 			}
 		}
-	
-
-
-}
+	}
 	PRC_Ma_ZhongQuan = {
 		name = PRC_Ma_ZhongQuan
 		portraits = {
@@ -329,8 +300,6 @@ characters = {
 				has_country_flag = PRC_form_PLAN
 			}
 		}
-	
-
 		advisor = {
 			slot = high_command
 			idea_token = PRC_Ma_ZhongQuan_high_command
@@ -346,7 +315,7 @@ characters = {
 				factor = 1
 			}
 		}
-}
+	}
 	PRC_Liu_HuaQing = {
 		name = PRC_Liu_HuaQing
 		portraits = {
@@ -371,10 +340,6 @@ characters = {
 				has_country_flag = PRC_form_PLAN
 			}
 		}
-
-	
-
-
 		advisor = {
 			slot = theorist
 			idea_token = PRC_Liu_HuaQing_theorist
@@ -393,8 +358,7 @@ characters = {
 				factor = 1
 			}
 		}
-
-}
+	}
 	PRC_Liu_ChangYi = {
 		name = PRC_Liu_ChangYi
 		portraits = {
@@ -418,8 +382,5 @@ characters = {
 				has_country_flag = PRC_form_PLAN
 			}
 		}
-	
-
-
-}
+	}
 }

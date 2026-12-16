@@ -80,24 +80,7 @@ characters = {
 				factor = 1
 			}
 		}
-		advisor = {
-			slot = theorist
-			idea_token = PRC_Huang_KeCheng_plus_theorist
-			ledger = army
-			allowed = {
-				original_tag = PRC
-			}
-			available = {
-				not_already_hired_except_as = theorist
-			}
-			traits = {
-				military_theorist
-			}
-			cost = 100
-			ai_will_do = {
-				factor = 1
-			}
-		}
+
 }
 	PRC_Tan_Zheng_plus = {
 		name = PRC_Tan_Zheng_plus
@@ -249,21 +232,7 @@ characters = {
 		}
 	
 
-		advisor = {
-			slot = theorist
-			idea_token = PRC_Zhou_XiHan_theorist
-			ledger = army
-			allowed = {
-				original_tag = PRC
-			}
-			traits = {
-				military_theorist
-			}
-			cost = 100
-			ai_will_do = {
-				factor = 1
-			}
-		}
+
 }
 	PRC_Zeng_KeLin = {
 		name = PRC_Zeng_KeLin
@@ -309,24 +278,7 @@ characters = {
 				factor = 1
 			}
 		}
-		advisor = {
-			slot = navy_chief
-			idea_token = PRC_Zeng_KeLin_navy_chief
-			ledger = navy
-			allowed = {
-				original_tag = PRC
-			}
-			available = {
-				not_already_hired_except_as = navy_chief
-			}
-			traits = {
-				navy_chief_decisive_battle_1
-			}
-			cost = 100
-			ai_will_do = {
-				factor = 1
-			}
-		}
+
 }
 	PRC_Huang_ZhongCheng = {
 		name = PRC_Huang_ZhongCheng
@@ -352,21 +304,7 @@ characters = {
 		}
 	
 
-		advisor = {
-			slot = high_command
-			idea_token = PRC_Huang_ZhongCheng_high_command
-			ledger = navy
-			allowed = {
-				original_tag = PRC
-			}
-			traits = {
-				navy_screen_1
-			}
-			cost = 100
-			ai_will_do = {
-				factor = 1
-			}
-		}
+
 }
 	PRC_Ma_ZhongQuan = {
 		name = PRC_Ma_ZhongQuan
@@ -455,24 +393,7 @@ characters = {
 				factor = 1
 			}
 		}
-		advisor = {
-			slot = navy_chief
-			idea_token = PRC_Liu_HuaQing_navy_chief
-			ledger = navy
-			allowed = {
-				original_tag = PRC
-			}
-			available = {
-				not_already_hired_except_as = navy_chief
-			}
-			traits = {
-				navy_chief_decisive_battle_1
-			}
-			cost = 100
-			ai_will_do = {
-				factor = 1
-			}
-		}
+
 }
 	PRC_Liu_ChangYi = {
 		name = PRC_Liu_ChangYi
@@ -499,20 +420,6 @@ characters = {
 		}
 	
 
-		advisor = {
-			slot = high_command
-			idea_token = PRC_Liu_ChangYi_high_command
-			ledger = navy
-			allowed = {
-				original_tag = PRC
-			}
-			traits = {
-				navy_screen_1
-			}
-			cost = 100
-			ai_will_do = {
-				factor = 1
-			}
-		}
+
 }
 }

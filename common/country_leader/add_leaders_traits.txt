@@ -1,5 +1,5 @@
 leader_traits = {
-	# 耿耀张：装甲装备生产，坦克型号科研，机动作战精通
+	# 耿耀张：装甲装备生产、坦克型号科研、机动作战精通及陆军学说花费减免
 	CHI_armor_pioneer = {
 		sprite = 14
 		random = no
@@ -15,6 +15,7 @@ leader_traits = {
 			cat_heavy_armor = 0.08
 		}
 		new_mobile_warfare_mastery_gain_factor = 0.10
+		land_doctrine_cost_factor = -0.10
 		ai_will_do = {
 			factor = 1
 		}

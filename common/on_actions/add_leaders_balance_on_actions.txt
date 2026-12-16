@@ -35,21 +35,6 @@ on_actions = {
 					}
 				}
 				every_country = {
-					limit = { has_character = CHI_chan_chak }
-					CHI_chan_chak = {
-						add_advisor_role = {
-							advisor = {
-								slot = high_command
-								idea_token = CHI_chan_chak_high_command
-								ledger = navy
-								allowed = { is_literally_china = yes }
-								traits = { navy_screen_1 }
-								cost = 100
-							}
-						}
-					}
-				}
-				every_country = {
 					limit = { has_character = CHI_chen_cheng }
 					CHI_chen_cheng = {
 						remove_advisor_role = { slot = army_chief }
@@ -59,21 +44,6 @@ on_actions = {
 					limit = { has_character = CHI_chen_mingshu }
 					CHI_chen_mingshu = {
 						remove_advisor_role = { slot = high_command }
-					}
-				}
-				every_country = {
-					limit = { has_character = CHI_chen_shaokuan }
-					CHI_chen_shaokuan = {
-						add_advisor_role = {
-							advisor = {
-								slot = high_command
-								idea_token = CHI_chen_shaokuan_high_command
-								ledger = navy
-								allowed = { is_literally_china = yes }
-								traits = { navy_screen_1 }
-								cost = 100
-							}
-						}
 					}
 				}
 				every_country = {
@@ -97,19 +67,6 @@ on_actions = {
 				every_country = {
 					limit = { has_character = CHI_he_yingqin }
 					CHI_he_yingqin = {
-						add_advisor_role = {
-							advisor = {
-								slot = high_command
-								idea_token = CHI_he_yingqin_high_command
-								ledger = army
-								allowed = { is_literally_china = yes }
-								available = {
-									not_already_hired_except_as = high_command
-								}
-								traits = { army_logistics_1 }
-								cost = 100
-							}
-						}
 						add_advisor_role = {
 							advisor = {
 								slot = political_advisor
@@ -153,21 +110,6 @@ on_actions = {
 					}
 				}
 				every_country = {
-					limit = { has_character = CHI_jiang_dingwen_admiral }
-					CHI_jiang_dingwen_admiral = {
-						add_advisor_role = {
-							advisor = {
-								slot = high_command
-								idea_token = CHI_jiang_dingwen_admiral_high_command
-								ledger = navy
-								allowed = { is_literally_china = yes }
-								traits = { navy_screen_1 }
-								cost = 100
-							}
-						}
-					}
-				}
-				every_country = {
 					limit = { has_character = CHI_jiang_guangnai }
 					CHI_jiang_guangnai = {
 						remove_advisor_role = { slot = high_command }
@@ -189,36 +131,6 @@ on_actions = {
 					limit = { has_character = CHI_sun_tongxuan }
 					CHI_sun_tongxuan = {
 						remove_advisor_role = { slot = high_command }
-					}
-				}
-				every_country = {
-					limit = { has_character = CHI_tai_anlan }
-					CHI_tai_anlan = {
-						add_advisor_role = {
-							advisor = {
-								slot = high_command
-								idea_token = CHI_tai_anlan_high_command
-								ledger = army
-								allowed = { is_literally_china = yes }
-								traits = { army_armored_1 }
-								cost = 100
-							}
-						}
-					}
-				}
-				every_country = {
-					limit = { has_character = CHI_tu_yuming }
-					CHI_tu_yuming = {
-						add_advisor_role = {
-							advisor = {
-								slot = high_command
-								idea_token = CHI_tu_yuming_high_command
-								ledger = army
-								allowed = { is_literally_china = yes }
-								traits = { army_armored_1 }
-								cost = 100
-							}
-						}
 					}
 				}
 				every_country = {
@@ -283,16 +195,7 @@ on_actions = {
 					limit = { has_character = CHI_zhang_xueliang }
 					CHI_zhang_xueliang = {
 						remove_advisor_role = { slot = high_command }
-						add_advisor_role = {
-							advisor = {
-								slot = army_chief
-								idea_token = CHI_zhang_xueliang_army_chief
-								ledger = army
-								allowed = { is_literally_china = yes }
-								traits = { army_chief_offensive_1 }
-								cost = 100
-							}
-						}
+
 					}
 				}
 				every_country = {

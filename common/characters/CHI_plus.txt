@@ -60,24 +60,7 @@ characters = {
 	
 
 
-		advisor = {
-			slot = theorist
-			idea_token = CHI_Zhang_KeXia_theorist
-			ledger = army
-			allowed = {
-				original_tag = HBC
-			}
-			available = {
-				not_already_hired_except_as = theorist
-			}
-			traits = {
-				military_theorist
-			}
-			cost = 100
-			ai_will_do = {
-				factor = 1
-			}
-		}
+
 		advisor = {
 			slot = high_command
 			idea_token = CHI_Zhang_KeXia_high_command
@@ -427,21 +410,6 @@ characters = {
 		}
 	
 
-		advisor = {
-			slot = high_command
-			idea_token = CHI_Deng_ZhaoXiang_high_command
-			ledger = navy
-			allowed = {
-				original_tag = CHI
-			}
-			traits = {
-				navy_screen_1
-			}
-			cost = 100
-			ai_will_do = {
-				factor = 1
-			}
-		}
 }
 	CHI_Sa_ZhenBing = {
 		name = CHI_Sa_ZhenBing
@@ -467,24 +435,6 @@ characters = {
 	
 
 
-		advisor = {
-			slot = navy_chief
-			idea_token = CHI_Sa_ZhenBing_navy_chief
-			ledger = navy
-			allowed = {
-				original_tag = CHI
-			}
-			available = {
-				not_already_hired_except_as = navy_chief
-			}
-			traits = {
-				navy_chief_decisive_battle_1
-			}
-			cost = 100
-			ai_will_do = {
-				factor = 1
-			}
-		}
 		advisor = {
 			slot = high_command
 			idea_token = CHI_Sa_ZhenBing_high_command
@@ -525,21 +475,6 @@ characters = {
 		}
 	
 
-		advisor = {
-			slot = high_command
-			idea_token = CHI_Chen_JiLiang_high_command
-			ledger = navy
-			allowed = {
-				original_tag = CHI
-			}
-			traits = {
-				navy_capital_ship_1
-			}
-			cost = 100
-			ai_will_do = {
-				factor = 1
-			}
-		}
 }
 	CHI_Ma_Lu = {
 		name = CHI_Ma_Lu
@@ -1005,21 +940,6 @@ characters = {
 
 
 	
-		advisor = {
-			slot = army_chief
-			idea_token = CHI_Sun_LianZhong_army_chief
-			ledger = army
-			allowed = {
-				original_tag = CHI
-			}
-			traits = {
-				army_chief_defensive_1
-			}
-			cost = 100
-			ai_will_do = {
-				factor = 1
-			}
-		}
 
 	}
 	CHI_Shang_Zhen = {
@@ -1099,33 +1019,7 @@ characters = {
 		}
 
 	}
-	CHI_Hao_MengLing = {
-		# TODO 1937.10.16殉国，39剧本移除
-		name = CHI_Hao_MengLing
-		portraits = {
-			army = {
-				large = GFX_portrait_Hao_MengLing
-				small = GFX_portrait_Hao_MengLing_small
-			}
-		}
-		corps_commander = {
-			traits = {
-				career_officer
-			}
-			skill = 2
-			attack_skill = 2
-			defense_skill = 2
-			planning_skill = 2
-			logistics_skill = 2
-			legacy_id = -1
-		}
-	
 
-
-
-	
-	
-	}
 	CHI_Song_XiLian = {
 		name = CHI_Song_XiLian
 		portraits = {
@@ -1210,21 +1104,6 @@ characters = {
 
 
 	
-		advisor = {
-			slot = army_chief
-			idea_token = CHI_Sun_WeiRu_army_chief
-			ledger = army
-			allowed = {
-				original_tag = CHI
-			}
-			traits = {
-				army_chief_defensive_1
-			}
-			cost = 100
-			ai_will_do = {
-				factor = 1
-			}
-		}
 
 	}
 	CHI_Li_MoAn = {
@@ -1302,21 +1181,6 @@ characters = {
 		}
 	
 
-		advisor = {
-			slot = army_chief
-			idea_token = CHI_He_ChengJun_army_chief
-			ledger = army
-			allowed = {
-				original_tag = CHI
-			}
-			traits = {
-				army_chief_organizational_2
-			}
-			cost = 100
-			ai_will_do = {
-				factor = 1
-			}
-		}
 }
 	CHI_He_ZhuGuo = {
 		name = CHI_He_ZhuGuo
@@ -1691,21 +1555,6 @@ characters = {
 		}
 	
 
-		advisor = {
-			slot = high_command
-			idea_token = CHI_Yu_ChengWan_high_command
-			ledger = army
-			allowed = {
-				original_tag = CHI
-			}
-			traits = {
-				army_entrenchment_2
-			}
-			cost = 100
-			ai_will_do = {
-				factor = 1
-			}
-		}
 }
 	CHI_Tang_EnBo = {
 		name = CHI_Tang_EnBo
@@ -1964,16 +1813,12 @@ characters = {
 			idea_token = CHI_Geng_YaoZhang_theorist
 			ledger = army
 			allowed = {
-				OR = {
-					original_tag = SIC
-					original_tag = CHI
-				}
+				original_tag = CHI
 			}
 			available = {
 				not_already_hired_except_as = theorist
 			}
 			traits = {
-				military_theorist
 				CHI_armor_pioneer
 			}
 			cost = 100
@@ -1981,27 +1826,7 @@ characters = {
 				factor = 1
 			}
 		}
-		advisor = {
-			slot = high_command
-			idea_token = CHI_Geng_YaoZhang_high_command
-			ledger = army
-			allowed = {
-				OR = {
-					original_tag = SIC
-					original_tag = CHI
-				}
-			}
-			available = {
-				not_already_hired_except_as = high_command
-			}
-			traits = {
-				army_logistics_1
-			}
-			cost = 100
-			ai_will_do = {
-				factor = 1
-			}
-		}
+
 	}
 	CHI_Li_XianZhou = {
 		name = CHI_Li_XianZhou

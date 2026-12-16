@@ -1,0 +1,659 @@
+# 军阀内阁补充：保留上游人物身份及任用条件，只定向更新头像和政治顾问特质。
+1936.1.1 =
+{
+	SIC =
+	{
+		# 邓汉祥
+		if =
+		{
+			limit =
+			{
+				NOT =
+				{
+					has_character = ADDL_SIC_Deng_HanXiang
+				}
+			}
+			recruit_character = ADDL_SIC_Deng_HanXiang
+		}
+		# 甘绩镛
+		if =
+		{
+			limit =
+			{
+				NOT =
+				{
+					has_character = ADDL_SIC_Gan_JiYong
+				}
+			}
+			recruit_character = ADDL_SIC_Gan_JiYong
+		}
+		# 郭昌明：独立招募内阁顾问，不覆盖编制中的师级军官姓名。
+		if =
+		{
+			limit =
+			{
+				NOT =
+				{
+					has_character = ADDL_SIC_Guo_ChangMing
+				}
+			}
+			recruit_character = ADDL_SIC_Guo_ChangMing
+		}
+		# 刘航琛
+		if =
+		{
+			limit =
+			{
+				NOT =
+				{
+					has_character = ADDL_SIC_Liu_HangChen
+				}
+			}
+			recruit_character = ADDL_SIC_Liu_HangChen
+		}
+		# 卢作孚
+		if =
+		{
+			limit =
+			{
+				add_leaders_using_r56 = yes
+			}
+			if =
+			{
+				limit =
+				{
+					has_character = SIC_lu_zuofu
+				}
+				SIC_lu_zuofu =
+				{
+					set_portraits =
+					{
+						army =
+						{
+							small = GFX_portrait_ADDL_SIC_Lu_ZuoFu_small
+						}
+					}
+					remove_trait =
+					{
+						trait = captain_of_industry
+						slot = political_advisor
+					}
+					add_trait =
+					{
+						trait = ADDL_shipping_pioneer
+						slot = political_advisor
+					}
+				}
+			}
+			else =
+			{
+				recruit_character = ADDL_SIC_Lu_ZuoFu
+			}
+		}
+		else =
+		{
+			recruit_character = ADDL_SIC_Lu_ZuoFu
+		}
+	}
+	YUN =
+	{
+		# 龚自知
+		if =
+		{
+			limit =
+			{
+				NOT =
+				{
+					has_character = ADDL_YUN_Gong_ZiZhi
+				}
+			}
+			recruit_character = ADDL_YUN_Gong_ZiZhi
+		}
+		# 陆崇仁
+		if =
+		{
+			limit =
+			{
+				add_leaders_using_r56 = yes
+			}
+			if =
+			{
+				limit =
+				{
+					has_character = YUN_lu_chongren
+				}
+				YUN_lu_chongren =
+				{
+					set_portraits =
+					{
+						army =
+						{
+							small = GFX_portrait_ADDL_YUN_Lu_ChongRen_small
+						}
+					}
+				}
+			}
+			else =
+			{
+				recruit_character = ADDL_YUN_Lu_ChongRen
+			}
+		}
+		else =
+		{
+			recruit_character = ADDL_YUN_Lu_ChongRen
+		}
+		# 缪云台即缪嘉铭：复用56之路人物，保留领袖身份、费用与任用条件。
+		# 仅移除政治顾问槽位的银行家特质，保留工业领袖及原有领袖特质。
+		if =
+		{
+			limit =
+			{
+				add_leaders_using_r56 = yes
+			}
+			if =
+			{
+				limit =
+				{
+					has_character = YUN_miao_jiaming
+				}
+				YUN_miao_jiaming =
+				{
+					set_portraits =
+					{
+						army =
+						{
+							small = GFX_portrait_ADDL_YUN_Miao_YunTai_small
+						}
+					}
+					remove_trait =
+					{
+						trait = the_banker
+						slot = political_advisor
+					}
+				}
+			}
+			else =
+			{
+				recruit_character = ADDL_YUN_Miao_YunTai
+			}
+		}
+		else =
+		{
+			recruit_character = ADDL_YUN_Miao_YunTai
+		}
+		# 张邦翰
+		if =
+		{
+			limit =
+			{
+				add_leaders_using_r56 = yes
+			}
+			if =
+			{
+				limit =
+				{
+					has_character = YUN_zhang_banghan
+				}
+				YUN_zhang_banghan =
+				{
+					set_portraits =
+					{
+						army =
+						{
+							small = GFX_portrait_ADDL_YUN_Zhang_BangHan_small
+						}
+					}
+					remove_trait =
+					{
+						trait = linchpin_of_infrastructure_leader
+						slot = political_advisor
+					}
+					add_trait =
+					{
+						trait = war_industrialist
+						slot = political_advisor
+					}
+				}
+			}
+			else =
+			{
+				recruit_character = ADDL_YUN_Zhang_BangHan
+			}
+		}
+		else =
+		{
+			recruit_character = ADDL_YUN_Zhang_BangHan
+		}
+	}
+	XIC =
+	{
+		# 高崇民
+		if =
+		{
+			limit =
+			{
+				NOT =
+				{
+					has_character = ADDL_XIC_Gao_ChongMin
+				}
+			}
+			recruit_character = ADDL_XIC_Gao_ChongMin
+		}
+		# 黎天才
+		if =
+		{
+			limit =
+			{
+				NOT =
+				{
+					has_character = ADDL_XIC_Li_TianCai
+				}
+			}
+			recruit_character = ADDL_XIC_Li_TianCai
+		}
+		# 刘鼎
+		if =
+		{
+			limit =
+			{
+				NOT =
+				{
+					has_character = ADDL_XIC_Liu_Ding
+				}
+			}
+			recruit_character = ADDL_XIC_Liu_Ding
+		}
+		# 王树翰
+		if =
+		{
+			limit =
+			{
+				NOT =
+				{
+					has_character = ADDL_XIC_Wang_ShuHan
+				}
+			}
+			recruit_character = ADDL_XIC_Wang_ShuHan
+		}
+	}
+	GXC =
+	{
+		# 黄旭初
+		if =
+		{
+			limit =
+			{
+				NOT =
+				{
+					has_character = ADDL_GXC_Huang_XuChu
+				}
+			}
+			recruit_character = ADDL_GXC_Huang_XuChu
+		}
+		# 李济深
+		if =
+		{
+			limit =
+			{
+				has_character = GXC_li_jishen
+			}
+			GXC_li_jishen =
+			{
+				set_portraits =
+				{
+					army =
+					{
+						small = GFX_portrait_ADDL_GXC_Li_JiShen_small
+					}
+				}
+			}
+		}
+		# 刘仲容
+		if =
+		{
+			limit =
+			{
+				NOT =
+				{
+					has_character = ADDL_GXC_Liu_ZhongRong
+				}
+			}
+			recruit_character = ADDL_GXC_Liu_ZhongRong
+		}
+		# 潘宜之
+		if =
+		{
+			limit =
+			{
+				NOT =
+				{
+					has_character = ADDL_GXC_Pan_YiZhi
+				}
+			}
+			recruit_character = ADDL_GXC_Pan_YiZhi
+		}
+	}
+	SHX =
+	{
+		# 贾景德
+		if =
+		{
+			limit =
+			{
+				NOT =
+				{
+					has_character = ADDL_SHX_Jia_JingDe
+				}
+			}
+			recruit_character = ADDL_SHX_Jia_JingDe
+		}
+		# 苏体仁
+		if =
+		{
+			limit =
+			{
+				NOT =
+				{
+					has_character = ADDL_SHX_Su_TiRen
+				}
+			}
+			recruit_character = ADDL_SHX_Su_TiRen
+		}
+		# 赵戴文
+		if =
+		{
+			limit =
+			{
+				add_leaders_using_r56 = yes
+			}
+			if =
+			{
+				limit =
+				{
+					has_character = SHX_zhao_daiwen
+				}
+				SHX_zhao_daiwen =
+				{
+					set_portraits =
+					{
+						army =
+						{
+							small = GFX_portrait_ADDL_SHX_Zhao_DaiWen_small
+						}
+					}
+					remove_trait =
+					{
+						trait = mediator
+						slot = political_advisor
+					}
+					add_trait =
+					{
+						trait = popular_figurehead
+						slot = political_advisor
+					}
+				}
+			}
+			else =
+			{
+				recruit_character = ADDL_SHX_Zhao_DaiWen
+			}
+		}
+		else =
+		{
+			recruit_character = ADDL_SHX_Zhao_DaiWen
+		}
+	}
+	SND =
+	{
+		# 韩多峰
+		if =
+		{
+			limit =
+			{
+				NOT =
+				{
+					has_character = ADDL_SND_Han_DuoFeng
+				}
+			}
+			recruit_character = ADDL_SND_Han_DuoFeng
+		}
+		# 何思源
+		if =
+		{
+			limit =
+			{
+				NOT =
+				{
+					has_character = ADDL_SND_He_SiYuan
+				}
+			}
+			recruit_character = ADDL_SND_He_SiYuan
+		}
+		# 李樹春
+		if =
+		{
+			limit =
+			{
+				NOT =
+				{
+					has_character = ADDL_SND_Li_ShuChun
+				}
+			}
+			recruit_character = ADDL_SND_Li_ShuChun
+		}
+		# 余心清
+		if =
+		{
+			limit =
+			{
+				NOT =
+				{
+					has_character = ADDL_SND_Yu_XinQing
+				}
+			}
+			recruit_character = ADDL_SND_Yu_XinQing
+		}
+	}
+	NXM =
+	{
+		# 李翰园
+		if =
+		{
+			limit =
+			{
+				NOT =
+				{
+					has_character = ADDL_NXM_Li_HanYuan
+				}
+			}
+			recruit_character = ADDL_NXM_Li_HanYuan
+		}
+	}
+	XSM =
+	{
+		# 黎丹
+		if =
+		{
+			limit =
+			{
+				NOT =
+				{
+					has_character = ADDL_XSM_Li_Dan
+				}
+			}
+			recruit_character = ADDL_XSM_Li_Dan
+		}
+		# 谭克敏
+		if =
+		{
+			limit =
+			{
+				NOT =
+				{
+					has_character = ADDL_XSM_Tan_KeMin
+				}
+			}
+			recruit_character = ADDL_XSM_Tan_KeMin
+		}
+	}
+	HBC =
+	{
+		# 陈觉生
+		if =
+		{
+			limit =
+			{
+				NOT =
+				{
+					has_character = ADDL_HBC_Chen_JueSheng
+				}
+			}
+			recruit_character = ADDL_HBC_Chen_JueSheng
+		}
+		# 戈定远
+		if =
+		{
+			limit =
+			{
+				NOT =
+				{
+					has_character = ADDL_HBC_Ge_DingYuan
+				}
+			}
+			recruit_character = ADDL_HBC_Ge_DingYuan
+		}
+		# 秦德纯
+		if =
+		{
+			limit =
+			{
+				add_leaders_using_r56 = yes
+			}
+			if =
+			{
+				limit =
+				{
+					has_character = HBC_qin_dechun
+				}
+				HBC_qin_dechun =
+				{
+					set_portraits =
+					{
+						army =
+						{
+							small = GFX_portrait_ADDL_HBC_Qin_DeChun_small
+						}
+					}
+					remove_trait =
+					{
+						trait = former_mayor
+						slot = political_advisor
+					}
+					add_trait =
+					{
+						trait = silent_workhorse
+						slot = political_advisor
+					}
+				}
+			}
+			else =
+			{
+				recruit_character = ADDL_HBC_Qin_DeChun
+			}
+		}
+		else =
+		{
+			recruit_character = ADDL_HBC_Qin_DeChun
+		}
+		# 萧振瀛
+		if =
+		{
+			limit =
+			{
+				NOT =
+				{
+					has_character = ADDL_HBC_Xiao_ZhenYing
+				}
+			}
+			recruit_character = ADDL_HBC_Xiao_ZhenYing
+		}
+	}
+	SIK =
+	{
+		# 包尔汗
+		if =
+		{
+			limit =
+			{
+				NOT =
+				{
+					has_character = ADDL_SIK_Bao_ErHan
+				}
+			}
+			recruit_character = ADDL_SIK_Bao_ErHan
+		}
+		# 李溶
+		if =
+		{
+			limit =
+			{
+				NOT =
+				{
+					has_character = ADDL_SIK_Li_Rong
+				}
+			}
+			recruit_character = ADDL_SIK_Li_Rong
+		}
+		# 师世昌
+		if =
+		{
+			limit =
+			{
+				NOT =
+				{
+					has_character = ADDL_SIK_Shi_ShiChang
+				}
+			}
+			recruit_character = ADDL_SIK_Shi_ShiChang
+		}
+	}
+	GDC =
+	{
+		# 李扬敬
+		if =
+		{
+			limit =
+			{
+				NOT =
+				{
+					has_character = ADDL_GDC_Li_YangJing
+				}
+			}
+			recruit_character = ADDL_GDC_Li_YangJing
+		}
+		# 林翼中
+		if =
+		{
+			limit =
+			{
+				NOT =
+				{
+					has_character = ADDL_GDC_Lin_YiZhong
+				}
+			}
+			recruit_character = ADDL_GDC_Lin_YiZhong
+		}
+		# 区芳浦
+		if =
+		{
+			limit =
+			{
+				NOT =
+				{
+					has_character = ADDL_GDC_Ou_FangPu
+				}
+			}
+			recruit_character = ADDL_GDC_Ou_FangPu
+		}
+	}
+}

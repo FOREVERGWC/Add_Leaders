@@ -1,0 +1,44 @@
+# 刘斌在56之路复用既有人物，此处仅作原版及上游角色缺失时的备用。
+# 卢忠良按宁夏是否独立决定招募国家，不同时招募到两国。
+characters = {
+	ADDL_SIK_Liu_Bin = {
+		name = ADDL_SIK_Liu_Bin
+		portraits = {
+			army = {
+				large = GFX_portrait_Liu_Bin
+				small = GFX_portrait_Liu_Bin_small
+			}
+		}
+		corps_commander = {
+			traits = {
+				trait_mountaineer
+			}
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+			legacy_id = -1
+		}
+	}
+	ADDL_XSM_Lu_ZhongLiang = {
+		name = ADDL_XSM_Lu_ZhongLiang
+		portraits = {
+			army = {
+				large = GFX_portrait_Lu_ZhongLiang
+				small = GFX_portrait_Lu_ZhongLiang_small
+			}
+		}
+		corps_commander = {
+			traits = {
+				infantry_officer
+			}
+			skill = 2
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+			legacy_id = -1
+		}
+	}
+}

@@ -1,0 +1,8 @@
+spriteTypes =
+{
+	spriteType =
+	{
+		name = "GFX_portrait_He_YingQin_small"
+		texturefile = "gfx/interface/ideas/characters/CHI/idea_generic_He_YingQin.dds"
+	}
+}

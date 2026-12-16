@@ -3,6 +3,8 @@
 1936.1.1 = {
 	# 无 NCNS 时原版把张学良放在 CHI、万福麟不招募；桌面分别为东北军、宋哲元部
 	CHI = {
+		# 耿耀张归中央，仅保留装甲开拓者理论家。
+		recruit_character = CHI_Geng_YaoZhang
 		if = {
 			limit = {
 				has_character = CHI_zhang_xueliang
@@ -46,6 +48,8 @@
 						small = GFX_portrait_Zhang_XueLiang_small
 					}
 				}
+				# 原版无此部长职位，移除56之路附加的陆军顾问身份。
+				remove_advisor_role = { slot = army_chief }
 			}
 		}
 	}
@@ -87,7 +91,6 @@
 		recruit_character = CHI_Tang_ShiZun
 		recruit_character = CHI_Sun_Zhen
 		recruit_character = CHI_Pan_WenHua
-		recruit_character = CHI_Geng_YaoZhang
 	}
 	SHX = {
 		if = {
@@ -120,6 +123,10 @@
 			YUN_long_yun = {
 				set_portraits = {
 					army = {
+						large = GFX_portrait_Long_Yun
+						small = GFX_portrait_Long_Yun_small
+					}
+					civilian = {
 						large = GFX_portrait_Long_Yun
 						small = GFX_portrait_Long_Yun_small
 					}
@@ -170,24 +177,9 @@
 			logistics_skill = 2
 			legacy_id = -1
 		}
-		
-		advisor = {
-			slot = political_advisor
-			idea_token = GXC_wei_yunsong_political_advisor
-			allowed = {
-				original_tag = GXC
-			}
-			available = {
-				not_already_hired_except_as = political_advisor
-			}
-			traits = {
-				war_industrialist
-			}
-			cost = 100
-			ai_will_do = {
-				factor = 1
-			}
-		}
+
+		# 韦云淞仅移除政治顾问职位，保留将领及军事最高指挥部身份。
+
 		advisor = {
 			slot = high_command
 			idea_token = GXC_wei_yunsong_high_command

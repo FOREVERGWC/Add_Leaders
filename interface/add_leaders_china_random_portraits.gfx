@@ -1,0 +1,53 @@
+spriteTypes =
+{
+	spriteType =
+	{
+		name = "GFX_portrait_ADDL_CHI_random_land_01"
+		texturefile = "gfx/leaders/CHI/random/portrait_ADDL_CHI_random_land_01.dds"
+	}
+	spriteType =
+	{
+		name = "GFX_portrait_ADDL_CHI_random_land_02"
+		texturefile = "gfx/leaders/CHI/random/portrait_ADDL_CHI_random_land_02.dds"
+	}
+	spriteType =
+	{
+		name = "GFX_portrait_ADDL_CHI_random_land_03"
+		texturefile = "gfx/leaders/CHI/random/portrait_ADDL_CHI_random_land_03.dds"
+	}
+	spriteType =
+	{
+		name = "GFX_portrait_ADDL_CHI_random_land_04"
+		texturefile = "gfx/leaders/CHI/random/portrait_ADDL_CHI_random_land_04.dds"
+	}
+	spriteType =
+	{
+		name = "GFX_portrait_ADDL_CHI_random_land_05"
+		texturefile = "gfx/leaders/CHI/random/portrait_ADDL_CHI_random_land_05.dds"
+	}
+	spriteType =
+	{
+		name = "GFX_portrait_ADDL_CHI_random_land_06"
+		texturefile = "gfx/leaders/CHI/random/portrait_ADDL_CHI_random_land_06.dds"
+	}
+	spriteType =
+	{
+		name = "GFX_portrait_ADDL_CHI_random_land_07"
+		texturefile = "gfx/leaders/CHI/random/portrait_ADDL_CHI_random_land_07.dds"
+	}
+	spriteType =
+	{
+		name = "GFX_portrait_ADDL_CHI_random_land_08"
+		texturefile = "gfx/leaders/CHI/random/portrait_ADDL_CHI_random_land_08.dds"
+	}
+	spriteType =
+	{
+		name = "GFX_portrait_ADDL_CHI_random_land_09"
+		texturefile = "gfx/leaders/CHI/random/portrait_ADDL_CHI_random_land_09.dds"
+	}
+	spriteType =
+	{
+		name = "GFX_portrait_ADDL_CHI_random_land_10"
+		texturefile = "gfx/leaders/CHI/random/portrait_ADDL_CHI_random_land_10.dds"
+	}
+}

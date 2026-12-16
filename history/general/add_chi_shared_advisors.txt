@@ -60,7 +60,7 @@
 				portraits = {
 					army = {
 						large = GFX_portrait_He_YingQin
-						small = GFX_idea_CHI_he_yingqin
+						small = GFX_portrait_He_YingQin_small
 					}
 				}
 
@@ -95,24 +95,6 @@
 			}
 			traits = {
 				army_chief_maneuver_1
-			}
-			cost = 100
-			ai_will_do = {
-				factor = 1
-			}
-		}
-		advisor = {
-			slot = high_command
-			idea_token = CHI_he_yingqin_high_command
-			ledger = army
-			allowed = {
-				original_tag = CHI
-			}
-			available = {
-				not_already_hired_except_as = high_command
-			}
-			traits = {
-				army_logistics_1
 			}
 			cost = 100
 			ai_will_do = {
@@ -191,7 +173,8 @@
 				name = CHI_huang_qixiang
 				portraits = {
 					army = {
-						small = GFX_portrait_CHI_huang_qixiang_small
+						large = GFX_portrait_Huang_QiXiang
+						small = GFX_portrait_Huang_QiXiang_small
 					}
 				}
 				advisor = {
@@ -275,7 +258,8 @@
 				name = CHI_jiang_baili
 				portraits = {
 					army = {
-						small = GFX_portrait_CHI_jiang_baili_small
+						large = GFX_portrait_Jiang_BaiLi
+						small = GFX_portrait_Jiang_BaiLi_small
 					}
 				}
 				advisor = {
@@ -358,7 +342,7 @@
 				portraits = {
 					army = {
 						large = GFX_portrait_He_YingQin
-						small = GFX_idea_CHI_he_yingqin
+						small = GFX_portrait_He_YingQin_small
 					}
 				}
 
@@ -393,24 +377,6 @@
 			}
 			traits = {
 				army_chief_maneuver_1
-			}
-			cost = 100
-			ai_will_do = {
-				factor = 1
-			}
-		}
-		advisor = {
-			slot = high_command
-			idea_token = CHI_he_yingqin_high_command
-			ledger = army
-			allowed = {
-				original_tag = CHI
-			}
-			available = {
-				not_already_hired_except_as = high_command
-			}
-			traits = {
-				army_logistics_1
 			}
 			cost = 100
 			ai_will_do = {
@@ -622,7 +588,6 @@
 		recruit_character = CHI_Tang_EnBo
 		recruit_character = CHI_Huang_Wei
 		recruit_character = CHI_Yang_Jie
-		recruit_character = CHI_Hao_MengLing
 		# 与原版/NCNS 蛇形 token 同 person_id：禁止再招驼峰定义。
 		# 已招募则 retire + generate 补模组肖像/将领身份；未招募则 generate。
 		if = {
@@ -670,12 +635,17 @@
 			}
 			retire_character = CHI_xu_tingyao
 		}
+		# 同一人物保留双重身份：文官肖像使用原版科学家蓝底图，陆军肖像使用黄底图。
 		generate_character = {
 			token_base = CHI_xu_tingyao
 			name = CHI_xu_tingyao
 			portraits = {
+				civilian = {
+					large = GFX_portrait_ADDL_Xu_TingYao_scientist
+				}
 				army = {
 					large = GFX_portrait_Xu_TingYao
+					small = GFX_portrait_Xu_TingYao_small
 				}
 			}
 			scientist = {

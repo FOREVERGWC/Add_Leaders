@@ -99,6 +99,13 @@
 		}
 	}
 	SIK = {
+		# 萨镇冰在中央已有独立角色，移除新疆上游的重复内阁占位。
+		if = {
+			limit = {
+				has_character = SIK_sa_zhenbing
+			}
+			retire_character = SIK_sa_zhenbing
+		}
 		if = {
 			limit = {
 				NOT = {

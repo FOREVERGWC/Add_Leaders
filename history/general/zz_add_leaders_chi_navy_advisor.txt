@@ -1,0 +1,44 @@
+# 仅用于新游戏开局：保留陈绍宽海军部长的费用与任用条件，调整为海军航空大师。
+1936.1.1 =
+{
+	CHI =
+	{
+		if =
+		{
+			limit =
+			{
+				has_character = CHI_chen_shaokuan
+			}
+			CHI_chen_shaokuan =
+			{
+				if =
+				{
+					limit =
+					{
+						has_advisor_role = navy_chief
+					}
+					remove_trait =
+					{
+						trait = navy_chief_decisive_battle_1
+						slot = navy_chief
+					}
+					remove_trait =
+					{
+						trait = navy_chief_decisive_battle_2
+						slot = navy_chief
+					}
+					remove_trait =
+					{
+						trait = navy_chief_decisive_battle_3
+						slot = navy_chief
+					}
+					add_trait =
+					{
+						trait = navy_chief_naval_aviation_3
+						slot = navy_chief
+					}
+				}
+			}
+		}
+	}
+}

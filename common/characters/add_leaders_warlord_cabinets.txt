@@ -1,0 +1,1084 @@
+characters =
+{
+	# 邓汉祥：56之路已有角色时不招募此备用定义。
+	ADDL_SIC_Deng_HanXiang =
+	{
+		name = ADDL_SIC_Deng_HanXiang
+		portraits =
+		{
+			army =
+			{
+				small = GFX_portrait_ADDL_SIC_Deng_HanXiang_small
+			}
+		}
+		advisor =
+		{
+			slot = political_advisor
+			idea_token = ADDL_SIC_Deng_HanXiang
+			allowed =
+			{
+				original_tag = SIC
+			}
+			cost = 150
+			traits =
+			{
+				silent_workhorse
+			}
+			ai_will_do =
+			{
+				factor = 1
+			}
+		}
+	}
+	# 甘绩镛：56之路已有角色时不招募此备用定义。
+	ADDL_SIC_Gan_JiYong =
+	{
+		name = ADDL_SIC_Gan_JiYong
+		portraits =
+		{
+			army =
+			{
+				small = GFX_portrait_ADDL_SIC_Gan_JiYong_small
+			}
+		}
+		advisor =
+		{
+			slot = political_advisor
+			idea_token = ADDL_SIC_Gan_JiYong
+			allowed =
+			{
+				original_tag = SIC
+			}
+			cost = 150
+			traits =
+			{
+				popular_figurehead
+			}
+			ai_will_do =
+			{
+				factor = 1
+			}
+		}
+	}
+	# 郭昌明：上游仅在川军编制中以师级军官姓名出现，没有可复用的固定人物定义。
+	# 独立补充建设厅长顾问；保留上游师级军官和部队编制。
+	ADDL_SIC_Guo_ChangMing =
+	{
+		name = ADDL_SIC_Guo_ChangMing
+		portraits =
+		{
+			army =
+			{
+				small = GFX_portrait_ADDL_SIC_Guo_ChangMing_small
+			}
+		}
+		advisor =
+		{
+			slot = political_advisor
+			idea_token = ADDL_SIC_Guo_ChangMing
+			allowed =
+			{
+				original_tag = SIC
+			}
+			cost = 150
+			traits =
+			{
+				ADDL_public_works
+			}
+			ai_will_do =
+			{
+				factor = 1
+			}
+		}
+	}
+	# 刘航琛：56之路已有角色时不招募此备用定义。
+	ADDL_SIC_Liu_HangChen =
+	{
+		name = ADDL_SIC_Liu_HangChen
+		portraits =
+		{
+			army =
+			{
+				small = GFX_portrait_ADDL_SIC_Liu_HangChen_small
+			}
+		}
+		advisor =
+		{
+			slot = political_advisor
+			idea_token = ADDL_SIC_Liu_HangChen
+			allowed =
+			{
+				original_tag = SIC
+			}
+			cost = 150
+			traits =
+			{
+				financial_expert
+			}
+			ai_will_do =
+			{
+				factor = 1
+			}
+		}
+	}
+	# 卢作孚：56之路已有角色时不招募此备用定义。
+	ADDL_SIC_Lu_ZuoFu =
+	{
+		name = ADDL_SIC_Lu_ZuoFu
+		portraits =
+		{
+			army =
+			{
+				small = GFX_portrait_ADDL_SIC_Lu_ZuoFu_small
+			}
+		}
+		advisor =
+		{
+			slot = political_advisor
+			idea_token = ADDL_SIC_Lu_ZuoFu
+			allowed =
+			{
+				original_tag = SIC
+			}
+			cost = 150
+			traits =
+			{
+				ADDL_shipping_pioneer
+			}
+			ai_will_do =
+			{
+				factor = 1
+			}
+		}
+	}
+	# 龚自知：56之路已有角色时不招募此备用定义。
+	ADDL_YUN_Gong_ZiZhi =
+	{
+		name = ADDL_YUN_Gong_ZiZhi
+		portraits =
+		{
+			army =
+			{
+				small = GFX_portrait_ADDL_YUN_Gong_ZiZhi_small
+			}
+		}
+		advisor =
+		{
+			slot = political_advisor
+			idea_token = ADDL_YUN_Gong_ZiZhi
+			allowed =
+			{
+				original_tag = YUN
+			}
+			cost = 150
+			traits =
+			{
+				IRQ_minister_of_education
+			}
+			ai_will_do =
+			{
+				factor = 1
+			}
+		}
+	}
+	# 陆崇仁：56之路已有角色时不招募此备用定义。
+	ADDL_YUN_Lu_ChongRen =
+	{
+		name = ADDL_YUN_Lu_ChongRen
+		portraits =
+		{
+			army =
+			{
+				small = GFX_portrait_ADDL_YUN_Lu_ChongRen_small
+			}
+		}
+		advisor =
+		{
+			slot = political_advisor
+			idea_token = ADDL_YUN_Lu_ChongRen
+			allowed =
+			{
+				original_tag = YUN
+			}
+			cost = 150
+			traits =
+			{
+				financial_expert
+			}
+			ai_will_do =
+			{
+				factor = 1
+			}
+		}
+	}
+	# 缪云台原名缪嘉铭；56之路复用既有人物，此定义仅供原版或上游角色缺失时使用。
+	ADDL_YUN_Miao_YunTai =
+	{
+		name = ADDL_YUN_Miao_YunTai
+		portraits =
+		{
+			army =
+			{
+				small = GFX_portrait_ADDL_YUN_Miao_YunTai_small
+			}
+		}
+		advisor =
+		{
+			slot = political_advisor
+			idea_token = ADDL_YUN_Miao_YunTai
+			allowed =
+			{
+				original_tag = YUN
+			}
+			cost = 150
+			traits =
+			{
+				captain_of_industry
+			}
+			ai_will_do =
+			{
+				factor = 1
+			}
+		}
+	}
+	# 张邦翰：56之路已有角色时不招募此备用定义。
+	ADDL_YUN_Zhang_BangHan =
+	{
+		name = ADDL_YUN_Zhang_BangHan
+		portraits =
+		{
+			army =
+			{
+				small = GFX_portrait_ADDL_YUN_Zhang_BangHan_small
+			}
+		}
+		advisor =
+		{
+			slot = political_advisor
+			idea_token = ADDL_YUN_Zhang_BangHan
+			allowed =
+			{
+				original_tag = YUN
+			}
+			cost = 150
+			traits =
+			{
+				war_industrialist
+			}
+			ai_will_do =
+			{
+				factor = 1
+			}
+		}
+	}
+	# 高崇民：56之路已有角色时不招募此备用定义。
+	ADDL_XIC_Gao_ChongMin =
+	{
+		name = ADDL_XIC_Gao_ChongMin
+		portraits =
+		{
+			army =
+			{
+				small = GFX_portrait_ADDL_XIC_Gao_ChongMin_small
+			}
+		}
+		advisor =
+		{
+			slot = political_advisor
+			idea_token = ADDL_XIC_Gao_ChongMin
+			allowed =
+			{
+				original_tag = XIC
+			}
+			cost = 150
+			traits =
+			{
+				ADDL_northeast_salvation
+			}
+			ai_will_do =
+			{
+				factor = 1
+			}
+		}
+	}
+	# 黎天才：56之路已有角色时不招募此备用定义。
+	ADDL_XIC_Li_TianCai =
+	{
+		name = ADDL_XIC_Li_TianCai
+		portraits =
+		{
+			army =
+			{
+				small = GFX_portrait_ADDL_XIC_Li_TianCai_small
+			}
+		}
+		advisor =
+		{
+			slot = political_advisor
+			idea_token = ADDL_XIC_Li_TianCai
+			allowed =
+			{
+				original_tag = XIC
+			}
+			cost = 150
+			traits =
+			{
+				AST_intelligence_director
+			}
+			ai_will_do =
+			{
+				factor = 1
+			}
+		}
+	}
+	# 刘鼎：56之路已有角色时不招募此备用定义。
+	ADDL_XIC_Liu_Ding =
+	{
+		name = ADDL_XIC_Liu_Ding
+		portraits =
+		{
+			army =
+			{
+				small = GFX_portrait_ADDL_XIC_Liu_Ding_small
+			}
+		}
+		advisor =
+		{
+			slot = political_advisor
+			idea_token = ADDL_XIC_Liu_Ding
+			allowed =
+			{
+				original_tag = XIC
+			}
+			cost = 150
+			traits =
+			{
+				ADDL_ccp_representative
+			}
+			ai_will_do =
+			{
+				factor = 1
+			}
+		}
+	}
+	# 王树翰：56之路已有角色时不招募此备用定义。
+	ADDL_XIC_Wang_ShuHan =
+	{
+		name = ADDL_XIC_Wang_ShuHan
+		portraits =
+		{
+			army =
+			{
+				small = GFX_portrait_ADDL_XIC_Wang_ShuHan_small
+			}
+		}
+		advisor =
+		{
+			slot = political_advisor
+			idea_token = ADDL_XIC_Wang_ShuHan
+			allowed =
+			{
+				original_tag = XIC
+			}
+			cost = 150
+			traits =
+			{
+				ADDL_young_marshal_strategist
+			}
+			ai_will_do =
+			{
+				factor = 1
+			}
+		}
+	}
+	# 黄旭初：56之路已有角色时不招募此备用定义。
+	ADDL_GXC_Huang_XuChu =
+	{
+		name = ADDL_GXC_Huang_XuChu
+		portraits =
+		{
+			army =
+			{
+				small = GFX_portrait_ADDL_GXC_Huang_XuChu_small
+			}
+		}
+		advisor =
+		{
+			slot = political_advisor
+			idea_token = ADDL_GXC_Huang_XuChu
+			allowed =
+			{
+				original_tag = GXC
+			}
+			cost = 150
+			traits =
+			{
+				ADDL_government_president
+			}
+			ai_will_do =
+			{
+				factor = 1
+			}
+		}
+	}
+	# 刘仲容：56之路已有角色时不招募此备用定义。
+	ADDL_GXC_Liu_ZhongRong =
+	{
+		name = ADDL_GXC_Liu_ZhongRong
+		portraits =
+		{
+			army =
+			{
+				small = GFX_portrait_ADDL_GXC_Liu_ZhongRong_small
+			}
+		}
+		advisor =
+		{
+			slot = political_advisor
+			idea_token = ADDL_GXC_Liu_ZhongRong
+			allowed =
+			{
+				original_tag = GXC
+			}
+			cost = 150
+			traits =
+			{
+				special_envoy
+			}
+			ai_will_do =
+			{
+				factor = 1
+			}
+		}
+	}
+	# 潘宜之：56之路已有角色时不招募此备用定义。
+	ADDL_GXC_Pan_YiZhi =
+	{
+		name = ADDL_GXC_Pan_YiZhi
+		portraits =
+		{
+			army =
+			{
+				small = GFX_portrait_ADDL_GXC_Pan_YiZhi_small
+			}
+		}
+		advisor =
+		{
+			slot = political_advisor
+			idea_token = ADDL_GXC_Pan_YiZhi
+			allowed =
+			{
+				original_tag = GXC
+			}
+			cost = 150
+			traits =
+			{
+				political_chameleon
+			}
+			ai_will_do =
+			{
+				factor = 1
+			}
+		}
+	}
+	# 贾景德：56之路已有角色时不招募此备用定义。
+	ADDL_SHX_Jia_JingDe =
+	{
+		name = ADDL_SHX_Jia_JingDe
+		portraits =
+		{
+			army =
+			{
+				small = GFX_portrait_ADDL_SHX_Jia_JingDe_small
+			}
+		}
+		advisor =
+		{
+			slot = political_advisor
+			idea_token = ADDL_SHX_Jia_JingDe
+			allowed =
+			{
+				original_tag = SHX
+			}
+			cost = 150
+			traits =
+			{
+				smooth_talking_charmer
+			}
+			ai_will_do =
+			{
+				factor = 1
+			}
+		}
+	}
+	# 苏体仁：56之路已有角色时不招募此备用定义。
+	ADDL_SHX_Su_TiRen =
+	{
+		name = ADDL_SHX_Su_TiRen
+		portraits =
+		{
+			army =
+			{
+				small = GFX_portrait_ADDL_SHX_Su_TiRen_small
+			}
+		}
+		advisor =
+		{
+			slot = political_advisor
+			idea_token = ADDL_SHX_Su_TiRen
+			allowed =
+			{
+				original_tag = SHX
+			}
+			cost = 150
+			traits =
+			{
+				japanizer
+			}
+			ai_will_do =
+			{
+				factor = 1
+			}
+		}
+	}
+	# 赵戴文：56之路已有角色时不招募此备用定义。
+	ADDL_SHX_Zhao_DaiWen =
+	{
+		name = ADDL_SHX_Zhao_DaiWen
+		portraits =
+		{
+			army =
+			{
+				small = GFX_portrait_ADDL_SHX_Zhao_DaiWen_small
+			}
+		}
+		advisor =
+		{
+			slot = political_advisor
+			idea_token = ADDL_SHX_Zhao_DaiWen
+			allowed =
+			{
+				original_tag = SHX
+			}
+			cost = 150
+			traits =
+			{
+				popular_figurehead
+			}
+			ai_will_do =
+			{
+				factor = 1
+			}
+		}
+	}
+	# 韩多峰：56之路已有角色时不招募此备用定义。
+	ADDL_SND_Han_DuoFeng =
+	{
+		name = ADDL_SND_Han_DuoFeng
+		portraits =
+		{
+			army =
+			{
+				small = GFX_portrait_ADDL_SND_Han_DuoFeng_small
+			}
+		}
+		advisor =
+		{
+			slot = political_advisor
+			idea_token = ADDL_SND_Han_DuoFeng
+			allowed =
+			{
+				original_tag = SND
+			}
+			cost = 150
+			traits =
+			{
+				political_chameleon
+			}
+			ai_will_do =
+			{
+				factor = 1
+			}
+		}
+	}
+	# 何思源：56之路已有角色时不招募此备用定义。
+	ADDL_SND_He_SiYuan =
+	{
+		name = ADDL_SND_He_SiYuan
+		portraits =
+		{
+			army =
+			{
+				small = GFX_portrait_ADDL_SND_He_SiYuan_small
+			}
+		}
+		advisor =
+		{
+			slot = political_advisor
+			idea_token = ADDL_SND_He_SiYuan
+			allowed =
+			{
+				original_tag = SND
+			}
+			cost = 150
+			traits =
+			{
+				IRQ_minister_of_education
+			}
+			ai_will_do =
+			{
+				factor = 1
+			}
+		}
+	}
+	# 李樹春：56之路已有角色时不招募此备用定义。
+	ADDL_SND_Li_ShuChun =
+	{
+		name = ADDL_SND_Li_ShuChun
+		portraits =
+		{
+			army =
+			{
+				small = GFX_portrait_ADDL_SND_Li_ShuChun_small
+			}
+		}
+		advisor =
+		{
+			slot = political_advisor
+			idea_token = ADDL_SND_Li_ShuChun
+			allowed =
+			{
+				original_tag = SND
+			}
+			cost = 150
+			traits =
+			{
+				popular_figurehead
+			}
+			ai_will_do =
+			{
+				factor = 1
+			}
+		}
+	}
+	# 余心清：56之路已有角色时不招募此备用定义。
+	ADDL_SND_Yu_XinQing =
+	{
+		name = ADDL_SND_Yu_XinQing
+		portraits =
+		{
+			army =
+			{
+				small = GFX_portrait_ADDL_SND_Yu_XinQing_small
+			}
+		}
+		advisor =
+		{
+			slot = political_advisor
+			idea_token = ADDL_SND_Yu_XinQing
+			allowed =
+			{
+				original_tag = SND
+			}
+			cost = 150
+			traits =
+			{
+				ADDL_political_training_director
+			}
+			ai_will_do =
+			{
+				factor = 1
+			}
+		}
+	}
+	# 李翰园：56之路已有角色时不招募此备用定义。
+	ADDL_NXM_Li_HanYuan =
+	{
+		name = ADDL_NXM_Li_HanYuan
+		portraits =
+		{
+			army =
+			{
+				small = GFX_portrait_ADDL_NXM_Li_HanYuan_small
+			}
+		}
+		advisor =
+		{
+			slot = political_advisor
+			idea_token = ADDL_NXM_Li_HanYuan
+			allowed =
+			{
+				original_tag = NXM
+			}
+			cost = 150
+			traits =
+			{
+				ADDL_public_works
+			}
+			ai_will_do =
+			{
+				factor = 1
+			}
+		}
+	}
+	# 黎丹：56之路已有角色时不招募此备用定义。
+	ADDL_XSM_Li_Dan =
+	{
+		name = ADDL_XSM_Li_Dan
+		portraits =
+		{
+			army =
+			{
+				small = GFX_portrait_ADDL_XSM_Li_Dan_small
+			}
+		}
+		advisor =
+		{
+			slot = political_advisor
+			idea_token = ADDL_XSM_Li_Dan
+			allowed =
+			{
+				original_tag = XSM
+			}
+			cost = 150
+			traits =
+			{
+				popular_figurehead
+			}
+			ai_will_do =
+			{
+				factor = 1
+			}
+		}
+	}
+	# 谭克敏：56之路已有角色时不招募此备用定义。
+	ADDL_XSM_Tan_KeMin =
+	{
+		name = ADDL_XSM_Tan_KeMin
+		portraits =
+		{
+			army =
+			{
+				small = GFX_portrait_ADDL_XSM_Tan_KeMin_small
+			}
+		}
+		advisor =
+		{
+			slot = political_advisor
+			idea_token = ADDL_XSM_Tan_KeMin
+			allowed =
+			{
+				original_tag = XSM
+			}
+			cost = 150
+			traits =
+			{
+				ADDL_secretary_general
+			}
+			ai_will_do =
+			{
+				factor = 1
+			}
+		}
+	}
+	# 陈觉生：56之路已有角色时不招募此备用定义。
+	ADDL_HBC_Chen_JueSheng =
+	{
+		name = ADDL_HBC_Chen_JueSheng
+		portraits =
+		{
+			army =
+			{
+				small = GFX_portrait_ADDL_HBC_Chen_JueSheng_small
+			}
+		}
+		advisor =
+		{
+			slot = political_advisor
+			idea_token = ADDL_HBC_Chen_JueSheng
+			allowed =
+			{
+				original_tag = HBC
+			}
+			cost = 150
+			traits =
+			{
+				CZE_minister_of_railways
+			}
+			ai_will_do =
+			{
+				factor = 1
+			}
+		}
+	}
+	# 戈定远：56之路已有角色时不招募此备用定义。
+	ADDL_HBC_Ge_DingYuan =
+	{
+		name = ADDL_HBC_Ge_DingYuan
+		portraits =
+		{
+			army =
+			{
+				small = GFX_portrait_ADDL_HBC_Ge_DingYuan_small
+			}
+		}
+		advisor =
+		{
+			slot = political_advisor
+			idea_token = ADDL_HBC_Ge_DingYuan
+			allowed =
+			{
+				original_tag = HBC
+			}
+			cost = 150
+			traits =
+			{
+				ADDL_secretary_general
+			}
+			ai_will_do =
+			{
+				factor = 1
+			}
+		}
+	}
+	# 秦德纯：56之路已有角色时不招募此备用定义。
+	ADDL_HBC_Qin_DeChun =
+	{
+		name = ADDL_HBC_Qin_DeChun
+		portraits =
+		{
+			army =
+			{
+				small = GFX_portrait_ADDL_HBC_Qin_DeChun_small
+			}
+		}
+		advisor =
+		{
+			slot = political_advisor
+			idea_token = ADDL_HBC_Qin_DeChun
+			allowed =
+			{
+				original_tag = HBC
+			}
+			cost = 150
+			traits =
+			{
+				silent_workhorse
+			}
+			ai_will_do =
+			{
+				factor = 1
+			}
+		}
+	}
+	# 萧振瀛：56之路已有角色时不招募此备用定义。
+	ADDL_HBC_Xiao_ZhenYing =
+	{
+		name = ADDL_HBC_Xiao_ZhenYing
+		portraits =
+		{
+			army =
+			{
+				small = GFX_portrait_ADDL_HBC_Xiao_ZhenYing_small
+			}
+		}
+		advisor =
+		{
+			slot = political_advisor
+			idea_token = ADDL_HBC_Xiao_ZhenYing
+			allowed =
+			{
+				original_tag = HBC
+			}
+			cost = 150
+			traits =
+			{
+				tenacious_negotiator
+			}
+			ai_will_do =
+			{
+				factor = 1
+			}
+		}
+	}
+	# 包尔汗：56之路已有角色时不招募此备用定义。
+	ADDL_SIK_Bao_ErHan =
+	{
+		name = ADDL_SIK_Bao_ErHan
+		portraits =
+		{
+			army =
+			{
+				small = GFX_portrait_ADDL_SIK_Bao_ErHan_small
+			}
+		}
+		advisor =
+		{
+			slot = political_advisor
+			idea_token = ADDL_SIK_Bao_ErHan
+			allowed =
+			{
+				original_tag = SIK
+			}
+			cost = 150
+			traits =
+			{
+				financial_expert
+			}
+			ai_will_do =
+			{
+				factor = 1
+			}
+		}
+	}
+	# 李溶：56之路已有角色时不招募此备用定义。
+	ADDL_SIK_Li_Rong =
+	{
+		name = ADDL_SIK_Li_Rong
+		portraits =
+		{
+			army =
+			{
+				small = GFX_portrait_ADDL_SIK_Li_Rong_small
+			}
+		}
+		advisor =
+		{
+			slot = political_advisor
+			idea_token = ADDL_SIK_Li_Rong
+			allowed =
+			{
+				original_tag = SIK
+			}
+			cost = 150
+			traits =
+			{
+				popular_figurehead
+			}
+			ai_will_do =
+			{
+				factor = 1
+			}
+		}
+	}
+	# 师世昌：56之路已有角色时不招募此备用定义。
+	ADDL_SIK_Shi_ShiChang =
+	{
+		name = ADDL_SIK_Shi_ShiChang
+		portraits =
+		{
+			army =
+			{
+				small = GFX_portrait_ADDL_SIK_Shi_ShiChang_small
+			}
+		}
+		advisor =
+		{
+			slot = political_advisor
+			idea_token = ADDL_SIK_Shi_ShiChang
+			allowed =
+			{
+				original_tag = SIK
+			}
+			cost = 150
+			traits =
+			{
+				ADDL_three_year_plan
+			}
+			ai_will_do =
+			{
+				factor = 1
+			}
+		}
+	}
+	# 李扬敬：56之路已有角色时不招募此备用定义。
+	ADDL_GDC_Li_YangJing =
+	{
+		name = ADDL_GDC_Li_YangJing
+		portraits =
+		{
+			army =
+			{
+				small = GFX_portrait_ADDL_GDC_Li_YangJing_small
+			}
+		}
+		advisor =
+		{
+			slot = political_advisor
+			idea_token = ADDL_GDC_Li_YangJing
+			allowed =
+			{
+				original_tag = GDC
+			}
+			cost = 150
+			traits =
+			{
+				ADDL_military_education
+			}
+			ai_will_do =
+			{
+				factor = 1
+			}
+		}
+	}
+	# 林翼中：56之路已有角色时不招募此备用定义。
+	ADDL_GDC_Lin_YiZhong =
+	{
+		name = ADDL_GDC_Lin_YiZhong
+		portraits =
+		{
+			army =
+			{
+				small = GFX_portrait_ADDL_GDC_Lin_YiZhong_small
+			}
+		}
+		advisor =
+		{
+			slot = political_advisor
+			idea_token = ADDL_GDC_Lin_YiZhong
+			allowed =
+			{
+				original_tag = GDC
+			}
+			cost = 150
+			traits =
+			{
+				ADDL_chief_civil_official
+			}
+			ai_will_do =
+			{
+				factor = 1
+			}
+		}
+	}
+	# 区芳浦：56之路已有角色时不招募此备用定义。
+	ADDL_GDC_Ou_FangPu =
+	{
+		name = ADDL_GDC_Ou_FangPu
+		portraits =
+		{
+			army =
+			{
+				small = GFX_portrait_ADDL_GDC_Ou_FangPu_small
+			}
+		}
+		advisor =
+		{
+			slot = political_advisor
+			idea_token = ADDL_GDC_Ou_FangPu
+			allowed =
+			{
+				original_tag = GDC
+			}
+			cost = 150
+			traits =
+			{
+				PRC_minister_of_finance
+			}
+			ai_will_do =
+			{
+				factor = 1
+			}
+		}
+	}
+}

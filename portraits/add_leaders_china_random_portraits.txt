@@ -1,0 +1,352 @@
+# 中国及军阀专用随机男性陆军将领头像池；不扩展亚洲大陆池。
+# 国家专用池优先于大陆池，因此显式保留五张原版通用陆军头像。
+# 原版和56之路共用此区域配置；不修改海军、文官、间谍或科学家头像池。
+CHI =
+{
+	army =
+	{
+		male =
+		{
+			"GFX_Portrait_Asia_Generic_land_1"
+			"GFX_Portrait_Asia_Generic_land_2"
+			"GFX_Portrait_Asia_Generic_land_3"
+			"GFX_Portrait_Asia_Generic_land_4"
+			"GFX_Portrait_Asia_Generic_land_5"
+			"GFX_portrait_ADDL_CHI_random_land_01"
+			"GFX_portrait_ADDL_CHI_random_land_02"
+			"GFX_portrait_ADDL_CHI_random_land_03"
+			"GFX_portrait_ADDL_CHI_random_land_04"
+			"GFX_portrait_ADDL_CHI_random_land_05"
+			"GFX_portrait_ADDL_CHI_random_land_06"
+			"GFX_portrait_ADDL_CHI_random_land_07"
+			"GFX_portrait_ADDL_CHI_random_land_08"
+			"GFX_portrait_ADDL_CHI_random_land_09"
+			"GFX_portrait_ADDL_CHI_random_land_10"
+		}
+	}
+}
+
+PRC =
+{
+	army =
+	{
+		male =
+		{
+			"GFX_Portrait_Asia_Generic_land_1"
+			"GFX_Portrait_Asia_Generic_land_2"
+			"GFX_Portrait_Asia_Generic_land_3"
+			"GFX_Portrait_Asia_Generic_land_4"
+			"GFX_Portrait_Asia_Generic_land_5"
+			"GFX_portrait_ADDL_CHI_random_land_01"
+			"GFX_portrait_ADDL_CHI_random_land_02"
+			"GFX_portrait_ADDL_CHI_random_land_03"
+			"GFX_portrait_ADDL_CHI_random_land_04"
+			"GFX_portrait_ADDL_CHI_random_land_05"
+			"GFX_portrait_ADDL_CHI_random_land_06"
+			"GFX_portrait_ADDL_CHI_random_land_07"
+			"GFX_portrait_ADDL_CHI_random_land_08"
+			"GFX_portrait_ADDL_CHI_random_land_09"
+			"GFX_portrait_ADDL_CHI_random_land_10"
+		}
+	}
+}
+
+GXC =
+{
+	army =
+	{
+		male =
+		{
+			"GFX_Portrait_Asia_Generic_land_1"
+			"GFX_Portrait_Asia_Generic_land_2"
+			"GFX_Portrait_Asia_Generic_land_3"
+			"GFX_Portrait_Asia_Generic_land_4"
+			"GFX_Portrait_Asia_Generic_land_5"
+			"GFX_portrait_ADDL_CHI_random_land_01"
+			"GFX_portrait_ADDL_CHI_random_land_02"
+			"GFX_portrait_ADDL_CHI_random_land_03"
+			"GFX_portrait_ADDL_CHI_random_land_04"
+			"GFX_portrait_ADDL_CHI_random_land_05"
+			"GFX_portrait_ADDL_CHI_random_land_06"
+			"GFX_portrait_ADDL_CHI_random_land_07"
+			"GFX_portrait_ADDL_CHI_random_land_08"
+			"GFX_portrait_ADDL_CHI_random_land_09"
+			"GFX_portrait_ADDL_CHI_random_land_10"
+		}
+	}
+}
+
+YUN =
+{
+	army =
+	{
+		male =
+		{
+			"GFX_Portrait_Asia_Generic_land_1"
+			"GFX_Portrait_Asia_Generic_land_2"
+			"GFX_Portrait_Asia_Generic_land_3"
+			"GFX_Portrait_Asia_Generic_land_4"
+			"GFX_Portrait_Asia_Generic_land_5"
+			"GFX_portrait_ADDL_CHI_random_land_01"
+			"GFX_portrait_ADDL_CHI_random_land_02"
+			"GFX_portrait_ADDL_CHI_random_land_03"
+			"GFX_portrait_ADDL_CHI_random_land_04"
+			"GFX_portrait_ADDL_CHI_random_land_05"
+			"GFX_portrait_ADDL_CHI_random_land_06"
+			"GFX_portrait_ADDL_CHI_random_land_07"
+			"GFX_portrait_ADDL_CHI_random_land_08"
+			"GFX_portrait_ADDL_CHI_random_land_09"
+			"GFX_portrait_ADDL_CHI_random_land_10"
+		}
+	}
+}
+
+SHX =
+{
+	army =
+	{
+		male =
+		{
+			"GFX_Portrait_Asia_Generic_land_1"
+			"GFX_Portrait_Asia_Generic_land_2"
+			"GFX_Portrait_Asia_Generic_land_3"
+			"GFX_Portrait_Asia_Generic_land_4"
+			"GFX_Portrait_Asia_Generic_land_5"
+			"GFX_portrait_ADDL_CHI_random_land_01"
+			"GFX_portrait_ADDL_CHI_random_land_02"
+			"GFX_portrait_ADDL_CHI_random_land_03"
+			"GFX_portrait_ADDL_CHI_random_land_04"
+			"GFX_portrait_ADDL_CHI_random_land_05"
+			"GFX_portrait_ADDL_CHI_random_land_06"
+			"GFX_portrait_ADDL_CHI_random_land_07"
+			"GFX_portrait_ADDL_CHI_random_land_08"
+			"GFX_portrait_ADDL_CHI_random_land_09"
+			"GFX_portrait_ADDL_CHI_random_land_10"
+		}
+	}
+}
+
+XSM =
+{
+	army =
+	{
+		male =
+		{
+			"GFX_Portrait_Asia_Generic_land_1"
+			"GFX_Portrait_Asia_Generic_land_2"
+			"GFX_Portrait_Asia_Generic_land_3"
+			"GFX_Portrait_Asia_Generic_land_4"
+			"GFX_Portrait_Asia_Generic_land_5"
+			"GFX_portrait_ADDL_CHI_random_land_01"
+			"GFX_portrait_ADDL_CHI_random_land_02"
+			"GFX_portrait_ADDL_CHI_random_land_03"
+			"GFX_portrait_ADDL_CHI_random_land_04"
+			"GFX_portrait_ADDL_CHI_random_land_05"
+			"GFX_portrait_ADDL_CHI_random_land_06"
+			"GFX_portrait_ADDL_CHI_random_land_07"
+			"GFX_portrait_ADDL_CHI_random_land_08"
+			"GFX_portrait_ADDL_CHI_random_land_09"
+			"GFX_portrait_ADDL_CHI_random_land_10"
+		}
+	}
+}
+
+SIK =
+{
+	army =
+	{
+		male =
+		{
+			"GFX_Portrait_Asia_Generic_land_1"
+			"GFX_Portrait_Asia_Generic_land_2"
+			"GFX_Portrait_Asia_Generic_land_3"
+			"GFX_Portrait_Asia_Generic_land_4"
+			"GFX_Portrait_Asia_Generic_land_5"
+			"GFX_portrait_ADDL_CHI_random_land_01"
+			"GFX_portrait_ADDL_CHI_random_land_02"
+			"GFX_portrait_ADDL_CHI_random_land_03"
+			"GFX_portrait_ADDL_CHI_random_land_04"
+			"GFX_portrait_ADDL_CHI_random_land_05"
+			"GFX_portrait_ADDL_CHI_random_land_06"
+			"GFX_portrait_ADDL_CHI_random_land_07"
+			"GFX_portrait_ADDL_CHI_random_land_08"
+			"GFX_portrait_ADDL_CHI_random_land_09"
+			"GFX_portrait_ADDL_CHI_random_land_10"
+		}
+	}
+}
+
+SIC =
+{
+	army =
+	{
+		male =
+		{
+			"GFX_Portrait_Asia_Generic_land_1"
+			"GFX_Portrait_Asia_Generic_land_2"
+			"GFX_Portrait_Asia_Generic_land_3"
+			"GFX_Portrait_Asia_Generic_land_4"
+			"GFX_Portrait_Asia_Generic_land_5"
+			"GFX_portrait_ADDL_CHI_random_land_01"
+			"GFX_portrait_ADDL_CHI_random_land_02"
+			"GFX_portrait_ADDL_CHI_random_land_03"
+			"GFX_portrait_ADDL_CHI_random_land_04"
+			"GFX_portrait_ADDL_CHI_random_land_05"
+			"GFX_portrait_ADDL_CHI_random_land_06"
+			"GFX_portrait_ADDL_CHI_random_land_07"
+			"GFX_portrait_ADDL_CHI_random_land_08"
+			"GFX_portrait_ADDL_CHI_random_land_09"
+			"GFX_portrait_ADDL_CHI_random_land_10"
+		}
+	}
+}
+
+XIC =
+{
+	army =
+	{
+		male =
+		{
+			"GFX_Portrait_Asia_Generic_land_1"
+			"GFX_Portrait_Asia_Generic_land_2"
+			"GFX_Portrait_Asia_Generic_land_3"
+			"GFX_Portrait_Asia_Generic_land_4"
+			"GFX_Portrait_Asia_Generic_land_5"
+			"GFX_portrait_ADDL_CHI_random_land_01"
+			"GFX_portrait_ADDL_CHI_random_land_02"
+			"GFX_portrait_ADDL_CHI_random_land_03"
+			"GFX_portrait_ADDL_CHI_random_land_04"
+			"GFX_portrait_ADDL_CHI_random_land_05"
+			"GFX_portrait_ADDL_CHI_random_land_06"
+			"GFX_portrait_ADDL_CHI_random_land_07"
+			"GFX_portrait_ADDL_CHI_random_land_08"
+			"GFX_portrait_ADDL_CHI_random_land_09"
+			"GFX_portrait_ADDL_CHI_random_land_10"
+		}
+	}
+}
+
+HBC =
+{
+	army =
+	{
+		male =
+		{
+			"GFX_Portrait_Asia_Generic_land_1"
+			"GFX_Portrait_Asia_Generic_land_2"
+			"GFX_Portrait_Asia_Generic_land_3"
+			"GFX_Portrait_Asia_Generic_land_4"
+			"GFX_Portrait_Asia_Generic_land_5"
+			"GFX_portrait_ADDL_CHI_random_land_01"
+			"GFX_portrait_ADDL_CHI_random_land_02"
+			"GFX_portrait_ADDL_CHI_random_land_03"
+			"GFX_portrait_ADDL_CHI_random_land_04"
+			"GFX_portrait_ADDL_CHI_random_land_05"
+			"GFX_portrait_ADDL_CHI_random_land_06"
+			"GFX_portrait_ADDL_CHI_random_land_07"
+			"GFX_portrait_ADDL_CHI_random_land_08"
+			"GFX_portrait_ADDL_CHI_random_land_09"
+			"GFX_portrait_ADDL_CHI_random_land_10"
+		}
+	}
+}
+
+GDC =
+{
+	army =
+	{
+		male =
+		{
+			"GFX_Portrait_Asia_Generic_land_1"
+			"GFX_Portrait_Asia_Generic_land_2"
+			"GFX_Portrait_Asia_Generic_land_3"
+			"GFX_Portrait_Asia_Generic_land_4"
+			"GFX_Portrait_Asia_Generic_land_5"
+			"GFX_portrait_ADDL_CHI_random_land_01"
+			"GFX_portrait_ADDL_CHI_random_land_02"
+			"GFX_portrait_ADDL_CHI_random_land_03"
+			"GFX_portrait_ADDL_CHI_random_land_04"
+			"GFX_portrait_ADDL_CHI_random_land_05"
+			"GFX_portrait_ADDL_CHI_random_land_06"
+			"GFX_portrait_ADDL_CHI_random_land_07"
+			"GFX_portrait_ADDL_CHI_random_land_08"
+			"GFX_portrait_ADDL_CHI_random_land_09"
+			"GFX_portrait_ADDL_CHI_random_land_10"
+		}
+	}
+}
+
+NXM =
+{
+	army =
+	{
+		male =
+		{
+			"GFX_Portrait_Asia_Generic_land_1"
+			"GFX_Portrait_Asia_Generic_land_2"
+			"GFX_Portrait_Asia_Generic_land_3"
+			"GFX_Portrait_Asia_Generic_land_4"
+			"GFX_Portrait_Asia_Generic_land_5"
+			"GFX_portrait_ADDL_CHI_random_land_01"
+			"GFX_portrait_ADDL_CHI_random_land_02"
+			"GFX_portrait_ADDL_CHI_random_land_03"
+			"GFX_portrait_ADDL_CHI_random_land_04"
+			"GFX_portrait_ADDL_CHI_random_land_05"
+			"GFX_portrait_ADDL_CHI_random_land_06"
+			"GFX_portrait_ADDL_CHI_random_land_07"
+			"GFX_portrait_ADDL_CHI_random_land_08"
+			"GFX_portrait_ADDL_CHI_random_land_09"
+			"GFX_portrait_ADDL_CHI_random_land_10"
+		}
+	}
+}
+
+GSM =
+{
+	army =
+	{
+		male =
+		{
+			"GFX_Portrait_Asia_Generic_land_1"
+			"GFX_Portrait_Asia_Generic_land_2"
+			"GFX_Portrait_Asia_Generic_land_3"
+			"GFX_Portrait_Asia_Generic_land_4"
+			"GFX_Portrait_Asia_Generic_land_5"
+			"GFX_portrait_ADDL_CHI_random_land_01"
+			"GFX_portrait_ADDL_CHI_random_land_02"
+			"GFX_portrait_ADDL_CHI_random_land_03"
+			"GFX_portrait_ADDL_CHI_random_land_04"
+			"GFX_portrait_ADDL_CHI_random_land_05"
+			"GFX_portrait_ADDL_CHI_random_land_06"
+			"GFX_portrait_ADDL_CHI_random_land_07"
+			"GFX_portrait_ADDL_CHI_random_land_08"
+			"GFX_portrait_ADDL_CHI_random_land_09"
+			"GFX_portrait_ADDL_CHI_random_land_10"
+		}
+	}
+}
+
+SND =
+{
+	army =
+	{
+		male =
+		{
+			"GFX_Portrait_Asia_Generic_land_1"
+			"GFX_Portrait_Asia_Generic_land_2"
+			"GFX_Portrait_Asia_Generic_land_3"
+			"GFX_Portrait_Asia_Generic_land_4"
+			"GFX_Portrait_Asia_Generic_land_5"
+			"GFX_portrait_ADDL_CHI_random_land_01"
+			"GFX_portrait_ADDL_CHI_random_land_02"
+			"GFX_portrait_ADDL_CHI_random_land_03"
+			"GFX_portrait_ADDL_CHI_random_land_04"
+			"GFX_portrait_ADDL_CHI_random_land_05"
+			"GFX_portrait_ADDL_CHI_random_land_06"
+			"GFX_portrait_ADDL_CHI_random_land_07"
+			"GFX_portrait_ADDL_CHI_random_land_08"
+			"GFX_portrait_ADDL_CHI_random_land_09"
+			"GFX_portrait_ADDL_CHI_random_land_10"
+		}
+	}
+}

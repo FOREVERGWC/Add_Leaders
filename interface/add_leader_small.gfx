@@ -22,11 +22,11 @@ spriteTypes = {
 	}
 	spriteType = {
 		name = "GFX_portrait_He_ZhuGuo_small"
-		texturefile = "gfx/interface/ideas/characters/CHI/idea_generic_He_ZhuGuo.dds"
+		texturefile = "gfx/interface/ideas/characters/XIC/idea_generic_He_ZhuGuo.dds"
 	}
 	spriteType = {
 		name = "GFX_portrait_Feng_ZhiAn_small"
-		texturefile = "gfx/interface/ideas/characters/CHI/idea_generic_Feng_ZhiAn.dds"
+		texturefile = "gfx/interface/ideas/characters/HBC/idea_generic_Feng_ZhiAn.dds"
 	}
 	spriteType = {
 		name = "GFX_portrait_Liu_Zhi_small"
@@ -34,7 +34,7 @@ spriteTypes = {
 	}
 	spriteType = {
 		name = "GFX_portrait_Xia_Wei_small"
-		texturefile = "gfx/interface/ideas/characters/CHI/idea_generic_Xia_Wei.dds"
+		texturefile = "gfx/interface/ideas/characters/GXC/idea_generic_Xia_Wei.dds"
 	}
 	spriteType = {
 		name = "GFX_portrait_Wang_ZhongLian_small"
@@ -42,7 +42,7 @@ spriteTypes = {
 	}
 	spriteType = {
 		name = "GFX_portrait_Yu_XueZhong_small"
-		texturefile = "gfx/interface/ideas/characters/CHI/idea_generic_Yu_XueZhong.dds"
+		texturefile = "gfx/interface/ideas/characters/XIC/idea_generic_Yu_XueZhong.dds"
 	}
 	spriteType = {
 		name = "GFX_portrait_Wu_QiWei_small"
@@ -50,7 +50,7 @@ spriteTypes = {
 	}
 	spriteType = {
 		name = "GFX_portrait_Tang_ShiZun_small"
-		texturefile = "gfx/interface/ideas/characters/CHI/idea_generic_Tang_ShiZun.dds"
+		texturefile = "gfx/interface/ideas/characters/SIC/idea_generic_Tang_ShiZun.dds"
 	}
 	spriteType = {
 		name = "GFX_portrait_Xia_ChuZhong_small"
@@ -66,7 +66,7 @@ spriteTypes = {
 	}
 	spriteType = {
 		name = "GFX_portrait_Yol_Bars_small"
-		texturefile = "gfx/interface/ideas/characters/CHI/idea_generic_Yol_Bars.dds"
+		texturefile = "gfx/interface/ideas/characters/SIK/idea_generic_Yol_Bars.dds"
 	}
 	spriteType = {
 		name = "GFX_portrait_Yu_ChengWan_small"
@@ -78,7 +78,7 @@ spriteTypes = {
 	}
 	spriteType = {
 		name = "GFX_portrait_Wang_LingJi_small"
-		texturefile = "gfx/interface/ideas/characters/CHI/idea_generic_Wang_LingJi.dds"
+		texturefile = "gfx/interface/ideas/characters/SIC/idea_generic_Wang_LingJi.dds"
 	}
 	spriteType = {
 		name = "GFX_portrait_Xiao_YiSu_small"
@@ -345,31 +345,31 @@ spriteTypes = {
 	}
 	spriteType = {
 		name = "GFX_portrait_Wei_YunSong_small"
-		texturefile = "gfx/interface/ideas/characters/CHI/idea_generic_Wei_YunSong.dds"
+		texturefile = "gfx/interface/ideas/characters/GXC/idea_generic_Wei_YunSong.dds"
 	}
 	spriteType = {
 		name = "GFX_portrait_Liao_Lei_small"
-		texturefile = "gfx/interface/ideas/characters/CHI/idea_generic_Liao_Lei.dds"
+		texturefile = "gfx/interface/ideas/characters/GXC/idea_generic_Liao_Lei.dds"
 	}
 	spriteType = {
 		name = "GFX_portrait_Li_PinXian_small"
-		texturefile = "gfx/interface/ideas/characters/CHI/idea_generic_Li_PinXian.dds"
+		texturefile = "gfx/interface/ideas/characters/GXC/idea_generic_Li_PinXian.dds"
 	}
 	spriteType = {
 		name = "GFX_portrait_Su_BingWen_small"
-		texturefile = "gfx/interface/ideas/characters/CHI/idea_generic_Su_BingWen.dds"
+		texturefile = "gfx/interface/ideas/characters/XIC/idea_generic_Su_BingWen.dds"
 	}
 	spriteType = {
 		name = "GFX_portrait_Sun_Zhen_small"
-		texturefile = "gfx/interface/ideas/characters/CHI/idea_generic_Sun_Zhen.dds"
+		texturefile = "gfx/interface/ideas/characters/SIC/idea_generic_Sun_Zhen.dds"
 	}
 	spriteType = {
 		name = "GFX_portrait_Pan_WenHua_small"
-		texturefile = "gfx/interface/ideas/characters/CHI/idea_generic_Pan_WenHua.dds"
+		texturefile = "gfx/interface/ideas/characters/SIC/idea_generic_Pan_WenHua.dds"
 	}
 	spriteType = {
 		name = "GFX_portrait_Geng_YaoZhang_small"
-		texturefile = "gfx/interface/ideas/characters/CHI/idea_generic_Geng_YaoZhang.dds"
+		texturefile = "gfx/interface/ideas/characters/SIC/idea_generic_Geng_YaoZhang.dds"
 	}
 	spriteType = {
 		name = "GFX_portrait_Guo_PeiShan_small"
@@ -397,10 +397,10 @@ spriteTypes = {
 	}
 	spriteType = {
 		name = "GFX_portrait_Zhang_XueLiang_small"
-		texturefile = "gfx/interface/ideas/characters/CHI/idea_generic_Zhang_XueLiang.dds"
+		texturefile = "gfx/interface/ideas/characters/XIC/idea_generic_Zhang_XueLiang.dds"
 	}
 	spriteType = {
 		name = "GFX_portrait_Long_Yun_small"
-		texturefile = "gfx/interface/ideas/characters/CHI/idea_generic_Long_Yun.dds"
+		texturefile = "gfx/interface/ideas/characters/YUN/idea_generic_Long_Yun.dds"
 	}
 }
